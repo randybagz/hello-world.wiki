@@ -1,0 +1,58 @@
+**IF (Implemented Feature) - check designates rule is confirmed or implemented with no issues.* <br>
+**FF (Future Feature) - check designates rule is part of a non-implemented possible future feature.* <br>
+
+IF | FF | Word Scope | Action | Related Issues
+---- | ------------ | ------------- | ----- |  -------------
+| | | **Scope**  <br> <br> Covers all functions, features and development issues related to Word Scope. <br>
+| | |
+| | | **Definition of Terms** <br> <br> **Word Scope** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **ASW = Assessed Student Words** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized. <br>
+| | |
+| | | **Purpose**  <br> <br> This app component is designed to test students pronunciation skills. The student will provide the correct PCUE of each letter of the word being assessed. <br>
+| | |
+| | | **Functions/Uses**
+| | | **A. General Functions**  <br> <br> These are the common functions applicable to both Manual and Student Assignment Modes, which will be discussed in details separately <br>
+| | | **The Word Segmentation View**
+<ul><li>[x] </li> | |1) If the assessed word has more than one (1) segment, the Word Segmentation View will be loaded first. Here, segments of the word should be identified. <br>
+<ul><li>[x] </li> | |2) Small triangle `▲` buttons, separating each letter of the assessed word can be clicked to indicate the proper placement/grouping of each segment. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.
+| | | **The Main Word Scope View**
+<ul><li>[x] </li> | | 3) Once all segments are properly recognized, or, if the word only have one segment, the main WS view will be automatically loaded.<br>
+| | | 4) The assessed word will then be displayed in two:
+<ul><li>[x] </li> | | the **upper display** - shows the word as a whole, separated by a dash in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;
+<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow provided per box. To view the segment desired in the lower display, just click on its related segment in the upper display.
+| | | **The Sample Words and Pictures**
+<ul><li>[x] </li> | | 5) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br>
+<ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of 4 sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples.
+<ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than 4 sample words that will be displayed. When there are more than four sample words available, the first 4 according to their order of appearance in the ASW list will be displayed.
+| | |
+| | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is presently being considered._
+| | |
+| | | **Letters that Form a Legal Blend/Combine**
+<ul><li>[x] </li> | | 6) The lower display boxes can be dragged to adjacent letters to from a legal Blend/Combine.
+<ul><li>[x] </li> | |7) The box boundary lines will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
+| | | **The Test Button**
+<ul><li>[x] </li> | | 8) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assessment is done.<br>
+| | | **Keyboard `H` Key as a Hint**  
+<ul><li>[x] </li> | | 9) Holding down `H` in the keyboard will activate 'Hint' and will show the correctly segmented word in Segmentation view or the correctly PCUED word in main WS view. <br>
+| | | **Other General Functions**
+<ul><li>[x] </li> | | 10) WS only allows words with segments lesser than 7 letters.
+<ul><li>[x] </li> | | 11) There are two modes in WS, Manual mode and Student Assignment mode.
+<ul><li>[x] </li> | |12) The `X` button on the lower left corner, when clicked, will exits the WS component.
+| | |
+| | | **B. Manual Mode Specific Functions**  
+<ul><li>[x] </li> | | 1) The WS Manual Mode is launched from the Steward's menu.
+<ul><li>[x] </li> | | 2) The user can enter any word in the text field and run it in the WS component.
+<ul><li>[x] </li> | | 3) The user can exclude PCUE style from appearing in the WS component using the Exclude filter.
+| | | 4) Please refer to General Functions for other features or uses available in “Manual Mode”.<br>
+| | |
+| | | **C. Student Assignment Mode Specific Functions** 
+<ul><li>[x] </li> | | 1) The WS Student Assignment is launched in the Student App.
+<ul><li>[x] </li> | | 2) The words run in WS are from the student's WS saved assignment in the database. This assignment could be formed or generated in two ways.<br><br>**First**, through the Content menu `Content` → `Exercises` → `Word Scope`. Various options/parameters, could be specified before generating the assignment. Please see picture chocho<br><br>**Second**, through the Students Dashboard `Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`. All misread words under each column, if there's any, will be used. <br>
+<ul><li>[x] </li> | | 3) The `Skip`/`Previous` buttons are used to navigate through the loaded word list.
+<ul><li>[x] </li> | | 4) On going WS assessment can be postponed and relaunched. Only remaining unassessed & skipped words will be loaded on the succeeding assessments.
+| | | 5) Please refer to General Functions for other features or uses available in “Manual Mode”.
+| | |
+| | |**Existing Errors/bug**
+<ul><li>[ ] </li> | |Word Scope Assignment Bug on Combining Letters ||#892
+<ul><li>[ ] </li> | |Sample word is same as the word being assessed ||#884
+<ul><li>[ ] </li> | |Only two pcue options available if WS has focus:LN ||#884
+<ul><li>[ ] </li> | |Layout update on sample pics placement ||#884  #730
