@@ -19,25 +19,25 @@ IF | FF | Functions/Uses | Action | Related Issue #
 | | | 
 | | | **The Word Segmentation View**
 <ul><li>[x] </li> | |**1**) If the assessed word has more than one (1) segment, the Word Segmentation View will be loaded first. Here, segments of the word should be properly identified to move on to the main WS view. <br>
-<ul><li>[x] </li> | |**2**) Small triangle `▲` buttons, separating each letter of the assessed word can be clicked to indicate the proper placement/grouping of each segment. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.
+<ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking a small triangle `▲` button which is separating each letter of the assessed word. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.
 | | | 
 | | | **The Main Word Scope View**
 <ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.<br>
 | | | **4**) The assessed word will then be displayed in two:
-<ul><li>[x] </li> | | the **upper display** - shows the word as a whole, separated by a dash in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;
-<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view the segment desired in the lower display, just click on its related segment in the upper display.
+<ul><li>[x] </li> | | the **upper display** - which shows the word as a whole, separated by a dash in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;
+<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view/load the segment desired in the lower display, just click on its related segment in the upper display.
 | | |
-| | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (6) letters in each segment ._ ||#931
+| | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (6) letters to maintain its display integrity. Segments with more than six (6) letters will still be loaded but it will distort the display and may cover the side buttons._
 | | | 
 | | | **The Sample Words and Pictures**
 <ul><li>[x] </li> | | **5**) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br>
 <ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of 4 sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples.
 <ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than 4 sample words that will be displayed. When there are more than four sample words available, the first 4 according to their order of appearance in the ASW list will be displayed.
 | | |
-| | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is presently being considered. ||#931
+| | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is underway. ||#931
 | | |
 | | | **Letters that Form a Legal Blend/Combine**
-<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to from a legal Blend/Combine.
+<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine.
 <ul><li>[x] </li> | | **7**) The box boundary lines will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
 | | | 
 | | | **The Test Button**
