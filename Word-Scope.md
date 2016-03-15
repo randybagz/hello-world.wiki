@@ -2,29 +2,32 @@
 Covers all functions, features and development issues related to Word Scope. <br>
 <br>
 ### Definition of Terms
-**Word Scope** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **ASW = Assessed Student Words** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized. <br>
+**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized. <br>
 <br>
 ### Purpose
 This app component is designed to test students pronunciation skills. The student will provide the correct PCUE of each letter of the word being assessed. <br>
 <br> <br>
 
-**IF (Implemented Feature) - check designates rule is confirmed or implemented with no issues.* <br>
+**IF (Implemented Feature) - check designates rule is confirmed or implemented.* <br>
 **FF (Future Feature) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
 IF | FF | Functions/Uses | Action | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-| | | **A. General Functions**  <br> <br> These are the common functions applicable to both Manual and Student Assignment Modes, which will be discussed in details separately <br>
+| | | **A. General Functions**
+| | | These are the common functions applicable to both Manual and Student Assignment Modes, which will be discussed in details separately.
 | | | 
 | | | **The Word Segmentation View**
-<ul><li>[x] </li> | |**1**) If the assessed word has more than one (1) segment, the Word Segmentation View will be loaded first. Here, segments of the word should be identified. <br>
+<ul><li>[x] </li> | |**1**) If the assessed word has more than one (1) segment, the Word Segmentation View will be loaded first. Here, segments of the word should be properly identified to move on to the main WS view. <br>
 <ul><li>[x] </li> | |**2**) Small triangle `▲` buttons, separating each letter of the assessed word can be clicked to indicate the proper placement/grouping of each segment. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.
 | | | 
 | | | **The Main Word Scope View**
-<ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word only have one segment, the main WS view will be automatically loaded.<br>
+<ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.<br>
 | | | **4**) The assessed word will then be displayed in two:
 <ul><li>[x] </li> | | the **upper display** - shows the word as a whole, separated by a dash in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;
-<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow provided per box. To view the segment desired in the lower display, just click on its related segment in the upper display.
+<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view the segment desired in the lower display, just click on its related segment in the upper display.
+| | |
+| | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (6) letters in each segment ._ ||#931
 | | | 
 | | | **The Sample Words and Pictures**
 <ul><li>[x] </li> | | **5**) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br>
