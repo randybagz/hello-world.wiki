@@ -28,15 +28,15 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking a small triangle `▲` button which is separating each letter of the assessed word. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed. |E-5, E-2
 | | | 
 | | | **The Main Word Scope View**
-<ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.<br>
+<ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.<br> |E-3, E-6
 | | | **4**) The assessed word will then be displayed in two:
-<ul><li>[x] </li> | | the **upper display** - which shows the word as a whole, separated by a dash in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;
-<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view/load the segment desired in the lower display, just click on its related segment in the upper display.
+<ul><li>[x] </li> | | the **upper display** - which shows the word as a whole, separated by a dash in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here; |E-3, E-6
+<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view/load the segment desired in the lower display, just click on its related segment in the upper display. |E-3, E-6
 | | |
 | | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (6) letters to maintain its display integrity. Segments with more than six (6) letters will still be loaded but it will distort the display and may cover the side buttons._
 | | | 
 | | | **The Sample Words and Pictures**
-<ul><li>[x] </li> | | **5**) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br>
+<ul><li>[x] </li> | | **5**) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br> |E-3, E-6
 <ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of 4 sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples.
 <ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than 4 sample words that will be displayed. When there are more than four sample words available, the first 4 according to their order of appearance in the ASW list will be displayed.
 | | |
@@ -98,3 +98,6 @@ E. Picture Diagram |
 | 
 | **E.6**
 | ![screenshot 19](https://cloud.githubusercontent.com/assets/5130691/12424759/770f5468-bf0c-11e5-824b-bab1675457a5.png)
+| 
+| **E.7**
+| ![image](https://cloud.githubusercontent.com/assets/3500965/13222647/e110249e-d94e-11e5-947b-78583882ceae.png)
