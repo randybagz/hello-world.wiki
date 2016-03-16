@@ -18,14 +18,14 @@ Word Scope Manual|
 **FF (Future Feature) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
-IF | FF | Functions/Uses | Action | Related Issue #
+IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | **A. General Functions**
 | | | These are the common functions applicable to both Manual and Student Assignment Modes, which will be discussed in details separately.
 | | | 
 | | | **The Word Segmentation View**
-<ul><li>[x] </li> | |**1**) If the assessed word has more than one (1) segment, the Word Segmentation View will be loaded first. Here, segments of the word should be properly identified to move on to the main WS view. <br>
-<ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking a small triangle `▲` button which is separating each letter of the assessed word. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.
+<ul><li>[x] </li> | |**1**) If the assessed word has more than one (1) segment, the Word Segmentation View will be loaded first. Here, segments of the word should be properly identified to move on to the main WS view. <br> |E-5, E-2
+<ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking a small triangle `▲` button which is separating each letter of the assessed word. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed. |E-5, E-2
 | | | 
 | | | **The Main Word Scope View**
 <ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.<br>
