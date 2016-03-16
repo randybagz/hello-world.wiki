@@ -43,31 +43,33 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is underway. ||#931
 | | |
 | | | **Letters that Form a Legal Blend/Combine**
-<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine.
-<ul><li>[x] </li> | | **7**) The box boundary lines will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
+<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine. |E-7
+<ul><li>[x] </li> | | **7**) The box boundary lines will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked. |E-7
 | | | 
 | | | **The Test Button**
-<ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assessment is done.<br>
+<ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assessment is done.<br> |E-7
 | | | 
 | | | **Keyboard `H` Key as a Hint**  
 <ul><li>[x] </li> | | **9**) Holding down `H` in the keyboard will activate 'Hint' and will show the correctly segmented word in Segmentation view or the correctly PCUED word in main WS view. <br>
 | | | 
 | | | **Other General Functions**
 <ul><li>[x] </li> | | **10**) WS only allows words with segments lesser than 7 letters.
-<ul><li>[x] </li> | | **11**) There are two modes in WS, Manual mode and Student Assignment mode.
-<ul><li>[x] </li> | | **12**) The `X` button on the lower left corner, when clicked, will exits the WS component.
+<ul><li>[x] </li> | | **11**) There are two modes in WS, Manual mode and Student Assignment mode. |E-3, E-6
+<ul><li>[x] </li> | | **12**) The `X` button on the lower left corner, when clicked, will exits the WS component. |E-3, E-6
 | | |
 | | | **B. Manual Mode Specific Functions**  
-<ul><li>[x] </li> | | **1**) The WS Manual Mode is launched from the Steward's menu.
-<ul><li>[x] </li> | | **2**) The user can enter any word in the text field and run it in the WS component.
-<ul><li>[x] </li> | | **3**) The user can exclude PCUE style from appearing in the WS component using the Exclude filter.
+<ul><li>[x] </li> | | **1**) The WS Manual Mode is launched from the Steward's menu. |E-1
+<ul><li>[x] </li> | | **2**) The user can enter any word in the text field and run it in the WS component. |E-3
+<ul><li>[x] </li> | | **3**) The user can exclude PCUE style from appearing in the WS component using the Exclude filter. |E-3
 | | | **4**) Please refer to General Functions for other features or uses available in “Manual Mode”.<br>
 | | |
 | | | **C. Student Assignment Mode Specific Functions** 
-<ul><li>[x] </li> | | **1**) The WS Student Assignment is launched in the Student App.
-<ul><li>[x] </li> | | **2**) The words run in WS are from the student's WS saved assignment in the database. This assignment could be formed or generated in two ways.<br><br>**First**, through the Content menu (`Content` → `Exercises` → `Word Scope`).<br> The following field or options should be filled out to filter the words in the assignment:<br>**(a) Student** - choose from a drop-down list provided <br> **(b) Grade** - currently disabled <br> **(c) Student Words** <br> _(c-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight`  `Sight`  `Core Oral`  `Oral`<br> _(c-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` `Grade` `Category` <br> After selecting a button in _(C-2)_, filtered options will be loaded in a the `Option` box below _(C-2)_ <br> For `Aggregate` - student's completed Vocabulary Assessments per grade and category <br>  For `Grade` - student's completed Vocabulary Assessments per grade <br> For `Category` - student's completed Vocabulary Assessments per category <br> You may choose one (1), several or all of the loaded options in the box <br> You may also opt to include student's survey words by clicking the provided checkbox. <br> **(d) Focus** - choose only one (1) among pcue style checkbox to filter WS output by pcue style <br> **(e) Manual Override** - to filter pcue manually <br> Click appropriate checkbox to customize filtering of pcue styles among the following: <br> _(e-1) Filter by Pcue: Include_ (select all that apply) <br> _(e-2) Print Pcue Examples_ <br> _(e-3) Filter by Pcue: Exclude_ (select all that apply) <br> _(e-3)Output Pcues_ <br> **(f) Output Format** choose one (1) of the following: <br> `Student App Assignment` `Text List` <br> **(g) `Create` Button** - click when done. <br><br>**Second**, through the Students Dashboard (`Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`). All misread words under each column, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. <br>
-<ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list.
-<ul><li>[x] </li> | | **4**) On going WS assessment can be postponed and relaunched. Only remaining unassessed & skipped words will be loaded on the succeeding assessments.
+<ul><li>[x] </li> | | **1**) The WS Student Assignment is launched in the Student App. |E-4
+<ul><li>[x] </li> | | **2**) The words run in WS are from the student's WS saved assignment in the database. This assignment could be formed or generated in two ways.
+| | | **First**, through the Content menu (`Content` → `Exercises` → `Word Scope`).<br> The following field or options should be filled out to filter the words in the assignment:<br>**(a) Student** - choose from a drop-down list provided <br> **(b) Grade** - currently disabled <br> **(c) Student Words** <br> _(c-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight`  `Sight`  `Core Oral`  `Oral`<br> _(c-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` `Grade` `Category` <br> After selecting a button in _(C-2)_, filtered options will be loaded in a the `Option` box below _(C-2)_ <br> For `Aggregate` - student's completed Vocabulary Assessments per grade and category <br>  For `Grade` - student's completed Vocabulary Assessments per grade <br> For `Category` - student's completed Vocabulary Assessments per category <br> You may choose one (1), several or all of the loaded options in the box <br> You may also opt to include student's survey words by clicking the provided checkbox. <br> **(d) Focus** - choose only one (1) among pcue style checkbox to filter WS output by pcue style <br> **(e) Manual Override** - to filter pcue manually <br> Click appropriate checkbox to customize filtering of pcue styles among the following: <br> _(e-1) Filter by Pcue: Include_ (select all that apply) <br> _(e-2) Print Pcue Examples_ <br> _(e-3) Filter by Pcue: Exclude_ (select all that apply) <br> _(e-3)Output Pcues_ <br> **(f) Output Format** choose one (1) of the following: <br> `Student App Assignment` `Text List` <br> **(g) `Create` Button** - click when done. |E-8
+| | | **Second**, through the Students Dashboard (`Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`). All misread words under each column, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. <br> |E-9
+<ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list. |E-6
+<ul><li>[x] </li> | | **4**) On going WS assessment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments.
 | | | **5**) Please refer to General Functions for other features or uses available in “Manual Mode”.
 | | |
 | | |**D. Outstanding Updates/Errors/bugs**
@@ -101,3 +103,9 @@ E. Picture Diagram |
 | 
 | **E.7**
 | ![image](https://cloud.githubusercontent.com/assets/3500965/13222647/e110249e-d94e-11e5-947b-78583882ceae.png)
+| 
+| **E.8**
+| ![image](https://cloud.githubusercontent.com/assets/17246900/13815403/58eb04e2-ebc5-11e5-9a7a-bcab9662e284.png)
+| 
+| **E.9**
+| ![image](https://cloud.githubusercontent.com/assets/17246900/13815620/44faa888-ebc6-11e5-8662-e87235a9e317.png) 
