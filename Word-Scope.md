@@ -9,6 +9,9 @@ Word Scope Manual|
 | 
 | **Purpose** 
 | This app component is designed to test students pronunciation skills. The student will be required to provide the correct PCUE of each letter of the word being assessed.
+| 
+| **Users**  
+| **Admin** can only create WS assignment for students that are under the logged in organization.<br> **Steward** can only create WS assignment for students that are assigned to him/her and are under the logged in organization.<br> **Student** the examinee or the intended recipient of the generated WS assignment.
 <br> <br>
 
 **IF (Implemented Feature) - check designates rule is confirmed or implemented.* <br>
