@@ -5,7 +5,7 @@ Covers all functions, features and development issues related to Word Scope. <br
 **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized. <br>
 <br>
 ### Purpose
-This app component is designed to test students pronunciation skills. The student will provide the correct PCUE of each letter of the word being assessed. <br>
+This app component is designed to test students pronunciation skills. The student will be required to provide the correct PCUE of each letter of the word being assessed. <br>
 <br> <br>
 
 **IF (Implemented Feature) - check designates rule is confirmed or implemented.* <br>
@@ -64,9 +64,32 @@ IF | FF | Functions/Uses | Action | Related Issue #
 <ul><li>[x] </li> | | **4**) On going WS assessment can be postponed and relaunched. Only remaining unassessed & skipped words will be loaded on the succeeding assessments.
 | | | **5**) Please refer to General Functions for other features or uses available in “Manual Mode”.
 | | |
-| | |**Outstanding Updates/Errors/bugs**
+| | |**D. Outstanding Updates/Errors/bugs**
 <ul><li>[ ] </li> | |Test New API for Word Scope that Supports Pcue Subtypes ||#886
 <ul><li>[ ] </li> | |Create Word Scope for Classroom ||#916
 <ul><li>[ ] </li> | |Fix Bug on Display with Multi Word Sample ||#919
 <ul><li>[ ] </li> | |Allow Support for Hyphens ||#920
 <ul><li>[ ] </li> | |Word Scope Assignment Creator to Accept a Word List ||#929
+<br><br>
+<br><br>
+
+E. Picture Diagram |
+---- | 
+| E.1
+| ![screenshot 11](https://cloud.githubusercontent.com/assets/5130691/12395902/48b33a3a-be3f-11e5-929e-4117c41a50e3.png)
+| 
+| E.2
+| ![screenshot 12](https://cloud.githubusercontent.com/assets/5130691/12395913/54014288-be3f-11e5-9a52-349a6379134f.png)
+| 
+| E.3
+| ![screenshot 14](https://cloud.githubusercontent.com/assets/5130691/12395917/5cd7391c-be3f-11e5-9dd7-404a60df1f69.png)
+| 
+| E.4
+| ![screenshot 16](https://cloud.githubusercontent.com/assets/5130691/12424717/4f00d0a0-bf0c-11e5-9eb4-b969a35d5998.png)
+| 
+| E.5
+| ![screenshot 17](https://cloud.githubusercontent.com/assets/5130691/12424734/6170332a-bf0c-11e5-96df-2287961bc495.png)
+| 
+| E.6
+| ![screenshot 19](https://cloud.githubusercontent.com/assets/5130691/12424759/770f5468-bf0c-11e5-824b-bab1675457a5.png)
+
