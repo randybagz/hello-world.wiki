@@ -37,8 +37,8 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | 
 | | | **The Sample Words and Pictures**
 <ul><li>[x] </li> | | **5**) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br> |E-3, E-6
-<ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of 4 sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples.
-<ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than 4 sample words that will be displayed. When there are more than four sample words available, the first 4 according to their order of appearance in the ASW list will be displayed.
+<ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of 4 sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples. |E-7
+<ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than 4 sample words that will be displayed. When there are more than four sample words available, the first 4 according to their order of appearance in the ASW list will be displayed. |E-7
 | | |
 | | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is underway. ||#931
 | | |
