@@ -1,11 +1,14 @@
-### Scope
-Covers all functions, features and development issues related to Word Scope. <br>
-<br>
-### Definition of Terms
-**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized. <br>
-<br>
-### Purpose
-This app component is designed to test students pronunciation skills. The student will be required to provide the correct PCUE of each letter of the word being assessed. <br>
+Word Scope Manual|
+---- |
+| 
+| **Scope**  
+| Covers all functions, features and development issues related to Word Scope.
+| 
+| **Definition of Terms**
+| **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized.
+| 
+| **Purpose** 
+| This app component is designed to test students pronunciation skills. The student will be required to provide the correct PCUE of each letter of the word being assessed.
 <br> <br>
 
 **IF (Implemented Feature) - check designates rule is confirmed or implemented.* <br>
@@ -59,7 +62,7 @@ IF | FF | Functions/Uses | Action | Related Issue #
 | | |
 | | | **C. Student Assignment Mode Specific Functions** 
 <ul><li>[x] </li> | | **1**) The WS Student Assignment is launched in the Student App.
-<ul><li>[x] </li> | | **2**) The words run in WS are from the student's WS saved assignment in the database. This assignment could be formed or generated in two ways.<br><br>**First**, through the Content menu `Content` → `Exercises` → `Word Scope`. Various options/parameters, could be specified before generating the assignment. Please see picture chocho<br><br>**Second**, through the Students Dashboard `Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`. All misread words under each column, if there's any, will be used. <br>
+<ul><li>[x] </li> | | **2**) The words run in WS are from the student's WS saved assignment in the database. This assignment could be formed or generated in two ways.<br><br>**First**, through the Content menu `Content` → `Exercises` → `Word Scope`. Various options/parameters, could be specified before generating the assignment.<br><br>**Second**, through the Students Dashboard `Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`. All misread words under each column, if there's any, will be used. <br>
 <ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list.
 <ul><li>[x] </li> | | **4**) On going WS assessment can be postponed and relaunched. Only remaining unassessed & skipped words will be loaded on the succeeding assessments.
 | | | **5**) Please refer to General Functions for other features or uses available in “Manual Mode”.
@@ -75,21 +78,20 @@ IF | FF | Functions/Uses | Action | Related Issue #
 
 E. Picture Diagram |
 ---- | 
-| E.1
+| **E.1**
 | ![screenshot 11](https://cloud.githubusercontent.com/assets/5130691/12395902/48b33a3a-be3f-11e5-929e-4117c41a50e3.png)
 | 
-| E.2
+| **E.2**
 | ![screenshot 12](https://cloud.githubusercontent.com/assets/5130691/12395913/54014288-be3f-11e5-9a52-349a6379134f.png)
 | 
-| E.3
+| **E.3**
 | ![screenshot 14](https://cloud.githubusercontent.com/assets/5130691/12395917/5cd7391c-be3f-11e5-9dd7-404a60df1f69.png)
 | 
-| E.4
+| **E.4**
 | ![screenshot 16](https://cloud.githubusercontent.com/assets/5130691/12424717/4f00d0a0-bf0c-11e5-9eb4-b969a35d5998.png)
 | 
-| E.5
+| **E.5**
 | ![screenshot 17](https://cloud.githubusercontent.com/assets/5130691/12424734/6170332a-bf0c-11e5-96df-2287961bc495.png)
 | 
-| E.6
+| **E.6**
 | ![screenshot 19](https://cloud.githubusercontent.com/assets/5130691/12424759/770f5468-bf0c-11e5-824b-bab1675457a5.png)
-
