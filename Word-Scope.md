@@ -2,7 +2,7 @@ Word Scope Manual|
 ---- |
 | 
 | **Scope**  
-| Covers all functions, features and development issues related to Word Scope.
+| Covers all functions, features updates and development issues related to Word Scope.
 | 
 | **Definition of Terms**
 | **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized.
@@ -14,8 +14,8 @@ Word Scope Manual|
 | **Admin** can only create WS assignment for students that are under the logged in organization.<br> **Steward** can only create WS assignment for students that are assigned to him/her and are under the logged in organization.<br> **Student** the examinee or the intended recipient of the generated WS assignment.
 <br> <br>
 
-**IF (Implemented Feature) - check designates rule is confirmed or implemented.* <br>
-**FF (Future Feature) - check designates rule is part of a non-implemented possible future feature.* <br>
+** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
+** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
 IF | FF | Functions/Uses | Picture Ref. | Related Issue #
@@ -37,10 +37,10 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | 
 | | | **The Sample Words and Pictures**
 <ul><li>[x] </li> | | **5**) Each lower part boxes has navigation arrows `‹›` to browse through different PCUE styles of each letter.<br> |E-3, E-6
-<ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of 4 sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples. |E-7
-<ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than 4 sample words that will be displayed. When there are more than four sample words available, the first 4 according to their order of appearance in the ASW list will be displayed. |E-7
+<ul><li>[x] </li> | |For each PCUE style of a letter, when selected, a maximum of four (4) sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each word pointing to the involved letter. This will serve as a guide for the student in producing the correct sound by relating it to the given examples. |E-7
+<ul><li>[x] </li> | |The sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than four (4) sample words that will be displayed. When there are more than four (4) sample words available, the first four (4) according to their order of appearance in the ASW list will be displayed. |E-7
 | | |
-| | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is underway. ||#931
+| | <ul><li>[x] </li> | **Note:** _“Sample words and pictures” feature is currently in “Student Assignment Mode” only. Future plans of incorporating this to “Manual Mode” is underway._ ||#931
 | | |
 | | | **Letters that Form a Legal Blend/Combine**
 <ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine. |E-7
@@ -54,7 +54,7 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | 
 | | | **Other General Functions**
 <ul><li>[x] </li> | | **10**) WS only allows words with segments lesser than 7 letters.
-<ul><li>[x] </li> | | **11**) There are two modes in WS, Manual mode and Student Assignment mode. |E-3, E-6
+<ul><li>[x] </li> | | **11**) There are two modes in WS, the Manual mode and the Student Assignment mode. |E-3, E-6
 <ul><li>[x] </li> | | **12**) The `X` button on the lower left corner, when clicked, will exits the WS component. |E-3, E-6
 | | |
 | | | **B. Manual Mode Specific Functions**  
@@ -66,10 +66,10 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | **C. Student Assignment Mode Specific Functions** 
 <ul><li>[x] </li> | | **1**) The WS Student Assignment is launched in the Student App. |E-4
 <ul><li>[x] </li> | | **2**) The words run in WS are from the student's WS saved assignment in the database. This assignment could be formed or generated in two ways.
-| | | **First**, through the Content menu (`Content` → `Exercises` → `Word Scope`).<br> The following field or options should be filled out to filter the words in the assignment:<br>**(a) Student** - choose from a drop-down list provided <br> **(b) Grade** - currently disabled <br> **(c) Student Words** <br> _(c-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight`  `Sight`  `Core Oral`  `Oral`<br> _(c-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` `Grade` `Category` <br> After selecting a button in _(C-2)_, filtered options will be loaded in a the `Option` box below _(C-2)_ <br> For `Aggregate` - student's completed Vocabulary Assessments per grade and category <br>  For `Grade` - student's completed Vocabulary Assessments per grade <br> For `Category` - student's completed Vocabulary Assessments per category <br> You may choose one (1), several or all of the loaded options in the box <br> You may also opt to include student's survey words by clicking the provided checkbox. <br> **(d) Focus** - choose only one (1) among pcue style checkbox to filter WS output by pcue style <br> **(e) Manual Override** - to filter pcue manually <br> Click appropriate checkbox to customize filtering of pcue styles among the following: <br> _(e-1) Filter by Pcue: Include_ (select all that apply) <br> _(e-2) Print Pcue Examples_ <br> _(e-3) Filter by Pcue: Exclude_ (select all that apply) <br> _(e-3)Output Pcues_ <br> **(f) Output Format** choose one (1) of the following: <br> `Student App Assignment` `Text List` <br> **(g) `Create` Button** - click when done. |E-8
+| | | **First**, through the Content menu (`Content` → `Exercises` → `Word Scope`), words from the students ASW will be used.<br> The following field or options should be filled out to filter the words in the assignment:<br>**(a) Student** - choose from a drop-down list provided <br> **(b) Grade** - currently disabled <br> **(c) Student Words** <br> _(c-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight`  `Sight`  `Core Oral`  `Oral`<br> _(c-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` `Grade` `Category` <br> After selecting a button in _(C-2)_, filtered options will be loaded in a the `Option` box below _(C-2)_ <br> For `Aggregate` - student's completed Vocabulary Assessments per grade and category <br>  For `Grade` - student's completed Vocabulary Assessments per grade <br> For `Category` - student's completed Vocabulary Assessments per category <br> You may choose one (1), several or all of the loaded options in the box <br> You may also opt to include student's survey words by clicking the provided checkbox. <br> **(d) Focus** - choose only one (1) among pcue style checkbox to filter WS output by pcue style <br> **(e) Manual Override** - to filter pcue manually <br> Click appropriate checkbox to customize filtering of pcue styles among the following: <br> _(e-1) Filter by Pcue: Include_ (select all that apply) <br> _(e-2) Print Pcue Examples_ <br> _(e-3) Filter by Pcue: Exclude_ (select all that apply) <br> _(e-3)Output Pcues_ <br> **(f) Output Format** choose one (1) of the following: <br> `Student App Assignment` `Text List` <br> **(g) `Create` Button** - click when done. |E-8
 | | | **Second**, through the Students Dashboard (`Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`). All misread words under each column, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. <br> |E-9
 <ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list. |E-6
-<ul><li>[x] </li> | | **4**) On going WS assessment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments.
+<ul><li>[x] </li> | | **4**) On going WS assignment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments.
 | | | **5**) Please refer to General Functions for other features or uses available in “Manual Mode”.
 | | |
 | | |**D. Outstanding Updates/Errors/bugs**
