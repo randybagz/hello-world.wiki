@@ -1,17 +1,20 @@
-Word Scope Manual|
----- |
-| 
-| **Scope**  
-| Covers all functions, features updates and development issues related to Word Scope.
-| 
-| **Definition of Terms**
-| **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br> **Manual Mode** - a Word Scope feature for Steward use. <br> **Student Assignment Mode** - a Word Scope feature for students. <br> **Segment** - syllable. <br> **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized.
-| 
-| **Purpose** 
-| This app component is designed to test students pronunciation skills. The student will be required to provide the correct PCUE of each letter of the word being assessed.
-| 
-| **Users**  
-| **Admin** can only create WS assignment for students that are under the logged in organization.<br> **Steward** can only create WS assignment for students that are assigned to him/her and are under the logged in organization.<br> **Student** the examinee or the intended recipient of the generated WS assignment.
+**Scope**<br> <br>
+Covers all functions, features updates and development issues related to Word Scope.
+<br> <br> 
+**Definition of Terms**<br> <br>
+**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br>
+**Manual Mode** - a Word Scope feature for Steward use. <br>
+**Student Assignment Mode** - a Word Scope feature for students. <br>
+**Segment** - syllable. <br>
+**Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized.
+<br> <br> 
+**Purpose** <br> <br>
+This app component is designed to test students pronunciation skills. The student will be required to provide the correct PCUE of each letter of the word being assessed.
+<br> <br> 
+**Users**<br> <br>
+**Admin** can only create WS assignment for students that are under the logged in organization. <br>
+**Steward** can only create WS assignment for students that are assigned to him/her and are under the logged in organization. <br>
+**Student** the examinee or the intended recipient of the generated WS assignment.
 <br> <br>
 
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
@@ -73,11 +76,15 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | **5**) Please refer to General Functions for other features or uses available in “Manual Mode”.
 | | |
 | | |**D. Outstanding Updates/Errors/bugs**
-<ul><li>[ ] </li> | |Test New API for Word Scope that Supports Pcue Subtypes ||#886
+<ul><li>[ ] </li> | |Create Temp WS Assignment Creator From Generic List ||#974
+<ul><li>[ ] </li> | |Create an Alphabet for Word Scope ||#958
+<ul><li>[ ] </li> | |Add Letter Mode to Steward Word Scope ||#957
+<ul><li>[ ] </li> | |Create Generic Word Scope Assignment Creator ||#934
+<ul><li>[ ] </li> | |Allow Manual Word Scope to Display Sample Words ||#931
+<ul><li>[ ] </li> | |Allow Word Scope Assignment Creator to Accept a Word List ||#929
+<ul><li>[ ] </li> | |Allow Support for Hyphens in Word Scope ||#920 (backlog)
+<ul><li>[ ] </li> | |Fix Bug on Word Scope Display with Multi Word Sample ||#919 (backlog)
 <ul><li>[ ] </li> | |Create Word Scope for Classroom ||#916
-<ul><li>[ ] </li> | |Fix Bug on Display with Multi Word Sample ||#919
-<ul><li>[ ] </li> | |Allow Support for Hyphens ||#920
-<ul><li>[ ] </li> | |Word Scope Assignment Creator to Accept a Word List ||#929
 <br><br>
 <br><br>
 
@@ -108,4 +115,4 @@ E. Picture Diagram |
 | ![image](https://cloud.githubusercontent.com/assets/17246900/13815403/58eb04e2-ebc5-11e5-9a7a-bcab9662e284.png)
 | 
 | **E.9**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/13815620/44faa888-ebc6-11e5-8662-e87235a9e317.png) 
+| ![image](https://cloud.githubusercontent.com/assets/17246900/13815620/44faa888-ebc6-11e5-8662-e87235a9e317.png)
