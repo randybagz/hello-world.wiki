@@ -1,10 +1,12 @@
 **Scope**<br> <br>
-Covers all functions, features updates and development issues related to Word Scope.
+Covers all functions, feature updates and development issues related to Word Scope.
 <br> <br> 
 **Definition of Terms**<br> <br>
 **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which tests the students pronunciation skills using pcues. <br>
-**Manual Mode** - a Word Scope feature for Steward use. <br>
-**Student Assignment Mode** - a Word Scope feature for students. <br>
+**Manual WS** - a Word Scope feature for Steward use. <br>
+**Student WS Assignment** - a Word Scope feature for students. <br>
+**Tailored WS Assignment** - a WS Student Assignment created specifically for a single student. <br>
+**Generic WS Assignment** -  a WS Student Assignment that could be used by all students. <br>
 **Segment** - syllable. <br>
 **Assessed Student Words (ASW)** - ALL assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized.
 <br> <br> 
