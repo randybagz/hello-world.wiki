@@ -83,7 +83,18 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | **Second**, through the Students Dashboard (`Students` → `Dashboard` → within the following column: `SWS` `SWME` `Reading` `Generic` & `Snaps-Density`). All misread words under each column, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. <br> |E-9
 <ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list. |E-6
 <ul><li>[x] </li> | | **4**) On going WS assignment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments.
-| | | **5**) Please refer to General Functions for other features or uses available in “Manual Mode”.
+| | |
+<ul><li>[ ] </li> | | **Generated Assignment Naming Convention**
+| | | **5)** Document name prefix:
+| | |**(a)** If there is only one selected list (Category, Grade or Word List for Aggregate), it should be the starting name of the assignment (e.g. K - Basics)
+| | |**(b)** If all the lists are selected, it should start with "AGG - ALL"
+| | |**(c)** If there is more than one list selected but not all, it should start with "AGG - PART"
+| | |**6)** Document name suffix:_
+| | |**(a)** If "Include Student Survey Words" is selected, then we add a suffix "SSW"
+| | |**(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. LN)
+| | |**(c)** If manual override is on, add suffixes separated by dash for all options selected under "Filter by PCUE: Include" options (e.g. LN-SL-SEG)
+| | |
+| | | **7**) Please refer to General Functions for other features or uses available in “Manual Mode”.
 | | |
 | | |**D. Outstanding Updates/Errors/bugs**
 <ul><li>[ ] </li> | |Create Temp WS Assignment Creator From Generic List ||#974
