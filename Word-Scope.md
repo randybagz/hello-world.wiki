@@ -17,7 +17,7 @@ Covers all functions, feature updates and development issues related to Word Sco
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.
 <br> <br> 
 **Purpose** <br> <br>
-This app component is designed to test students pronunciation skills using PCUEs. It also serves as a Stewards tool for PCUE review.
+This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words.
 <br> <br> 
 **Users**<br> <br>
 **Admin** can create WS assignment for students but only for those that are under the logged in organization. <br>
@@ -165,6 +165,7 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | |Add segmentation front end process to WS ||[#439](https://github.com/LearningStewards/ML/issues/439#issue-113079827)
 <ul><li>[x] </li> | |Build Word Scope Assignment Creator (WSAC) ||[#430](https://github.com/LearningStewards/ML/issues/430#issue-112448578)
 <ul><li>[x] </li> | |Implement Word Scope Quiz ||[#426](https://github.com/LearningStewards/ML/issues/426#issue-112221635)
+<ul><li>[x] </li> | |Complete Word Scope (WS) Next Phase ||[#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
 <br><br>
 <br><br>
 
