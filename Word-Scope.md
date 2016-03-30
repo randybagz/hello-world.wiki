@@ -29,10 +29,10 @@ This app component is designed to provide an exercise environment to learn about
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
-IF | FF | Functions/Uses | Picture Ref. | Related Issue #
+IF | FF | A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-| | | **A. General Functions**| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638#issue-123292680), [#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
-| | | These are the common functions applicable for both Manual and Student Assignment Modes, which will be discussed in details separately.
+| | | 
+| | | These are the common functions applicable for both Manual and Student Assignment Modes, which will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638#issue-123292680), [#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
 | | | 
 | | | **The Word Segmentation View** |**F.1**|[#439](https://github.com/LearningStewards/ML/issues/439#issue-113079827)
 <ul><li>[x] </li> | |**1**) The Word Segmentation View will be loaded first if the assessed word has more than one (1) segment. Here, segments of the word should be properly identified to move on to the main WS view.
@@ -63,9 +63,14 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | 
 | | | **The `X` Button**
 <ul><li>[x] </li> | | **10**) The `X` button on the lower left corner, when clicked, will close the WS component.|**F.2**
-| | |
-| | | **B. Steward Mode Specific Functions**  ||[#503](https://github.com/LearningStewards/ML/issues/503#issue-116747529)
-| | | 
+
+<br> <br>
+<br> <br>
+
+
+IF | FF | B. Steward Mode Specific Functions | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
+| | | | |[#503](https://github.com/LearningStewards/ML/issues/503#issue-116747529)
 | | | **Manual Mode**  
 <ul><li>[x] </li> | | **1**) The Steward Mode is launched from the Steward's menu (`Stewards` -> `Word Scope`).|**F.3**
 <ul><li>[x] </li> | | **2**) Initially, the Manual Mode will be loaded. The user can enter the word to be assessed in the text field and then click `Run` to load the Segmentation View or the Main WS View whichever is applicable. Or, instead of manually  entering a word in the text field, a dropdown list for all Word List available is also provided at the right side of the text field. This will run all the words of the selected Word List category. |**F.4**
@@ -79,8 +84,13 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | | and the **lower display** - displays the PCUE styles of the selected group in the upper display. Each PCUE style is placed in a box.
 | | |
 <ul><li>[x] </li> | | **7**) Selecting a PCUE style in the lower display will load a maximum of four (4) sample words and pictures, if there are available, from the existing words in `Settings` -> `Words` Menu. | **F.5**
+
+<br> <br>
+<br> <br>
+
+IF | FF | C. Student Assignment Mode Specific Functions | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
 | | |
-| | | **C. Student Assignment Mode Specific Functions** 
 <ul><li>[x] </li> | | **1**) The WS Student Assignment is launched in the Students Menu (`Students` -> `Student App`).| **F.6**, **F.12**
 | | | A Generic WS Assignment should be tagged to a student every time it is used. That student's ASW will be used for the WS sample words. A dropdown list of students will be provided right after starting the assignment.| **F.11**| [#981](https://github.com/LearningStewards/ML/issues/981#issue-142687973), [#934](https://github.com/LearningStewards/ML/issues/934#issue-140930466)
 <ul><li>[x] </li> | | **2**) WS assignment could be generated in two ways.
@@ -116,8 +126,12 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | |**(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_)
 | | |
 | | | **7**) Please refer to General Functions for other features or uses available for _“Student Assignment Mode”_.
-| | |
-| | |**D. Outstanding Updates/Errors/bugs**
+
+<br> <br>
+<br> <br>
+
+IF | FF | D. Outstanding Updates/Errors/bugs | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |**Feature Updates**
 <ul><li>[ ] </li> | |Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope ||[#1021](https://github.com/LearningStewards/ML/issues/1021#issue-144201097)
@@ -131,8 +145,13 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 <ul><li>[ ] </li> | |Apply Layout Changes to Steward Word Scope ||[#982](https://github.com/LearningStewards/ML/issues/982#issue-142813640)
 <ul><li>[ ] </li> | |Allow Support for Hyphens in Word Scope ||[#920](https://github.com/LearningStewards/ML/issues/920#issue-140568655) (backlog)
 <ul><li>[ ] </li> | |Fix Bug on Word Scope Display with Multi Word Sample ||[#919](https://github.com/LearningStewards/ML/issues/919#issue-140153669) (backlog)
+
+<br> <br>
+<br> <br>
+
+IF | FF | E. Applied Features and Resolved Issues/Bugs | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
 | | |
-| | |**E. Applied Features and Resolved Issues/Bugs**
 <ul><li>[x] </li> | |Change Rules for Naming Word Scope Assignments ||[#997](https://github.com/LearningStewards/ML/issues/997#issue-143116856)
 <ul><li>[x] </li> | |Investigate/Fix a Letter Being Part of More Than One Pcue Pattern ||[#996](https://github.com/LearningStewards/ML/issues/996#issue-143116071)
 <ul><li>[x] </li> | |Enable Delete Button for Generic Word Scope Assignments ||[#988](https://github.com/LearningStewards/ML/issues/988#issue-142911014)
