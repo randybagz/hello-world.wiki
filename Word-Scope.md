@@ -31,7 +31,7 @@ This app component is designed to provide an exercise environment to learn about
 
 IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-| | | **A. General Functions**| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638#issue-123292680)
+| | | **A. General Functions**| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638#issue-123292680), [#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
 | | | These are the common functions applicable for both Manual and Student Assignment Modes, which will be discussed in details separately.
 | | | 
 | | | **The Word Segmentation View** |**F.1**|[#439](https://github.com/LearningStewards/ML/issues/439#issue-113079827)
@@ -41,7 +41,7 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | | **The Main Word Scope View**
 <ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.|**F.2**
 | | | **4**) The assessed word will then be displayed in two (2):
-<ul><li>[x] </li> | | the **upper display** - shows the word as a whole, separated by a dash _"-"_ in-between segments, as necessary. Here the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;|**F.2**
+<ul><li>[x] </li> | | the **upper display** - shows the word as a whole, separated by a dot _"•"_ in-between segments, as necessary. Here, the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;|**F.2**
 <ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view/load the segment desired in the lower display, just click on its related segment in the upper display.|**F.2**
 | | |
 | | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (6) letters to maintain its display integrity. Segments with more than six (6) letters will still be loaded but it will distort the display and may cover the side buttons._||[#486](https://github.com/LearningStewards/ML/issues/486#issue-116359690)
@@ -53,7 +53,7 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 | | |
 | | | **Letters that Form a Legal Blend/Combine**
 <ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine.|**F.2**
-<ul><li>[x] </li> | | **7**) The box boundary lines will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
+<ul><li>[x] </li> | | **7**) The box boundary lines as well as the letter inside will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
 | | | 
 | | | **The Test Button**
 <ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a check `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assignment is done.|**F.2**|[#551](https://github.com/LearningStewards/ML/issues/551#issue-118673630), [#426](https://github.com/LearningStewards/ML/issues/426#issue-112221635)
@@ -166,6 +166,15 @@ IF | FF | Functions/Uses | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | |Build Word Scope Assignment Creator (WSAC) ||[#430](https://github.com/LearningStewards/ML/issues/430#issue-112448578)
 <ul><li>[x] </li> | |Implement Word Scope Quiz ||[#426](https://github.com/LearningStewards/ML/issues/426#issue-112221635)
 <ul><li>[x] </li> | |Complete Word Scope (WS) Next Phase ||[#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
+<ul><li>[x] </li> | |Transfer back-end of SB & WS to their own files ||[#363](https://github.com/LearningStewards/ML/issues/363#issue-109827312)
+<ul><li>[x] </li> | |Fix code conflict on Student Exercises ||[#314](https://github.com/LearningStewards/ML/issues/314#issue-106390823)
+<ul><li>[x] </li> | |Ask ZenHub team if their GitHub issue "sortable / drag & drag" code is open sourced ||[#192](https://github.com/LearningStewards/ML/issues/192#issue-94200039)
+<ul><li>[x] </li> | |Add loading gif when accessing Pcue API with Word Scope ||[#189](https://github.com/LearningStewards/ML/issues/189#issue-92880956)
+<ul><li>[x] </li> | |Some Pcue variations not displaying correctly in lower word box ||[#185](https://github.com/LearningStewards/ML/issues/185#issue-91486230)
+<ul><li>[x] </li> | |Add Core Oral to Word Scope ||[#182](https://github.com/LearningStewards/ML/issues/182#issue-91060046)
+<ul><li>[x] </li> | |Create new Core Oral core word classification and make available to modules ||[#179](https://github.com/LearningStewards/ML/issues/179#issue-91053209)
+<ul><li>[x] </li> | |Create use case for Word Scope ||[#165](https://github.com/LearningStewards/ML/issues/165#issue-87024809)
+<ul><li>[x] </li> | |Create spec for Word Scope ||[#139](https://github.com/LearningStewards/ML/issues/139#issue-75828371)
 <br><br>
 <br><br>
 
