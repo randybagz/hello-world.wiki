@@ -69,23 +69,23 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |<a name="Feature"></a> **Feature Updates**
-<ul><li>[ ] </li> | |Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope ||[#1021](https://github.com/LearningStewards/ML/issues/1021#issue-144201097)
-| | |
-| | | <a name="Bugs"></a>  **Issues/Bugs**
-<ul><li>[ ] </li> | |Fix bug on VA status ||[#1026](https://github.com/LearningStewards/ML/issues/1026#issue-144792945)
-<ul><li>[ ] </li> | |Fix Incorrect Count of Complete and Incomplete Assessments in Home Page ||[#1017](https://github.com/LearningStewards/ML/issues/1017#issue-143914356)
-<ul><li>[ ] </li> | |BASEURL in angular not working ||[#897](https://github.com/LearningStewards/ML/issues/897#issue-139194353)
 <ul><li>[ ] </li> | |Default Oral Mode to On With K Lists ||[#895](https://github.com/LearningStewards/ML/issues/895#issue-139153963)
 <ul><li>[ ] </li> | |Create Switch to Toggle Pcue Display of Words in VA ||[#857](https://github.com/LearningStewards/ML/issues/857#issue-134845665)
 <ul><li>[ ] </li> | |Optimize Vocabulary Assessor ||[#790](https://github.com/LearningStewards/ML/issues/790#issue-130854386)
 <ul><li>[ ] </li> | |Discuss feasibility of editing completed VAs and changing word status -OR- rerunning words ||[#413](https://github.com/LearningStewards/ML/issues/413#issue-111896145)
-<ul><li>[ ] </li> | |Manually edit database to correct errors ||[#361](https://github.com/LearningStewards/ML/issues/361#issue-109692127)
 <ul><li>[ ] </li> | |VA Grid - Allow super admin to be able to set universal all org VA category order ||[#308](https://github.com/LearningStewards/ML/issues/308#issue-105716102)
 <ul><li>[ ] </li> | |Document rules changes made during launch of second trial round ||[#259](https://github.com/LearningStewards/ML/issues/259#issue-100643006)
 <ul><li>[ ] </li> | |Create step-by-step manual testing procedure for IA > SIA > VA ||[#243](https://github.com/LearningStewards/ML/issues/243#issue-99671019)
 <ul><li>[ ] </li> | |IA - Implement #111 Rule B-7 (Syllable Count of SIA words ||[#221](https://github.com/LearningStewards/ML/issues/221#issue-97417864)
 <ul><li>[ ] </li> | |IA - Export reports in csv ||[#127](https://github.com/LearningStewards/ML/issues/127#issue-75570380)
 <ul><li>[ ] </li> | |Define rules for IA > SIA > VA ||[#111](https://github.com/LearningStewards/ML/issues/111#issue-69185853)
+| | |
+| | | <a name="Bugs"></a>  **Issues/Bugs**
+<ul><li>[ ] </li> | |Fix bug on VA status ||[#1026](https://github.com/LearningStewards/ML/issues/1026#issue-144792945)
+<ul><li>[ ] </li> | |Fix Incorrect Count of Complete and Incomplete Assessments in Home Page ||[#1017](https://github.com/LearningStewards/ML/issues/1017#issue-143914356)
+<ul><li>[ ] </li> | |BASEURL in angular not working ||[#897](https://github.com/LearningStewards/ML/issues/897#issue-139194353)
+<ul><li>[ ] </li> | |Manually edit database to correct errors ||[#361](https://github.com/LearningStewards/ML/issues/361#issue-109692127)
+
 <br> <br>
 <br> <br>
 
@@ -172,7 +172,7 @@ IF | FF | <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Pictu
 <ul><li>[x] </li> | |Grade-cat display for SIA ||[#66](https://github.com/LearningStewards/ML/issues/66#issue-65019584)
 <ul><li>[x] </li> | |Business rules governing how SIA are pushed to VAs ||[#65](https://github.com/LearningStewards/ML/issues/65#issue-65019438)
 <ul><li>[x] </li> | |Ability to filter VAs by word list category ||[#64](https://github.com/LearningStewards/ML/issues/64#issue-65018883)
-<ul><li>[x] </li> | |Removing VA'd words from SIA ||[#61](https://github.com/LearningStewards/ML/issues/61#issue-64530284
+<ul><li>[x] </li> | |Removing VA'd words from SIA ||[#61](https://github.com/LearningStewards/ML/issues/61#issue-64530284)
 <ul><li>[x] </li> | |How SIA words are pushed to VA ||[#23](https://github.com/LearningStewards/ML/issues/23#issue-62353460)
 <ul><li>[x] </li> | |VA word reappearing even after grayed out button and spinner reset! ||[#17](https://github.com/LearningStewards/ML/issues/17#issue-62224007)
 <ul><li>[x] </li> | |Fix time stamp on VA date started fields ||[#16](https://github.com/LearningStewards/ML/issues/16#issue-62223824)
