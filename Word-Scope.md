@@ -1,7 +1,15 @@
-**Scope**<br> <br>
+Table of Contents:
+
+<a href="#Scope">**Scope**</a> <br>
+<a href="#Definition">**Definition of Terms**</a> <br>
+<a href="#Purpose">**Purpose**</a>  <br>
+<a href="#Users">**Users**</a>  <br>
+<a href="#A">**General Functions**</a>   <br>
+
+<a name="Scope"></a> **Scope**<br> <br>
 Covers all functions, feature updates and development issues related to Word Scope.
 <br> <br> 
-**Definition of Terms**<br> <br>
+<a name="Definition"></a> **Definition of Terms**<br> <br>
 **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. <br>
 **Steward Mode** - a Word Scope feature for Steward use. <br>
 **Manual Mode** - a Steward Mode feature designed to manually check a word's proper PCUE. <br>
@@ -12,10 +20,10 @@ Covers all functions, feature updates and development issues related to Word Sco
 **Segment** - syllable. <br>
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.
 <br> <br> 
-**Purpose** <br> <br>
+<a name="Purpose"></a> **Purpose** <br> <br>
 This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words.
 <br> <br> 
-**Users**<br> <br>
+<a name="Users"> **Users**<br> <br>
 **Admin** can create WS assignment for students but only for those that are under the logged in organization. <br>
 **Steward** can create WS assignment for students but only for those that are assigned to him/her and are under the logged in organization. <br>
 **Student** the examinee or the intended recipient of the generated WS assignment.
@@ -25,7 +33,7 @@ This app component is designed to provide an exercise environment to learn about
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
-IF | FF | A. General Functions | Picture Ref. | Related Issue #
+IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | 
 | | | These are the common functions applicable for both Manual and Student Assignment Modes, which will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638#issue-123292680), [#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
