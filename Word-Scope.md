@@ -2,17 +2,13 @@
 Covers all functions, feature updates and development issues related to Word Scope.
 <br> <br> 
 **Definition of Terms**<br> <br>
-**Scope**<br> <br>
-Covers all functions, feature updates and development issues related to Word Scope.
-<br> <br> 
-**Definition of Terms**<br> <br>
-**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool in understanding and testing PCUEs. <br>
+**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. <br>
 **Steward Mode** - a Word Scope feature for Steward use. <br>
 **Manual Mode** - a Steward Mode feature designed to manually check a word's proper PCUE. <br>
 **Letter Mode** - a Steward Mode feature. An alphabetical view of all pcue styles with sample words and pictures. <br>
 **Student WS Assignment** - a Word Scope feature for students. <br>
-**Student App Assignment** - a Student WS Assignment for a specific student. <br>
-**Generic App Assignment** -  a Student WS Assignment that can be used for any students. <br>
+**Student App Assignment** - a WS Assignment for a specific student. <br>
+**Generic App Assignment** -  a WS Assignment that can be used for any students. <br>
 **Segment** - syllable. <br>
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.
 <br> <br> 
@@ -34,7 +30,7 @@ IF | FF | A. General Functions | Picture Ref. | Related Issue #
 | | | 
 | | | These are the common functions applicable for both Manual and Student Assignment Modes, which will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638#issue-123292680), [#385](https://github.com/LearningStewards/ML/issues/385#issue-110831965)
 | | | 
-| | | **The Word Segmentation View** |**F.1**|[#439](https://github.com/LearningStewards/ML/issues/439#issue-113079827)
+| | | **The Word Segmentation View** | <a href="#F.1">**F.1**</a> |[#439](https://github.com/LearningStewards/ML/issues/439#issue-113079827)
 <ul><li>[x] </li> | |**1**) The Word Segmentation View will be loaded first if the assessed word has more than one (1) segment. Here, segments of the word should be properly identified to move on to the main WS view.
 <ul><li>[x] </li> | |**2**) Click the small triangle `▲` button, which is separating each letter of the assessed word, to indicate the proper placement/grouping of each segment. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551#issue-118673630)
 | | | 
@@ -130,7 +126,7 @@ IF | FF | C. Student Assignment Mode Specific Functions | Picture Ref. | Related
 <br> <br>
 <br> <br>
 
-IF | FF | D. Outstanding Updates/Errors/bugs | Picture Ref. | Related Issue #
+IF | FF | D. Outstanding Updates/Issues/bugs | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |**Feature Updates**
@@ -199,7 +195,7 @@ IF | FF | E. Applied Features and Resolved Issues/Bugs | Picture Ref. | Related 
 
 F. Picture Diagram |
 ---- | 
-| **F.1**
+| <a name="F.1"></a> **F.1** 
 | ![image](https://cloud.githubusercontent.com/assets/17246900/14105657/93603600-f5df-11e5-8fa5-350ab532900c.png)
 | **F.2**
 | ![image](https://cloud.githubusercontent.com/assets/17246900/14106102/c3ceae14-f5e1-11e5-9871-0f11a7e00826.png)
