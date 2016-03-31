@@ -2,25 +2,26 @@
 
 <a href="#Scope">**Scope**</a> <br>
 <a href="#Definition">**Definition of Terms**</a> <br>
-<a href="#Purpose">**Purpose**</a>  <br>
-<a href="#Users">**Users**</a>  <br> <br>
-<a href="#A">**General Functions**</a>   <br>
-<a href="#Segment">**Word Segmentation View **</a>   <br>
-<a href="#Main">**Main Word Scope View **</a>   <br>
-<a href="#Sample">**Sample Words and Pictures **</a>   <br>
-<a href="#Blend">**Letters that Form a Legal Blend/Combine**</a>   <br>
-<a href="#Test">**The Test Button**</a>   <br>
-<a href="#X">**The `X` Button**</a>   <br> <br>
-<a href="#B">**Steward Mode Specific Functions**</a>   <br> 
-<a href="#Manual">**Manual Mode**</a>   <br> 
-<a href="#Letter">**Letter Mode**</a>   <br>  <br>
-<a href="#C">**Student Assignment Mode Specific Functions**</a>   <br> 
-<a href="#Name">**Generated Assignment Naming Convention**</a>   <br> 
-<a href="#D">**Outstanding Updates/Issues/bugs**</a>   <br> 
-<a href="#Feature">**Outstanding Feature Updates**</a>   <br> 
-<a href="#Bugs">**Outstanding Issues/Bugs**</a>   <br> 
-<a href="#E">** Applied Features and Resolved Issues/Bugs**</a>   <br> 
-<a href="#F">**Screenshots**</a>   <br> 
+<a href="#Purpose">**Purpose**</a> <br>
+<a href="#Users">**Users**</a> <br> <br>
+<a href="#A">**General Functions**</a> <br>
+<a href="#Segment">**Word Segmentation View**</a> <br>
+<a href="#Main">**Main Word Scope View**</a> <br>
+<a href="#Sample">**Sample Words and Pictures**</a> <br>
+<a href="#Blend">**Letters that Form a Legal Blend/Combine**</a> <br>
+<a href="#Test">**The Test Button**</a> <br>
+<a href="#H">**Keyboard `H` Key as a Hint**</a> <br>
+<a href="#X">**The `X` Button**</a> <br> <br>
+<a href="#B">**Steward Mode Specific Functions**</a> <br> 
+<a href="#Manual">**Manual Mode**</a> <br> 
+<a href="#Letter">**Letter Mode**</a> <br> <br>
+<a href="#C">**Student Assignment Mode Specific Functions**</a> <br> 
+<a href="#Name">**Generated Assignment Naming Convention**</a> <br> <br>
+<a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
+<a href="#Feature">**Outstanding Feature Updates**</a> <br> 
+<a href="#Bugs">**Outstanding Issues/Bugs**</a> <br> <br>
+<a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br> 
+<a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
 <a name="Scope"></a> **Scope**<br> <br>
