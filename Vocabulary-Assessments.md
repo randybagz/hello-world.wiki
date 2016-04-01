@@ -5,14 +5,12 @@
 <a href="#Purpose">**Purpose**</a> <br>
 <a href="#Users">**Users**</a> <br> <br>
 <a href="#A">**General Functions**</a> <br>
+<a href="#list"> &nbsp;&nbsp;**Word Lists**</a> <br>
 
-<a href="#B">**Steward Mode Specific Functions**</a> <br> 
-
-<a href="#C">**Student Assignment Mode Specific Functions**</a> <br> 
 
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
-
 <a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br> 
+
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
@@ -21,8 +19,8 @@ Covers all functions, feature updates and development issues related to Vocabula
 <br> <br> 
 <a name="Definition"></a> **Definition of Terms**<br> <br>
 **Vocabulary Assssments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
-**Word Lists** - a grouped words category. <br>
-**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words. <br>
+**Word Lists** - words grouped by grade and category. <br>
+**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. <br>
 **Student Interest Words (SIW)** - a VA for added words from completed "Surveys" or Interest Assessments. <br>
 **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
@@ -50,10 +48,12 @@ This app component is designed to provide an exercise environment to test studen
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
-IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
+IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | 
-
+| | | <a name="list"></a> **Word Lists**
+| | | A word list is used to start a VA, except when SIW is used. So to start, here are the things to know about Word Lists.
+| | | 1.) It's located in Settings menu (`Settings` -> `Word Lists`).
 <br> <br>
 <br> <br>
 
