@@ -17,26 +17,33 @@
 <br><br>
 
 <a name="Scope"></a> **Scope**<br> <br>
-Covers all functions, feature updates and development issues related to Word Scope.
+Covers all functions, feature updates and development issues related to Vocabulary Assessments.
 <br> <br> 
 <a name="Definition"></a> **Definition of Terms**<br> <br>
-**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. <br>
-**Steward Mode** - a Word Scope feature for Steward use. <br>
-**Manual Mode** - a Steward Mode feature designed to manually check a word's proper PCUE. <br>
-**Letter Mode** - a Steward Mode feature. An alphabetical view of all pcue styles with sample words and pictures. <br>
-**Student WS Assignment** - a Word Scope feature for students. <br>
-**Student App Assignment** - a WS Assignment for a specific student. <br>
-**Generic App Assignment** -  a WS Assignment that can be used for any students. <br>
-**Segment** - syllable. <br>
-**Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.
+**Vocabulary Assssments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
+**Word Lists** -  <br>
+**Interest Assessments or Surveys (IA)**  <br>
+**Student Interest Words (SIW)** - a VA for added words from completed "Surveys" or Interest Assessments. <br>
+**Oral Mode** -  <br>
+**Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
+&nbsp;&nbsp;**Sight Words** - words that the student can read at sight.  <br>
+&nbsp;&nbsp;**Core Sight Words** - VA on SIW that the student can read on sight in VA. <br>
+&nbsp;&nbsp;**Oral Words** - words that the student use and understand though can't read it on sight.  <br>
+&nbsp;&nbsp;**Core Oral Words** VA on SIW that the student can use and understand though can't read it on sight. <br>
+&nbsp;&nbsp;**Unrecognized Words** - words that the student can't read and don't understand. <br>
+**VA Status:**  <br>
+&nbsp;&nbsp; **Completed**  <br>
+&nbsp;&nbsp; **Queued**  <br>
+&nbsp;&nbsp; **Incomplete**  <br>
+&nbsp;&nbsp; **Stopped**  <br>
 <br> <br> 
 <a name="Purpose"></a> **Purpose** <br> <br>
-This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words.
+This app component is designed to provide an exercise environment to test students vocabulary.
 <br> <br> 
 <a name="Users"> **Users**<br> <br>
-**Admin** can create WS assignment for students but only for those that are under the logged in organization. <br>
-**Steward** can create WS assignment for students but only for those that are assigned to him/her and are under the logged in organization. <br>
-**Student** the examinee or the intended recipient of the generated WS assignment.
+**Admin** can create VA Assessments for students but only for those that are under the logged in organization. <br>
+**Steward** can create VA Assessments for students but only for those that are assigned to him/her and are under the logged in organization. <br>
+**Student** the examinee or the intended recipient of the VA Assessments.
 <br> <br>
 
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
