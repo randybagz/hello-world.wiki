@@ -18,10 +18,10 @@
 Covers all functions, feature updates and development issues related to Vocabulary Assessments.
 <br> <br> 
 <a name="Definition"></a> **Definition of Terms**<br> <br>
-**Vocabulary Assssments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
-**Word Lists** - words grouped by grade and category. <br>
+**Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
+<a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. <br>
 **Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. <br>
-**Student Interest Words (SIW)** - a VA for added words from completed "Surveys" or Interest Assessments. <br>
+**Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments added words . <br>
 **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
 &nbsp;&nbsp;**Sight Words** - words that the student can read on sight.  <br>
@@ -52,8 +52,10 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 ---- | ------------ | ------------- | ----- |  -------------
 | | | 
 | | | <a name="list"></a> **Word Lists**
-| | | A word list is used to start a VA, except when SIW is used. So to start, here are the things to know about Word Lists.
+| | | A word list is used to start a VA, except when SIW is used. So to start, here are the things to know about Word Lists. For it's definition, refer <a href="#WL">here.</a> <br> 
 | | | 1.) It's located in Settings menu (`Settings` -> `Word Lists`).
+| | | 2.) In the Word Lists window, you will find a list of paired grade and category. Each pair contain a relevant list of words.
+| | | 3.) The list of "Grades" is maintained by a Super Admin while the list of "Categories" is maintained by Admins.
 <br> <br>
 <br> <br>
 
