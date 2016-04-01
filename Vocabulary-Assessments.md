@@ -21,21 +21,21 @@ Covers all functions, feature updates and development issues related to Vocabula
 <br> <br> 
 <a name="Definition"></a> **Definition of Terms**<br> <br>
 **Vocabulary Assssments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
-**Word Lists** -  <br>
-**Interest Assessments or Surveys (IA)**  <br>
+**Word Lists** - a grouped words category. <br>
+**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words. <br>
 **Student Interest Words (SIW)** - a VA for added words from completed "Surveys" or Interest Assessments. <br>
-**Oral Mode** -  <br>
+**Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
-&nbsp;&nbsp;**Sight Words** - words that the student can read at sight.  <br>
-&nbsp;&nbsp;**Core Sight Words** - VA on SIW that the student can read on sight in VA. <br>
+&nbsp;&nbsp;**Sight Words** - words that the student can read on sight.  <br>
+&nbsp;&nbsp;**Core Sight Words** - SIW that the student can read on sight. <br>
 &nbsp;&nbsp;**Oral Words** - words that the student use and understand though can't read it on sight.  <br>
-&nbsp;&nbsp;**Core Oral Words** VA on SIW that the student can use and understand though can't read it on sight. <br>
+&nbsp;&nbsp;**Core Oral Words** SIW that the student can use and understand though can't read it on sight. <br>
 &nbsp;&nbsp;**Unrecognized Words** - words that the student can't read and don't understand. <br>
 **VA Status:**  <br>
-&nbsp;&nbsp; **Completed**  <br>
-&nbsp;&nbsp; **Queued**  <br>
-&nbsp;&nbsp; **Incomplete**  <br>
-&nbsp;&nbsp; **Stopped**  <br>
+&nbsp;&nbsp; **Completed** - finished or closed assessment. <br>
+&nbsp;&nbsp; **Queued** - currently on queue Word Lists for assessment. <br>
+&nbsp;&nbsp; **Incomplete** - partially done VA taken out of the queue. <br>
+&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. This button, applicable only for VA's without hints,  only shows up after the student accumulated five (5) unrecognized words out of ten (10) words assessed. <br>
 <br> <br> 
 <a name="Purpose"></a> **Purpose** <br> <br>
 This app component is designed to provide an exercise environment to test students vocabulary.
