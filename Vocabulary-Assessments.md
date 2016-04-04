@@ -14,69 +14,75 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
-<a name="Scope"></a> **Scope**<br> <br>
+<a name="Scope"></a> **Scope**<br>
 > Covers all functions, feature updates and development issues related to Vocabulary Assessments.
+
 <br> <br>
- 
-<a name="Definition"></a> **Definition of Terms**<br> <br>
+<a name="Definition"></a> **Definition of Terms**<br>
 > **Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
 <a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. <br>
 **Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. <br>
-**Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments added words . <br>
-<a name="Oral"></a> **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
+<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments added words . <br>
+<a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
 <a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
-&nbsp;&nbsp;**Sight Words** - words that the student can read on sight.  <br>
-&nbsp;&nbsp;**Core Sight Words** - SIW that the student can read on sight. <br>
-&nbsp;&nbsp;**Oral Words** - words that the student use and understand though can't read it on sight.  <br>
-&nbsp;&nbsp;**Core Oral Words** SIW that the student can use and understand though can't read it on sight. <br>
-&nbsp;&nbsp;**Unrecognized Words** - words that the student can't read and don't understand. <br>
+&nbsp;&nbsp;<a name="Sight"></a> **Sight Words** - words that the student can read on sight.  <br>
+&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words** - SIW that the student can read on sight. <br>
+&nbsp;&nbsp;<a name="Oral"></a> **Oral Words** - words that the student use and understand though can't read it on sight.  <br>
+&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words** SIW that the student can use and understand though can't read it on sight. <br>
+&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words** - words that the student can't read and don't understand. <br>
 **VA Status:**  <br>
 &nbsp;&nbsp; **Completed** - finished or closed assessment. <br>
 &nbsp;&nbsp; **Queued** - currently on queue Word Lists for assessment. <br>
 &nbsp;&nbsp; **Incomplete** - partially done VA taken out of the queue. <br>
 &nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. This button, applicable only for VA's without hints,  only shows up after the student accumulated five (5) unrecognized words out of ten (10) words assessed. <br>
-<br> <br> 
 
-<a name="Purpose"></a> **Purpose** <br> <br>
+<br> <br> 
+<a name="Purpose"></a> **Purpose** <br>
 > This app component is designed to provide an exercise environment to test students vocabulary.
-<br> <br> 
 
-<a name="Users"> **Users**<br> <br>
-> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. <br>
+<br> <br> 
+<a name="Users"></a> **Users**<br>
+> <a name="SA"></a> **Super Admin** manages student's "Grades" in the apps. <br>
+<a name="Admin"></a> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. They also managed "Categories" in Word Lists. <br>
 **Steward** can create Vocabulary Assessments for students but only for those that are assigned to him/her and are under the logged in organization. <br>
 **Student** the examinee or the intended recipient of the VA Assessments.
-<br> <br>
 
+<br> <br>
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature.* <br>
 
 
 IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-| | | **A-1 Procedures Before Running a VA** (A link is provided if there's an available definition)
-| | | 1.) The VA is launched from the Assessments' menu (`Assessments` -> `Vocabulary` -> `Start`). Once started, the VA grid will be loaded partially.
-| | | 2.)  Choose a student. Click the Student's field and choose from the dropdown list the student who will take the assessment. After this, the rest of the VA grid will be loaded - the list of Categories and corresponding Grades with available Word List.
-| | | 3.)Choose one or several Word Lists. Put a tick against one of the available grades of the chosen category. Click the 'cue' button that pops up right after. This will add the Word List in the queue located right after the `Start Assessment` button. The assessments chosen, if it's more than one, will be applied in the same order in the queue.
-| | | 4.) Word Display order should be specified according to the complexity of the words, just put a tick on one of the following: `Easy to hard`  `Hard to easy`  and  `Random`. Complexity of the words is determined by the number of letters a word has.
-| | | 5.) <a href="Oral">**Oral Mode**</a> may be turned on before running the assessment, just click the `Yes` button of the Oral Mode. It's turned off by default.
-| | | 6.) Click the `Start Assessment` button to start the assessment.
+| | | **A-1 Procedures Before Running a VA** _(A link is provided if there's an available definition)_
+| | | **1.)** The VA is launched from the Assessments' menu (`Assessments` -> `Vocabulary` -> `Start`). Once started, the VA grid will be loaded partially.
+| | | **2.)**  Choose a student. Click the Student's field and select the student from the dropdown list. After this, the rest of the VA grid will be loaded - the list of Categories and corresponding Grades with available Word List for each Grade.
+| | | **3.)** Word Display order should be specified according to the complexity of the words, just put a tick on one of the following: `Easy to hard`  `Hard to easy`  and  `Random`. Complexity of the words is determined by the number of letters a word has.
+| | | **4.)** Choose one or several Word Lists. Put a tick against one of the available grades of the chosen category. Click the 'cue' button that pops up right after. This will add the **Word List** in the queue located right after the `Start Assessment` button. The assessments chosen, if it's more than one, will be applied in the same order in the queue.
+| | | **5.)** <a href="#OM">**Oral Mode**</a> may be turned on before running the assessment, just click the `Yes` button of the Oral Mode. It's turned off by default.
+| | | **6.)** Click the `Start Assessment` button to start the assessment.
 | | | 
 | | | **A-2 Procedures on Running a VA**
-| | | 1.) In the VA process, all assessed words should be stored and marked according to the student's response. Refer <a href="ASW">here</a> for the list of Assessed Student Words.
-| | | 2.) If the student can demonstrate to the admin/steward that they are able to read the displayed word, it is marked as a Sight word by clicking the `Yes` button below the assessed word. (clicking `Yes` button = Sight Word)
-| | | 3.) If the student can demonstrate to the admin/steward that they understand the meaning of the word, even though they cannot read it on sight, the displayed word will be marked as an Oral word. First click on the `No` button under the assessed word will load the picture and word hints, if there's any. Selecting `Yes` right after will tag the word as an Oral word. (clicking `No` then `Yes` button = Oral Word)
-| | | 4.) If the student does not know the meaning of the displayed word, it is marked as an Unknown word. This will be done if the `No` button is selected twice. (clicking `No` then `No` button = Unknown Word)
+| | | 1.) In the VA process, all assessed words should be stored and marked according to the student's response. Refer <a href="#ASW">here</a> for the list of Assessed Student Words.
+| | | 2.) If the student can demonstrate that they are able to read the displayed word, it is marked as a <a href="#Sight">**Sight Word**</a> by clicking the `Yes` button below the assessed word. _(clicking `Yes` button = Sight Word)_
+| | | 3.) If the student can demonstrate that they understand the meaning of the word, even though they cannot read it on sight, the displayed word will be marked as an <a href="#Oral">**Oral Word**</a>. First click on the `No` button under the assessed word will load the picture and word hints, if there's any. Selecting `Yes` right after will tag the word as an Oral word. _(clicking `No` then `Yes` button = Oral Word)_
+| | | 4.) If the student does not know the meaning of the displayed word, it is marked as an <a href="#U">**Unknown Word**</a>. This will be done if the `No` button is selected twice. _(clicking `No` then `No` button = Unknown Word)_
 | | | 
 | | | **A-3 Other Procedures**
 | | | 
 
+<br> <br>
+<br> <br>
 
-| | | <a name="list"></a> **Word Lists**
-| | | A word list is used to start a VA, except when SIW is used. So to start, here are the things to know about Word Lists. For it's definition, refer <a href="#WL">here.</a> <br> 
+IF | FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
+| | | A <a href="#WL">**Word List**</a> is used to start a VA, except when <a href="#SIW">**SIW**</a> is used. So to start, here are the things to know about Word Lists.
 | | | 1.) It's located in Settings menu (`Settings` -> `Word Lists`).
-| | | 2.) In the Word Lists window, you will find a list of paired grade and category. Each pair contain a relevant list of words.
-| | | 3.) The list of "Grades" is maintained only by a Super Admin while the list of "Categories" is maintained by Admins.
-| | | 4.) 
+| | | 2.) In the Word Lists window, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the `List Words` button under Actions column.
+| | | 3.) The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
+| | | 4.) A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (4) columns for the following: (1) the word; (2) its syllables; (3) Parts of a Sentence (POS); and (4) word hint. It is assumed that the first row is the header and is not read. The app should reject any CSV file that contains POS values which are not in our POS table.
+
+
 <br> <br>
 <br> <br>
 
