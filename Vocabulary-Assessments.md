@@ -19,22 +19,22 @@
 
 <br> <br>
 <a name="Definition"></a> **Definition of Terms**<br>
-> **Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
+> **Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; as a tool to test students vocabulary. <br>
 <a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. <br>
-**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. <br>
-<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments added words . <br>
-<a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
-<a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
+**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; serves as a tool to test students comprehension and known words by answering topical questions. <br>
+<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Interest Assessments added words . <br>
+<a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a picture and/or word hint depending on availability. <br>
+<a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and Unrecognized words.  <br>
 &nbsp;&nbsp;<a name="Sight"></a> **Sight Words** - words that the student can read on sight.  <br>
 &nbsp;&nbsp;<a name="CS"></a> **Core Sight Words** - SIW that the student can read on sight. <br>
 &nbsp;&nbsp;<a name="Oral"></a> **Oral Words** - words that the student use and understand though can't read it on sight.  <br>
-&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words** SIW that the student can use and understand though can't read it on sight. <br>
+&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words** SIW that the student can use and understand though can't read it on &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; sight. <br>
 &nbsp;&nbsp;<a name="U"></a> **Unrecognized Words** - words that the student can't read and don't understand. <br>
 **VA Status:**  <br>
 &nbsp;&nbsp; **Completed** - finished or closed assessment. <br>
 &nbsp;&nbsp; **Queued** - currently on queue Word Lists for assessment. <br>
 &nbsp;&nbsp; **Incomplete** - partially done VA taken out of the queue. <br>
-&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. This button, applicable only for VA's without hints,  only shows up after the student accumulated five (5) unrecognized words out of ten (10) words assessed. <br>
+&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. This button, applicable only for &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VA's without hints,  only shows up after &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; the student accumulated five (5) unrecognized words out of ten (10) words assessed. <br>
 
 <br> <br> 
 <a name="Purpose"></a> **Purpose** <br>
@@ -80,8 +80,8 @@ IF | FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
 | | | 1.) It's located in Settings menu (`Settings` -> `Word Lists`).
 | | | 2.) In the Word Lists window, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the `List Words` button under Actions column.
 | | | 3.) The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
-| | | 4.) A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (4) columns for the following: (1) the word; (2) its syllables; (3) Parts of a Sentence (POS); and (4) word hint. It is assumed that the first row is the header and is not read. The app should reject any CSV file that contains POS values which are not in our POS table.
-
+| | | 4.) A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (4) columns for the following: <br> &nbsp; (**_1st column_**) the word; <br> &nbsp; (**_2nd column_**) its syllables; <br> &nbsp; (**_3rd column_**) Parts of a Sentence (**POS**); <br> &nbsp; the accepted POS are: <br> &nbsp;&nbsp;&nbsp;&nbsp; **N** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PN** &nbsp;&nbsp;&nbsp; -for Proper Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PRN** &nbsp; -for Pronoun <br> &nbsp;&nbsp;&nbsp;&nbsp; **V** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Verb <br> &nbsp;&nbsp;&nbsp;&nbsp; **AJ** &nbsp;&nbsp;&nbsp;&nbsp; -for Adjectives <br> &nbsp;&nbsp;&nbsp;&nbsp; **PREP** -for Preposition <br> &nbsp;&nbsp;&nbsp;&nbsp; **INT** &nbsp;&nbsp;&nbsp; -for Interjection <br> &nbsp;&nbsp;&nbsp;&nbsp; **CONJ** -for Conjunction <br> &nbsp;&nbsp;&nbsp;&nbsp; **N/A** &nbsp;&nbsp;&nbsp; -if POS is Not Applicable <br> &nbsp; and (**_4th column_**) word hint. <br> <br> It is assumed that the first row is the header and is not read.
+| | | 5.) 
 
 <br> <br>
 <br> <br>
