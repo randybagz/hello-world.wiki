@@ -22,8 +22,8 @@
 > **Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
 <a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. <br>
 **Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. <br>
-<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments added words . <br>
-<a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically loads each assessed word with a picture and/or word hint depending on availability. <br>
+<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. <br>
+<a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word. <br>
 <a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
 &nbsp;&nbsp;<a name="Sight"></a> **Sight Words** - words that the student can read on sight.  <br>
 &nbsp;&nbsp;<a name="CS"></a> **Core Sight Words** - SIW that the student can read on sight. <br>
@@ -63,10 +63,10 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 | | | **6.)** Click the `Start Assessment` button to start the assessment.
 | | | 
 | | | **A-2 Procedures on Running a VA**
-| | | 1.) In the VA process, all assessed words should be stored and marked according to the student's response. Refer <a href="#ASW">here</a> for the list of Assessed Student Words.
-| | | 2.) If the student can demonstrate that they are able to read the displayed word, it is marked as a <a href="#Sight">**Sight Word**</a> by clicking the `Yes` button below the assessed word. _(clicking `Yes` button = Sight Word)_
-| | | 3.) If the student can demonstrate that they understand the meaning of the word, even though they cannot read it on sight, the displayed word will be marked as an <a href="#Oral">**Oral Word**</a>. First click on the `No` button under the assessed word will load the picture and word hints, if there's any. Selecting `Yes` right after will tag the word as an Oral word. _(clicking `No` then `Yes` button = Oral Word)_
-| | | 4.) If the student does not know the meaning of the displayed word, it is marked as an <a href="#U">**Unknown Word**</a>. This will be done if the `No` button is selected twice. _(clicking `No` then `No` button = Unknown Word)_
+| | | **1.)** In the VA process, all assessed words should be stored and marked according to the student's response. Refer <a href="#ASW">here</a> for the list of Assessed Student Words.
+| | | **2.)** If the student can demonstrate that they are able to read the displayed word, it is marked as a <a href="#Sight">**Sight Word**</a> by clicking the `Yes` button below the assessed word. _(clicking `Yes` button = Sight Word)_
+| | | **3.)** If the student can demonstrate that they understand the meaning of the word, even though they cannot read it on sight, the displayed word will be marked as an <a href="#Oral">**Oral Word**</a>. First click on the `No` button under the assessed word will load the picture and word hints, if there's any. Selecting `Yes` right after will tag the word as an Oral word. _(clicking `No` then `Yes` button = Oral Word)_
+| | | **4.)** If the student does not know the meaning of the displayed word, it is marked as an <a href="#U">**Unknown Word**</a>. This will be done if the `No` button is selected twice. _(clicking `No` then `No` button = Unknown Word)_
 | | | 
 | | | **A-3 Other Procedures**
 | | | 
@@ -74,15 +74,18 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 <br> <br>
 <br> <br>
 
-IF | FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
+IF | FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | A <a href="#WL">**Word List**</a> is used to start a VA, except when <a href="#SIW">**SIW**</a> is used. So to start, here are the things to know about Word Lists.
-| | | 1.) It's located in Settings menu (`Settings` -> `Word Lists`).
-| | | 2.) In the Word Lists window, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the `List Words` button under Actions column.
-| | | 3.) The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
-| | | 4.) A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (4) columns for the following: <br> &nbsp; (**_1st column_**) the word; <br> &nbsp; (**_2nd column_**) its syllables; <br> &nbsp; (**_3rd column_**) Parts of a Sentence (**POS**); <br> &nbsp; the accepted POS are: <br> &nbsp;&nbsp;&nbsp;&nbsp; **N** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PN** &nbsp;&nbsp;&nbsp; -for Proper Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PRN** &nbsp; -for Pronoun <br> &nbsp;&nbsp;&nbsp;&nbsp; **V** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Verb <br> &nbsp;&nbsp;&nbsp;&nbsp; **AJ** &nbsp;&nbsp;&nbsp;&nbsp; -for Adjectives <br> &nbsp;&nbsp;&nbsp;&nbsp; **PREP** -for Preposition <br> &nbsp;&nbsp;&nbsp;&nbsp; **INT** &nbsp;&nbsp;&nbsp; -for Interjection <br> &nbsp;&nbsp;&nbsp;&nbsp; **CONJ** -for Conjunction <br> &nbsp;&nbsp;&nbsp;&nbsp; **N/A** &nbsp;&nbsp;&nbsp; -if POS is Not Applicable <br> &nbsp; and (**_4th column_**) word hint. <br> <br> It is assumed that the first row is the header and is not read.
-| | | 5.) To add a new Grade and Category combination, just simply click the `+ New List` button then select Grade and Category combination. A dropdown list is provided in each field to choose from. A _"Please correct the following errors: There is already a list for that Grade and Category"_ notification will pop up if an existing combination is added. 
-| | | 6.) Existing words on a Word List can also be updated. Upload Words page will be loaded when successfully adding a new Grade and Category combination or clicking the `Upload` button in Actions column. Here, instructions 
+| | | **1.)** It's located in Settings menu (`Settings` -> `Word Lists`).
+| | | **2.)** In the Word Lists page, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the `List Words` button under Actions column.
+| | | **3.)** The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
+| | | <a name="B-4"></a> **4.)** A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (4) columns for the following: <br> &nbsp; (**_1st column_**) the word; <br> &nbsp; (**_2nd column_**) number of syllables; <br> &nbsp; (**_3rd column_**) Parts of a Sentence (**POS**); <br> &nbsp; the accepted POS are: <br> &nbsp;&nbsp;&nbsp;&nbsp; **N** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PN** &nbsp;&nbsp;&nbsp; -for Proper Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PRN** &nbsp; -for Pronoun <br> &nbsp;&nbsp;&nbsp;&nbsp; **V** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Verb <br> &nbsp;&nbsp;&nbsp;&nbsp; **AJ** &nbsp;&nbsp;&nbsp;&nbsp; -for Adjectives <br> &nbsp;&nbsp;&nbsp;&nbsp; **PREP** -for Preposition <br> &nbsp;&nbsp;&nbsp;&nbsp; **INT** &nbsp;&nbsp;&nbsp; -for Interjection <br> &nbsp;&nbsp;&nbsp;&nbsp; **CONJ** -for Conjunction <br> &nbsp;&nbsp;&nbsp;&nbsp; **N/A** &nbsp;&nbsp;&nbsp; -if POS is Not Applicable <br> &nbsp; and (**_4th column_**) word hint. <br> <br> It is assumed that the first row is the header and is not read.
+| | | **5.)** To add a new Grade and Category combination, just simply click the `+ New List` button then select Grade and Category combination. A dropdown list is provided in each field to choose from. A _"Please correct the following errors: There is already a list for that Grade and Category"_ notification will pop up if an existing combination is added. 
+| | | **6.)** Existing words on a Word List can also be updated in the "Upload Words" page. This page will be loaded right after successfully adding a new Grade and Category combination, and, can also be accessed through the `Upload` button in Actions column. Here, instructions are provided as to how to upload words for the chosen Grade and Category combination. Please refer to <a href="#B-4">**B-4**</a> for the upload file requirements.
+| | | **7.)** Only Admin can archive/delete a word list and replace/update words in a word list. If a word list is archived, all its associated words should also be archived. If a word list category is archived, all its associated word lists should also be archived. If either the grade or the word list category is archived, the grade or the word list category and its words should not be available for future transactions, but should remain in the background for VA transaction history.
+| | | **8.)** 
+ 
 
 <br> <br>
 <br> <br>
