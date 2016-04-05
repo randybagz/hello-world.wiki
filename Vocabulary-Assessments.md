@@ -54,7 +54,7 @@
 
 IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-| | | **A-1 Procedures Before Running a VA** <br> _(A link is provided if there's an available definition)_
+| | | **A-1 Prior to Running a VA** <br> _(A link is provided if there's an available definition)_
 | | | **1.)** The VA is launched from the Assessments' menu (`Assessments` -> `Vocabulary` -> `Start`). Once started, the VA grid will be loaded partially.
 | | | **2.)**  Choose a student. Click the Student's field and select the student from the dropdown list. After this, the rest of the VA grid will be loaded - the list of Categories and corresponding Grades with available Word List for each Grade.
 | | | **3.)** Word Display order should be specified according to the complexity of the words, just put a tick on one of the following: `Easy to hard`  `Hard to easy`  and  `Random`. Complexity of the words is determined by the number of letters a word has.
@@ -62,13 +62,18 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 | | | **5.)** <a href="#OM">**Oral Mode**</a> may be turned on before running the assessment, just click the `Yes` button of the Oral Mode. It's turned off by default.
 | | | **6.)** Click the `Start Assessment` button to start the assessment.
 | | | 
-| | | **A-2 Procedures on Running a VA**
+| | | **A-2 While Running a VA**
 | | | **1.)** On the VA process, all assessed words should be stored and marked according to the student's response. Refer <a href="#ASW">here</a> for the list of Assessed Student Words.
-| | | **2.)** If the student can demonstrate that they are able to read the displayed word, it is marked as a <a href="#Sight">**Sight Word**</a> by clicking the `Yes` button below the assessed word.
-| | | **3.)** If the student can demonstrate that they understand the meaning of the word, even though they cannot read it on sight, the displayed word will be marked as an <a href="#Oral">**Oral Word**</a>. First, when the student can't read the word on sight, click the `No` button under the assessed word. This will trigger the loading of the picture and word hints, if there's any. Selecting `Yes` right after will tag the word as an Oral word.
-| | | **4.)** If the student does not know the meaning of the displayed word even after showing or giving a hint, it is marked as an <a href="#U">**Unknown Word**</a>. This will be done if the `No` button is selected twice.
-| | | **5.)** During a VA, redoing an entire VA is allowed, one word at a time.
-| | | **6.)** If a VA is interrupted (e.g. assessment page is closed), admin/steward should be able to continue that VA.
+| | | **2.)** The VA has two levels. The first level of the assessment will test if the student can read the word on sight. Once the `Yes` button is clicked, it will tag the word as a <a href="#Sight">**Sight Word**</a> and will load the next word to be assessed or a completion notification will show if the assessment is completed. If the student is unable to recognize the word, select the `No` button. <br> The next level will be required only if the student was unable to read the word on the first level. Here, the student will be assessed if the word is a known word to the student. A word and/or picture hint will be shown, if there's any. Clicking the `Yes` button at this level will tag the word as an <a href="#Oral">**Oral Word**</a> while selecting the `No` button will tag the word as an <a href="#U">**Unknown Word**</a> word.
+| | | **3.)** By default, a fullscreen version of the VA will be loaded right after selecting the `Start Assessment` button. VA can be minimized by clicking the `+` button located at the bottom of the screen in the middle of the `Yes` and `No` buttons. This button will turn to `-` button which when clicked will bring the VA to a full screen view again.
+| | | **3.)** When minimized, various information about the current VA will be made available: <br> **Student:** _(student's name taking the VA)_ <br> **Grade-Cat:**  _(Word List currently being assessed)_ <br> **Date started:** _(The VA is started - including the time)_ <br> **Total words:** _(number of words in the current Word List)_ <br> **Assessed words:** _(number of assessed words of the current Word Lists)_ <br> **Remaining words:** _(remaining words for assessment of the current Word Lists)_ <br> **Sight words:** _(number of Sight words out of the total assessed words of the current Word Lists)_ <br> **Oral words:** _(number of Oral words out of the total assessed words of the current Word Lists)_ <br> **Unrecognized words:** _(number of Unrecognized words out of the total assessed words of the current Word Lists)_
+| | | **4.)** The Oral mode `Yes` and `No` buttons will be visible as well when the VA is minimized. Turning it on by clicking the `Yes` button will automatically change the window to fullscreen.
+
+| | | **5.)** If the student can demonstrate that they are able to read the displayed word, it is marked as a <a href="#Sight">**Sight Word**</a> by clicking the `Yes` button below the assessed word.
+| | | **6.)** If the student can demonstrate that they understand the meaning of the word, even though they cannot read it on sight, the displayed word will be marked as an <a href="#Oral">**Oral Word**</a>. First, when the student can't read the word on sight, click the `No` button under the assessed word. This will trigger the loading of the picture and word hints, if there's any. Selecting `Yes` right after will tag the word as an Oral word.
+| | | **7.)** If the student does not know the meaning of the displayed word even after showing or giving a hint, it is marked as an <a href="#U">**Unknown Word**</a>. This will be done if the `No` button is selected twice.
+| | | **8.)** During a VA, redoing an entire VA is allowed, one word at a time.
+| | | **9.)** If a VA is interrupted (e.g. assessment page is closed), admin/steward should be able to continue that VA.
 | | | 
 | | | **A-3 Other Procedures**
 | | | 
