@@ -25,10 +25,11 @@
 <br><br>
 
 <a name="Scope"></a> **Scope**<br> <br>
-Covers all functions, feature updates and development issues related to Word Scope.
+> Covers all functions, feature updates and development issues related to Word Scope.
+
 <br> <br> 
 <a name="Definition"></a> **Definition of Terms**<br> <br>
-**Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. <br>
+> **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. <br>
 **Steward Word Scope** - a Word Scope feature for Steward use. <br>
 **Manual Mode** - a Steward WS feature designed to manually check a word's proper PCUE. <br>
 **Letter Mode** - a Steward WS feature. An alphabetical view of all pcue styles with sample words and pictures. <br>
@@ -37,16 +38,18 @@ Covers all functions, feature updates and development issues related to Word Sco
 **Generic App WS Assignment** -  a WS Assignment that can be used for any students. <br>
 **Segment** - syllable. <br>
 **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.
+
 <br> <br> 
 <a name="Purpose"></a> **Purpose** <br> <br>
-This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words.
+> This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words.
+
 <br> <br> 
 <a name="Users"> **Users**<br> <br>
-**Admin** can create WS assignment for students but only for those that are under the logged in organization. <br>
+> **Admin** can create WS assignment for students but only for those that are under the logged in organization. <br>
 **Steward** can create WS assignment for students but only for those that are assigned to him/her and are under the logged in organization. <br>
 **Student** the examinee or the intended recipient of the generated WS assignment.
-<br> <br>
 
+<br> <br>
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature.* <br>
 
