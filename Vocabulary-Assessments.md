@@ -15,7 +15,8 @@
 <br><br>
 
 <a name="Scope"></a> **Scope**<br>
-> Covers all functions, feature updates and development issues related to Vocabulary Assessments.
+<dl>
+    <dd>Covers all functions, feature updates and development issues related to Vocabulary Assessments.</dd> 
 
 <br> <br>
 <a name="Definition"></a> **Definition of Terms**<br>
