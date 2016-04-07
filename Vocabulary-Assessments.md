@@ -25,11 +25,11 @@
 <a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. <br>
 <a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word. <br>
 <a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
-&nbsp;&nbsp;<a name="Sight"></a> **Sight Words** - words that the student can read on sight.  <br>
-&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words** - SIW that the student can read on sight. <br>
-&nbsp;&nbsp;<a name="Oral"></a> **Oral Words** - words that the student use and understand though can't read it on sight.  <br>
-&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words** SIW that the student can use and understand though can't read it on sight. <br>
-&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words** - words that the student can't read and don't understand. <br>
+&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that the student can read on sight.  <br>
+&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that the student can read on sight. <br>
+&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that the student use and understand though can't read it on sight.  <br>
+&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that the student can use and understand though can't read it on sight. <br>
+&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that the student can't read and don't understand. <br>
 **VA Status:**  <br>
 &nbsp;&nbsp; **Completed** - finished or closed assessment. <br>
 &nbsp;&nbsp; **Queued** - currently on queue Word Lists for assessment. <br>
@@ -56,7 +56,7 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 ---- | ------------ | ------------- | ----- |  -------------
 | | | **A-1 Prior to Running a VA** <br> _(A link is provided if there's an available definition)_
 | | | **1.)** The VA is launched from the Assessments' menu (`Assessments` -> `Vocabulary` -> `Start`). Once started, the VA grid will be loaded partially.
-| | | **2.)**  Choose a student. Click the Student's field and select the student from the dropdown list. After this, the rest of the VA grid will be loaded - the list of Categories and corresponding Grades with available Word List for each Grade.
+| | | **2.)**  Choose a student. Click the Student's field and select the student from the dropdown list. After this, the rest of the VA grid will be loaded - the list of Categories and corresponding Grades with available Word List for each Category.
 | | | **3.)** Word Display order should be specified according to the complexity of the words, just put a tick on one of the following: `Easy to hard`  `Hard to easy`  and  `Random`. Complexity of the words is determined by the number of letters a word has.
 | | | **4.)** Choose one or several Word Lists. Put a tick against one of the available grades of the chosen category. Click the 'cue' button that pops up right after. This will add the **Word List** in the queue located right after the `Start Assessment` button. The assessments chosen, if it's more than one, will be applied in the same order in the queue.
 | | | **5.)** <a href="#OM">**Oral Mode**</a> may be turned on before running the assessment, just click the `Yes` button of the Oral Mode. It's turned off by default.
@@ -70,6 +70,14 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 | | | **5.)** The Oral mode `Yes` and `No` buttons will be visible as well when the VA is minimized. Turning it on by clicking the `Yes` button will automatically change the window to fullscreen.
 | | | **6.)** During a VA, redoing an entire VA is allowed, one word at a time.
 | | | **7.)** If a VA is interrupted (e.g. assessment page is closed), admin/steward should be able to continue that VA.
+| | | **8.)** A word list should be assessed only once per student.
+| | | **9.)** When running a VA and a particular word in the current Word List is already tagged as either CS and S word, that word should not be assessed again.
+| | | **10.)** Any assessed words of a student will be marked as C word only if it matches any of that student's IA responses.
+| | | 
+| | | **A-3 VA Report**
+| | | **1.)** 
+| | | 
+| | | _**Note:**_ _If an assessed word list is replaced with new words, the student should be able to take again that word list. Ideally the status of the VA would switch from closed to open (continue) HOWEVER running it would only display the words that were new and not previously ran._
 | | | 
 | | | **A-3 Other Procedures**
 | | | 
