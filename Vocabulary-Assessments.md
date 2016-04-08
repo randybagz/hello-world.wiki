@@ -15,38 +15,37 @@
 <br><br>
 
 <a name="Scope"></a> **Scope**<br>
-<dl>
-    <dd>Covers all functions, feature updates and development issues related to Vocabulary Assessments.</dd> 
+<dl> <dd>Covers all functions, feature updates and development issues related to Vocabulary Assessments.</dd> 
 
 <br> <br>
-<a name="Definition"></a> **Definition of Terms**<br>
-> **Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
-<a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. <br>
-**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. <br>
-<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. <br>
-<a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word. <br>
-<a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.  <br>
-&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that the student can read on sight.  <br>
-&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that the student can read on sight. <br>
-&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that the student use and understand though can't read it on sight.  <br>
-&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that the student can use and understand though can't read it on sight. <br>
-&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that the student can't read and don't understand. <br>
-**VA Status:**  <br>
-&nbsp;&nbsp; **Completed** - finished or closed assessment. <br>
-&nbsp;&nbsp; **Queued** - currently on queue Word Lists for assessment. <br>
-&nbsp;&nbsp; **Incomplete** - partially done VA taken out of the queue. <br>
-&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button.
+<a name="Definition"></a> **Definition of Terms**
+<dl> <dd>**Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary.</dd>
+<dl> <dd><a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. </dd> 
+<dl> <dd>**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. </dd>
+<dl> <dd><a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. </dd>
+<dl> <dd><a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word. </dd>
+<dl> <dd><a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that the student can read on sight.  </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that the student can read on sight. </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that the student use and understand though can't read it on sight.  </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that the student can use and understand though can't read it on sight. </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that the student can't read and don't understand. </dd>
+<dl> <dd>**VA Status:**  </dd>
+<dl> <dd>&nbsp;&nbsp; **Completed** - finished or closed assessment. </dd>
+<dl> <dd>&nbsp;&nbsp; **Queued** - currently on queue Word Lists for assessment. </dd>
+<dl> <dd>&nbsp;&nbsp; **Incomplete** - partially done VA taken out of the queue. </dd>
+<dl> <dd>&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. </dd>
 
 <br> <br> 
 <a name="Purpose"></a> **Purpose** <br>
-> This app component is designed to provide an exercise environment to test students vocabulary.
+<dl> <dd> This app component is designed to provide an exercise environment to test students vocabulary.</dd>
 
 <br> <br> 
-<a name="Users"></a> **Users**<br>
-> <a name="SA"></a> **Super Admin** manages student's "Grades" in the apps. <br>
-<a name="Admin"></a> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. They also managed "Categories" in Word Lists. <br>
-**Steward** can create Vocabulary Assessments for students but only for those that are assigned to him/her and are under the logged in organization. <br>
-**Student** the examinee or the intended recipient of the VA Assessments.
+<a name="Users"></a> **Users**
+<dl> <dd> <a name="SA"></a> **Super Admin** manages student's "Grades" in the apps. </dd>
+<dl> <dd> <a name="Admin"></a> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. They also managed "Categories" in Word Lists. </dd>
+<dl> <dd>**Steward** can create Vocabulary Assessments for students but only for those that are assigned to him/her and are under the logged in organization. </dd>
+<dl> <dd>**Student** the examinee or the intended recipient of the VA Assessments.</dd>
 
 <br> <br>
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
