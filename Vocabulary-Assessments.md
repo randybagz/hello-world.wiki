@@ -76,7 +76,7 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 | | | **17.)** A Word List can be used only once per student.
 | | | **18.)** When running a VA on a Word List which contains words that were already tagged as either Core Sight or Sight word, those words will not be assessed again.
 | | | **19.)** Any assessed words of a student will be marked as Core word only if it matches any of that student's Interest Assessments responses.
-| | | **20.)** **Shortcut keys in VA:** <br> 'YES' =  `Y` or `Left` arrow key <br> 'NO' = `N` or `Right` arrow key <br> <br> _**note:** when in Sight Mode level, pressing `N` or `Right Key` will automatically tag the word as an Unrecognized word and will load the next word on queue if there's still any._ <br> <br> '-' = `-`  or `Down Key` <br> '+' = `+` or `Up Keys` <br> 'Redo Previous' = `R` Key <br> 'STOP' = `S` Key 
+| | | **20.)** **Shortcut keys in VA:** <br> 'YES' =  `Y` or `←` Left arrow key <br> 'NO' = `N` or `→` Right arrow key <br> <br> _**note:** when in Sight Mode level, pressing `N` or `→` Right arrow key will automatically tag the word as an Unrecognized word and will load the next word on queue if there's still any._ <br> <br> '-' = `-`  or `↓` Down arrow key <br> '+' = `+` or `↑` Up arrow key <br> 'Redo Previous' = `R` key <br> 'STOP' = `S` key 
 | | |
 | | | **VA Report**
 | | | **18.)** 
