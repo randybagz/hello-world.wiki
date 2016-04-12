@@ -55,10 +55,10 @@
 IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | **Prior to Running a VA** <br> _(A link is provided if there's an available definition)_
-| | | **1.)** **VA access.** The VA is launched from the Assessments' menu (`Assessments` -> `Vocabulary` -> `Start`). Once accessed, the VA grid will be loaded partially.
-| | | **2.)** **Choosing a student.** Click the Student's field and select the student from the dropdown list. After this, the rest of the VA grid will be loaded, that is the list of Categories and corresponding Grades with available Word List for each Category.
+| | | **1.)** **VA access.** The VA is launched from the Assessments' menu (`Assessments` -> `Vocabulary` -> `Start`). Once accessed, the VA page will be loaded partially.
+| | | **2.)** **Choosing a student.** Click the Student's field and select the student from the dropdown list. After this, the rest of the page, the VA grid and the `Start Assessment` button will be loaded. VA grid is the list of Categories and Available Grades with existing Word List for each Category.
 | | | **3.)** **Word Display Order**. This may be specified according to the complexity of the words, just put a tick on one of the following options under the Student field: `Easy to hard`  `Hard to easy`  and  `Random`. Complexity of the words is determined by the number of letters a word has. It's set to `Easy to hard` by default.
-| | | **4.)** **Choosing one or several Word Lists**. Put a tick against one of the available grades of the chosen category. Click the 'cue' button that pops up right after. This will add the **Word List** in the queue located right next to the `Start Assessment` button. The assessments chosen, if it's more than one, will be applied in the same order in the queue. <a href="#Queue">**Queued**</a> Word lists are colored green in the **Available Grades** column in the VA grid.
+| | | **4.)** **Choosing one or several Word Lists**. Put a tick against one of the available grades of the chosen category. Click the 'cue' button that pops up right after. This will add the **Word List** in the queue located right next to the `Start Assessment` button. The assessments chosen, if it's more than one, will be applied in the same order in the queue. <a href="#Queue">**Queued**</a> Word Lists are colored green in the **Available Grades** column in the VA grid.
 | | | **5.)** <a href="#OM">**VA grid Oral Mode switch.**</a> This may be turned on before running the assessment, just click the `Yes` button of the Oral Mode switch. It's turned off by default. For further explanation of this feature, please see <a href="#A13">**A-13**</a>.
 | | | **6.)** Click the `Start Assessment` button to start the assessment.
 | | | 
@@ -76,10 +76,8 @@ IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue 
 | | | **17.)** A Word List can be used only once per student.
 | | | **18.)** When running a VA on a Word List which contains words that were already tagged as either Core Sight or Sight word, those words will not be assessed again.
 | | | **19.)** Any assessed words of a student will be marked as Core word only if it matches any of that student's Interest Assessments responses.
-| | | **20.)** **Shortcut keys in VA:** <br> 'YES' =  `Y` or `←` _(Left arrow)_ key <br> 'NO' = `N` or `→` _(Right arrow)_ key <br> <br> '-' = `-`  or `↓` _(Down arrow)_ key <br> '+' = `+` or `↑` _(Up arrow)_ key <br> 'Redo Previous' = `R` key <br> 'STOP' = `S` key 
-| | |
-| | | **VA Report**
-| | | **18.)** 
+| | | **20.)** **Shortcut keys in VA:** <br> 'YES' =  `Y` or `←` _(Left arrow)_ key <br> 'NO' = `N` or `→` _(Right arrow)_ key <br> '-' = `-`  or `↓` _(Down arrow)_ key <br> '+' = `+` or `↑` _(Up arrow)_ key <br> 'Redo Previous' = `R` key <br> 'STOP' = `S` key
+| | | **21.) VA Report.** This is located also in Assessments' menu (`Assessments` -> `Vocabulary` -> `Index`).
 | | | 
 | | | _**Note:**_ _If an assessed word list is replaced with new words, the student should be able to take again that word list. Ideally the status of the VA would switch from closed to open (continue) HOWEVER running it would only display the words that were new and not previously ran._
 | | | 
