@@ -23,7 +23,7 @@
 <dl> <dd><a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. </dd> 
 <dl> <dd>**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. </dd>
 <dl> <dd><a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. </dd>
-<dl> <dd><a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word. </dd>
+<dl> <dd><a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word and, in turn, these words can only be now tagged as Oral or Unrecognized words depending on the student's response. </dd>
 <dl> <dd><a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
 <dl> <dd>&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that the student can read on sight.  </dd>
 <dl> <dd>&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that the student can read on sight. </dd>
