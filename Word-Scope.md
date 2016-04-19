@@ -159,6 +159,12 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |<a name="Feature"></a> **Feature Updates**
+<ul><li>[ ] </li> | |Auto-size Letter Boxes in WS To Not Overlap With 'Test' or 'X' Buttons ||[#1121](https://github.com/LearningStewards/ML/issues/1121#issue-148683387)
+<ul><li>[ ] </li> | |Apply Word Scope Changes ||[#1116](https://github.com/LearningStewards/ML/issues/1116#issue-148614476)
+<ul><li>[ ] </li> | |Repoint WS Sample Word Images to the Smaller Version ||[#1081](https://github.com/LearningStewards/ML/issues/1081#issue-147411228)
+<ul><li>[ ] </li> | |Cache Letter Mode Results ||[#1075](https://github.com/LearningStewards/ML/issues/1075#issue-147284982)
+<ul><li>[ ] </li> | |Adjust Letter Mode Layout in 1024x768 Resolution||[#1073](https://github.com/LearningStewards/ML/issues/1073#issue-147279558)
+<ul><li>[ ] </li> | |Background next word in Steward WS||[#1067](https://github.com/LearningStewards/ML/issues/1067#issue-146580801)
 <ul><li>[ ] </li> | |Add Letter Mode to Student Word Scope ||[#1051](https://github.com/LearningStewards/ML/issues/1051#issue-146148348)
 <ul><li>[ ] </li> | |Compress Word Images Upon Upload ||[#1040](https://github.com/LearningStewards/ML/issues/1040#issue-145557696)
 <ul><li>[ ] </li> | |Request From Background Next Word Data in Word Scope ||[#1039](https://github.com/LearningStewards/ML/issues/1039#issue-145557597)
@@ -166,23 +172,32 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 <ul><li>[ ] </li> | |Allow Left And Right Keyboard Arrows to Cycle Through a Focused Letter in Word Scope ||[#1037](https://github.com/LearningStewards/ML/issues/1037#issue-145555119)
 <ul><li>[ ] </li> | |Allow Letter Boxes to be Clickable in Word Scope to Cycle Through Pcue Patterns ||[#1036](https://github.com/LearningStewards/ML/issues/1036#issue-145554853)
 <ul><li>[ ] </li> | |Restrict Word Samples to K Lists in Steward Word Scope Letter Mode ||[#1035](https://github.com/LearningStewards/ML/issues/1035#issue-145554725)
-<ul><li>[ ] </li> | |Disable Right Click From Student Word Scope ||[#1034](https://github.com/LearningStewards/ML/issues/1034#issue-145554207)
 <ul><li>[ ] </li> | |Change Letter Mode in Steward Word Scope ||[#1032](https://github.com/LearningStewards/ML/issues/1032#issue-145550854)
-<ul><li>[ ] </li> | |Create a Red Underline For Groups That Are Neither Blends or Combines ||[#1030](https://github.com/LearningStewards/ML/issues/1030#issue-145056171)
-<ul><li>[ ] </li> | |Allow Pcue styling inside BL/CL grouping regardless of individual Pcue filters ||[#1027](https://github.com/LearningStewards/ML/issues/1027#issue-144872536)
 <ul><li>[ ] </li> | |Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope ||[#1021](https://github.com/LearningStewards/ML/issues/1021#issue-144201097)
-<ul><li>[ ] </li> | |Add Letter Mode to Steward Word Scope ||[#957](https://github.com/LearningStewards/ML/issues/957#issue-141613676)
 <ul><li>[ ] </li> | |Create Word Scope for Classroom ||[#916](https://github.com/LearningStewards/ML/issues/916#issue-140051514)
 <ul><li>[ ] </li> | |Define rules for Word Scope ||[#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766) _In Blocker_
 | | |
 | | | <a name="Bugs"></a>  **Issues/Bugs**
+<ul><li>[ ] </li> | |Fix Blank Page Output When Running WS In Both Students & Stewards Menu ||[#1125](https://github.com/LearningStewards/ML/issues/1125#issue-149103065)
+<ul><li>[ ] </li> | |Fix Bug on Transferring Letter Box Focus Even If a Drag Operation is Not Completed ||[#1115](https://github.com/LearningStewards/ML/issues/1115#issue-148592391)
+<ul><li>[ ] </li> | |Fix Bug on Missing Focused Letter Red Arrow on WS Sample Words (Staging Only) ||[#1113](https://github.com/LearningStewards/ML/issues/1113#issue-148571305)
+<ul><li>[ ] </li> | |Fix bug with previous word's letter boxes showing up in previous/next clicks ||[#1111](https://github.com/LearningStewards/ML/issues/1111#issue-148382484)
+<ul><li>[ ] </li> | |Fix Clear Screen Error When Loading Multi-Syllable Words In Generic WS ||[#1106](https://github.com/LearningStewards/ML/issues/1106#issue-148323921)
+<ul><li>[ ] </li> | |Missing Picture Samples For Combine/Blend/Specially Grouped Letters in WS ||[#1105](https://github.com/LearningStewards/ML/issues/1105#issue-148281160)
+<ul><li>[ ] </li> | |Fix WS Error That Appears After A Quick Multiple Click On Skip And Previous Buttons ||[#1104](https://github.com/LearningStewards/ML/issues/1104#issue-148259464)
+<ul><li>[ ] </li> | |Fix Bug on WS Segmentation View Where Done Words are Repeated Again ||[#1082](https://github.com/LearningStewards/ML/issues/1082#issue-147426553)
+<ul><li>[ ] </li> | |Make Sure Only Group Patterns With The Same Spelling Are Red Underlined ||[#1074](https://github.com/LearningStewards/ML/issues/1074#issue-147284882)
+<ul><li>[ ] </li> | |Fix Bug on Loading of Words in Student WS ||[#1066](https://github.com/LearningStewards/ML/issues/1066#issue-146570240)
 <ul><li>[ ] </li> | |Disable Right Click From Student Word Scope Segmentation View ||[#1047](https://github.com/LearningStewards/ML/issues/1047#issue-145989123)
 <ul><li>[ ] </li> | |Investigate Omitted Words From Generic Lists in Word Scope ||[#1033](https://github.com/LearningStewards/ML/issues/1033#issue-145554144)
-<ul><li>[ ] </li> | |Fix Bug on WS Lower Display - Not Turning Red When Dragged to a Properly Combined Letters ||[#1025](https://github.com/LearningStewards/ML/issues/1025#issue-144580434)
 <ul><li>[ ] </li> | |Exclude Survey Answers With an Invalid POS and Have No Picture as Word Scope Sample ||[#992](https://github.com/LearningStewards/ML/issues/992#issue-142976461)
 <ul><li>[ ] </li> | |Apply Layout Changes to Steward Word Scope ||[#982](https://github.com/LearningStewards/ML/issues/982#issue-142813640)
 <ul><li>[ ] </li> | |Allow Support for Hyphens in Word Scope ||[#920](https://github.com/LearningStewards/ML/issues/920#issue-140568655) (backlog)
 <ul><li>[ ] </li> | |Fix Bug on Word Scope Display with Multi Word Sample ||[#919](https://github.com/LearningStewards/ML/issues/919#issue-140153669) (backlog)
+
+
+
+
 
 <br> <br>
 <br> <br>
@@ -190,14 +205,19 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 IF | FF | <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
-<ul><li>[ ] </li> | |Fix Disabled Grade Field in Word Scope Assignment ||[#1000](https://github.com/LearningStewards/ML/issues/1000#issue-143192848)
+<ul><li>[x] </li> | |Disable Right Click From Student Word Scope ||[#1034](https://github.com/LearningStewards/ML/issues/1034#issue-145554207)
+<ul><li>[x] </li> | |Create a Red Underline For Groups That Are Neither Blends or Combines ||[#1030](https://github.com/LearningStewards/ML/issues/1030#issue-145056171)
+<ul><li>[x] </li> | |Allow Pcue styling inside BL/CL grouping regardless of individual Pcue filters ||[#1027](https://github.com/LearningStewards/ML/issues/1027#issue-144872536)
+<ul><li>[x] </li> | |Fix Bug on WS Lower Display - Not Turning Red When Dragged to a Properly Combined Letters ||[#1025](https://github.com/LearningStewards/ML/issues/1025#issue-144580434)
+<ul><li>[x] </li> | |Fix Disabled Grade Field in Word Scope Assignment ||[#1000](https://github.com/LearningStewards/ML/issues/1000#issue-143192848)
 <ul><li>[x] </li> | |Change Rules for Naming Word Scope Assignments ||[#997](https://github.com/LearningStewards/ML/issues/997#issue-143116856)
 <ul><li>[x] </li> | |Investigate/Fix a Letter Being Part of More Than One Pcue Pattern ||[#996](https://github.com/LearningStewards/ML/issues/996#issue-143116071)
-<ul><li>[ ] </li> | |Fix Bug With Generic Word Scope Assignments ||[#993](https://github.com/LearningStewards/ML/issues/993#issue-142986145)
+<ul><li>[x] </li> | |Fix Bug With Generic Word Scope Assignments ||[#993](https://github.com/LearningStewards/ML/issues/993#issue-142986145)
 <ul><li>[x] </li> | |Enable Delete Button for Generic Word Scope Assignments ||[#988](https://github.com/LearningStewards/ML/issues/988#issue-142911014)
 <ul><li>[x] </li> | |Associate Student When Running a Generic Word Scope Assignment ||[#981](https://github.com/LearningStewards/ML/issues/981#issue-142687973)
 <ul><li>[x] </li> | |Create Temp WS Assignment Creator From Generic List _(Update: Abandoned in favor of #929 and #934)_ ||[#974](https://github.com/LearningStewards/ML/issues/974#issue-142393356)
 <ul><li>[x] </li> | |Create an Alphabet for Word Scope _(Closing this one in favor of #957)_ ||[#958](https://github.com/LearningStewards/ML/issues/981#issue-142687973)
+<ul><li>[x] </li> | |Add Letter Mode to Steward Word Scope ||[#957](https://github.com/LearningStewards/ML/issues/957#issue-141613676)
 <ul><li>[x] </li> | |Fix WS Bug on Sample Picture Not Loading ||[#939](https://github.com/LearningStewards/ML/issues/939#issue-141181664)
 <ul><li>[x] </li> | |Create Generic Word Scope Assignment Creator ||[#934](https://github.com/LearningStewards/ML/issues/934#issue-140930466)
 <ul><li>[x] </li> | |Allow Manual Word Scope to Display Sample Words ||[#931](https://github.com/LearningStewards/ML/issues/931#issue-140902970)
