@@ -1,3 +1,2 @@
 # Home
-Vocabulary Assessments
-Word Scope
+https://github.com/randybagz/hello-world/wiki/Vocabulary-Assessments
