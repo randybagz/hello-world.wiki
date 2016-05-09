@@ -25,29 +25,29 @@
 <br><br>
 
 <a name="Scope"></a> **Scope**<br> <br>
-> Covers all functions, feature updates and development issues related to Word Scope.
+<dl> <dd> Covers all functions, feature updates and development issues related to Word Scope.</dd>
 
 <br> <br> 
-<a name="Definition"></a> **Definition of Terms**<br> <br>
-> **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. <br>
-**Steward Word Scope** - a Word Scope feature for Steward use. <br>
-**Manual Mode** - a Steward WS feature designed to manually check a word's proper PCUE. <br>
-**Letter Mode** - a Steward WS feature. An alphabetical view of all pcue styles with sample words and pictures. <br>
-**Student Word Scope** - a Word Scope feature for students. <br>
-**Student App WS Assignment** - a WS Assignment for a specific student. <br>
-**Generic App WS Assignment** -  a WS Assignment that can be used for any students. <br>
-**Segment** - syllable. <br>
-**Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words.
+<a name="Definition"></a> **Definition of Terms**
+<dl> <dd> **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. </dd>
+<dl> <dd> **Steward Word Scope** - a Word Scope feature for Steward use. </dd>
+<dl> <dd> **Manual Mode** - a Steward WS feature designed to manually check a word's proper PCUE. </dd>
+<dl> <dd> **Letter Mode** - a Steward WS feature. An alphabetical view of all pcue styles with sample words and pictures. </dd>
+<dl> <dd> **Student Word Scope** - a Word Scope feature for students. </dd>
+<dl> <dd> **Tailored App WS Assignment** - a WS Assignment for a specific student. </dd>
+<dl> <dd> **Generic App WS Assignment** -  a WS Assignment that can be used for any students. </dd>
+<dl> <dd> **Segment** - syllable. </dd>
+<dl> <dd> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
 
 <br> <br> 
 <a name="Purpose"></a> **Purpose** <br> <br>
-> This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words.
+<dl> <dd> This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words. </dd>
 
 <br> <br> 
-<a name="Users"> **Users**<br> <br>
-> **Admin** can create WS assignment for students but only for those that are under the logged in organization. <br>
-**Steward** can create WS assignment for students but only for those that are assigned to him/her and are under the logged in organization. <br>
-**Student** the examinee or the intended recipient of the generated WS assignment.
+<a name="Users"> **Users**
+<dl> <dd> **Admin** can create WS assignment for students but only for those that are under the logged in organization. </dd>
+<dl> <dd> **Steward** can create WS assignment for students but only for those that are assigned to him/her and are under the logged in organization. </dd>
+<dl> <dd> **Student** the examinee or the intended recipient of the generated WS assignment. </dd>
 
 <br> <br>
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented.* <br>
@@ -72,7 +72,7 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (6) letters to maintain its display integrity. Segments with more than six (6) letters will still be loaded but it will distort the display and may cover the side buttons._||[#486](https://github.com/LearningStewards/ML/issues/486#issue-116359690)
 | | | 
 | | | <a name="Sample"></a>  **Sample Words and Pictures** | | [#730](https://github.com/LearningStewards/ML/issues/730#issue-128478272)
-<ul><li>[x] </li> | | **5**) For each PCUE style of a letter, when selected, a maximum of four (4) sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each sample word pointing to the involved letter. This will serve as a guide for the student in choosing the correct PCUE style by relating its sound to the given examples.| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | **5**) For each PCUE style of a letter, when selected, a maximum of four (4) sample words with pictures, if there's any, will be displayed in a row at the top of the WS window. There will be a red arrow `↑` below each sample word pointing to the involved letter.| <a href="#F.2">**F.2**</a>
 <ul><li>[x] </li> | |For **Student Assignments**, the sample words will be filtered from the concerned student's ASW, thus, there maybe none or lesser than four (4) sample words that will be displayed. When there are more than four (4) sample words available, the first four (4) according to their order of appearance in the ASW list will be displayed.
 <ul><li>[x] </li> | |For both **Manual** & **Letter Modes**, the sample words will be filtered from the existing words located in `Settings`-> `Words`.<br> Sample words will be sorted using the simplest/shortest words first with pictures.| | [#931](https://github.com/LearningStewards/ML/issues/931#issue-140902970)
 | | |
@@ -151,7 +151,13 @@ IF | FF | <a name="C"></a>  C. Student Word Scope Specific Functions | Picture R
 | | |**(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_)
 | | |
 | | | **7**) Please refer to General Functions for other features or uses available for _“Student Assignment Mode”_.
+<br> <br>
+<br> <br>
 
+IF | FF | <a name="C"></a>  D. Word Scope in Classroom Mode Specific Functions | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
+| | |
+<ul><li>[x] </li> | | **1**) The Classroom Student WS is launched in the Students Menu (`Students` -> `Student App`).| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
 <br> <br>
 <br> <br>
 
