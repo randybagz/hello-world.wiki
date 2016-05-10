@@ -122,17 +122,17 @@ IF | FF | <a name="C"></a>  C. Student Word Scope Specific Functions | Picture R
 | | | 
 | | | **2.1) First**, through the Content menu (`Content` → `Exercises` → `Word Scope`).| <a href="#F.7">**F.7**</a>|[#430](https://github.com/LearningStewards/ML/issues/430#issue-112448578)
 | | | The following field or options should be filled out to filter the words in the assignment:
-| | | **(a) Student** - choose from a drop-down list provided| <a href="#F.8">**F.8**</a>
-| | | **(b) Grade** - currently disabled| <a href="#F.8">**F.8**</a>
-| | | **(c) From Generic Word Lists** - ticking the box will hide all the available options under _(d) "Student Words"_ including the _"Include Student's Survey Words"_ option. Only one Generic Word List category can be chosen from the list loaded in the "Options" box. <br> From here, if the "From Generic Word Lists" box is ticked, proceed directly to **(e) Focus**.| <a href="#F.8">**F.8**</a>, <a href="#F.13">**F.13**</a>| [#929](https://github.com/LearningStewards/ML/issues/929#issue-140899654)
-| | | **(d) Student Words** - the students ASW will be used here, filtered by the options selected below.| <a href="#F.8">**F.8**</a>
-| | | _(d-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight` - `Sight` - `Core Oral` - `Oral`<br>  <br> _(d-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` - `Grade` - `Category` | <a href="#F.8">**F.8**</a>
-| | | After selecting a button, filtered options will be loaded in the `Options` box located below _(d-2)_ as follows: <br> For `Aggregate` - student's completed Vocabulary Assessments per grade and category <br>  For `Grade` - student's completed Vocabulary Assessments per grade <br> For `Category` - student's completed Vocabulary Assessments per category  <br> You may choose one (1), several or all of the loaded options in the box  | <a href="#F.8">**F.8**</a>
-| | | You may also opt to include student's survey words by clicking the provided checkbox.||[#497](https://github.com/LearningStewards/ML/issues/497#issue-116566903)
-| | | **(e) Focus** - choose only one (1) among provided options. The assignment will only include words that has the chosen pcue style.| <a href="#F.8">**F.8**</a>
-| | | **(f) Manual Override** - to filter pcue manually: <br> Click appropriate checkbox to customize filtering of pcue styles among the following: <br> _(f-1) Filter by Pcue: Include_ (select all that apply) <br> _(f-2) Print Pcue Examples_ <br> _(f-3) Filter by Pcue: Exclude_ (select all that apply) <br> _(f-4)Output Pcues_ (select all that apply)| <a href="#F.8">**F.8**</a> , <a href="#F.14">**F.14**</a>
-| | | **(g) Output Format** - select among the following: <br> "Student App Assignment" a tailored assignment intended for a specific student initially selected in **(a) Student** field; <br> "Generic App Assignment" available only when **(c) From Generic Word Lists** box is selected, this will create an assignment that can be used for any student; <br> "text list" will generate a text file of all word that will be included in the assignment based on the options selected.| <a href="#F.8">**F.8**</a>
-| | | **(h) `Create` Button** - click when done. | <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> **(a) Student** - choose from a drop-down list provided </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> **(b) Grade** - currently disabled </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> **(c) From Generic Word Lists** - ticking the box will hide all the available options under _(d) "Student Words"_ including the _"Include Student's Survey Words"_ option. Only one Generic Word List category can be chosen from the list loaded in the "Options" box. <br> From here, if the "From Generic Word Lists" box is ticked, proceed directly to **(e) Focus**. </dd>| <a href="#F.8">**F.8**</a>, <a href="#F.13">**F.13**</a>| [#929](https://github.com/LearningStewards/ML/issues/929#issue-140899654)
+| | |<dl> <dd> **(d) Student Words** - the students ASW will be used here, filtered by the options selected below. </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> _(d-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight` - `Sight` - `Core Oral` - `Oral` </dd> <br> <dl> <dd>_(d-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` - `Grade` - `Category`  </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> After selecting a button, filtered options will be loaded in the `Options` box located below _(d-2)_ as follows: <br> <br> For `Aggregate` - student's completed Vocabulary Assessments per grade and category <br>  For `Grade` - student's completed Vocabulary Assessments per grade <br> For `Category` - student's completed Vocabulary Assessments per category  <br> You may choose one (1), several or all of the loaded options in the box  </dd> | <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> You may also opt to include student's survey words by clicking the provided checkbox. </dd>||[#497](https://github.com/LearningStewards/ML/issues/497#issue-116566903)
+| | |<dl> <dd> **(e) Focus** - choose only one (1) among provided options. The assignment will only include words that has the chosen pcue style. </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> **(f) Manual Override** - to filter pcue manually: <br> Click appropriate checkbox to customize filtering of pcue styles among the following: <br> <br> _(f-1) Filter by Pcue: Include_ (select all that apply) <br> _(f-2) Print Pcue Examples_ <br> _(f-3) Filter by Pcue: Exclude_ (select all that apply) <br> _(f-4)Output Pcues_ (select all that apply) </dd>| <a href="#F.8">**F.8**</a> , <a href="#F.14">**F.14**</a>
+| | |<dl> <dd> **(g) Output Format** - select among the following: <br> "Student App Assignment" a tailored assignment intended for a specific student initially selected in **(a) Student** field; <br> "Generic App Assignment" available only when **(c) From Generic Word Lists** box is selected, this will create an assignment that can be used for any student; <br> "text list" will generate a text file of all word that will be included in the assignment based on the options selected. </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> **(h) `Create` Button** - click when done.  </dd>| <a href="#F.8">**F.8**</a>
 | | | 
 | | | **2.2) Second**, through the Students Dashboard (`Students` → `Dashboard` → within the following column: `SWS` - `SWME` - `Reading` - `Generic` -&- `Snaps-Density`). All misread words of a selected completed Reading Assessment under each column, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. <br>| <a href="#F.9">**F.9**</a>, <a href="#F.10">**F.10**</a>
 | | | 
@@ -142,22 +142,22 @@ IF | FF | <a name="C"></a>  C. Student Word Scope Specific Functions | Picture R
 <ul><li>[ ] </li> |<ul><li>[ ] </li>  | <a name="Name"></a>  **WS Assignment Naming Convention**| | [#997](https://github.com/LearningStewards/ML/issues/997#issue-143116856)
 | | | Refer to **"C. Student Assignment Mode Specific Functions #2"**
 | | | **5)** Document name prefix:
-| | |**(a)** If there is only one selected list - `Category`, `Grade` or Word List for `Aggregate`, it should be the starting name of the assignment (e.g. _K - Basics_)
-| | |**(b)** If all the lists are selected, it should start with **"AGG - ALL"**
-| | |**(c)** If there is more than one list selected but not all, it should start with **"AGG - PART"**
+| | |<dl> <dd> **(a)** If only one list in the `Options` box is selected - either one `Category`, `Grade` or Word List for `Aggregate`, the name of the selected list should be the starting name of the assignment (e.g. _Basics_, _Grade K_ or _K - Basics_) </dd> 
+| | |<dl> <dd> **(b)** If all the lists are selected, it should start with **"AGG - ALL"** </dd>
+| | |<dl> <dd> **(c)** If there are more than one list selected but not all, it should start with **"AGG - PART"** </dd>
 | | |**6)** Document name suffix:_
-| | |**(a)** If _"Include Student Survey Words"_ is selected, then we add a suffix **"SSW"**
-| | |**(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. _LN_)
-| | |**(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_)
+| | |<dl> <dd> **(a)** If _"Include Student Survey Words"_ is selected, then we add a suffix **"SSW"** </dd>
+| | |<dl> <dd> **(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. _LN_) </dd>
+| | |<dl> <dd> **(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_) </dd>
 | | |
 | | | **7**) Please refer to General Functions for other features or uses available for _“Student Assignment Mode”_.
 <br> <br>
 <br> <br>
 
-IF | FF | <a name="C"></a>  D. Word Scope in Classroom Mode Specific Functions | Picture Ref. | Related Issue #
+IF | FF | <a name="C"></a>  D. WS in Classroom Mode Specific Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
-<ul><li>[x] </li> | | **1**) The Classroom Student WS is launched in the Students Menu (`Students` -> `Student App`).| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
+<ul><li>[x] </li> | | **1**) 
 <br> <br>
 <br> <br>
 
