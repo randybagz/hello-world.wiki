@@ -5,9 +5,6 @@ Buttons using btn-default:<br>
 2. upload <br>
 3. export 
 <br><br>
-**IF (Implemented Feature) - check designates rule is confirmed or implemented with no issues.*
-**FF (Future Feature) - check designates rule is part of a non-implemented possible future feature.*
-<br><br>
 
 
 Buttons|Apps Page/s Using Each Button|Remarks
