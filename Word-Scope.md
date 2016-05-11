@@ -24,7 +24,7 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
-<a name="Scope"></a> **Scope**<br> <br>
+<a name="Scope"></a> **Scope**
 <dl> <dd> Covers all functions, feature updates and development issues related to Word Scope.</dd>
 
 <br> <br> 
@@ -41,7 +41,7 @@
 <dl> <dd> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
 
 <br> <br> 
-<a name="Purpose"></a> **Purpose** <br> <br>
+<a name="Purpose"></a> **Purpose**
 <dl> <dd> This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words. </dd>
 
 <br> <br> 
@@ -58,17 +58,17 @@
 IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | 
-| | | These are the common functions applicable for both **Manual** and **Student Assignment Modes**, which will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638), [#385](https://github.com/LearningStewards/ML/issues/385)
+| | | These are the common functions applicable for both **Manual** and **Student Assignment Modes**. Specific features & functions will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638), [#385](https://github.com/LearningStewards/ML/issues/385)
 | | | 
 | | | <a name="Segment"></a> **Word Segmentation View** | <a href="#F.1">**F.1**</a> |[#439](https://github.com/LearningStewards/ML/issues/439)
 <ul><li>[x] </li> | |**1**) The Word Segmentation View will be loaded first if the assessed word has more than one (**1**) segment. Here, segments of the assessed word should be properly identified to move on to the **Main WS View**.
-<ul><li>[x] </li> | |**2**) Click the small triangle `▲` button, which is separating each letter of the assessed word, to indicate the proper placement/grouping of each segment. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551)
+<ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking the small triangle `▲` button which is separating each letter of the assessed word. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551)
 | | | 
 | | | <a name="Main"></a>  **Main Word Scope View**
 <ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the main WS view will be automatically loaded.| <a href="#F.2">**F.2**</a>  
 | | | **4**) The assessed word will then be displayed in two (**2**):
-<ul><li>[x] </li> | | the **upper display** - shows the word as a whole, separated by a dot _"•"_ in-between segments, as necessary. Here, the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;| <a href="#F.2">**F.2**</a>
-<ul><li>[x] </li> | | and the **lower display** - where each letter is placed in boxes and can only be viewed per segment. Here is where the student can browse and select PCUE styles per letter using the navigation arrow `‹›` provided per box. To view/load the segment desired in the lower display, just click on its related segment in the upper display.| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | The **upper display** - shows the word as a whole, separated by a dot _"•"_ in-between segments, as necessary. Here, the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | The **lower display** - where each letter is placed in boxes and can only be viewed per segment, is where the user can browse and select a PCUE style per letter. Navigation arrows `‹›` are provided per box to cycle through available PCUE styles or the user may also use the keyboards letter `P` when focus, a red arrow `↑` below the boxes, is pointing on the desired letter or box. Pressing the left or right arrow (`←` `→`) key in the keyboard will move the focus from each letters to the right or left as well. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display or press the up arrow key `↑` in the keyboard to move the selection to the Upper display and use the left or right arrow (`←` `→`) key to move within the segments then, once the desired segment is selected, press the down arrow `↓` key to load the said segment and transfer the focus back to the lower display.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | |
 | | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (**6**) letters to maintain its display integrity. Segments with more than six (**6**) letters will still be loaded but it may distort the display and may cover the side buttons._||[#486](https://github.com/LearningStewards/ML/issues/486)
 | | | 
@@ -82,13 +82,13 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | | **7**) The box boundary lines as well as the letter inside will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
 | | | 
 | | | <a name="Test"></a>  **The Test Button**
-<ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a check `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assignment is done.| <a href="#F.2">**F.2**</a> |[#551](https://github.com/LearningStewards/ML/issues/551), [#426](https://github.com/LearningStewards/ML/issues/426)
+<ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a check `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assignment is done. This button can be clicked using the mouse or by simply pressing the `Enter` key in the keyboard.| <a href="#F.2">**F.2**</a> |[#551](https://github.com/LearningStewards/ML/issues/551), [#426](https://github.com/LearningStewards/ML/issues/426) [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | | 
 | | | <a name="H"></a> **Keyboard `H` Key as a Hint**  ||[#523](https://github.com/LearningStewards/ML/issues/523)
 <ul><li>[x] </li> | | **9**) Holding down letter `H` in the keyboard will activate 'Hint' and will show the correctly segmented word in Segmentation view or the correctly PCUED word in main WS view, for as long as the said key is pressed.
 | | | 
 | | | <a name="X"></a>  **The `X` Button**
-<ul><li>[x] </li> | | **10**) The `X` button on the lower left corner, when clicked, will close the WS component.| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | **10**) The `X` button on the lower left corner, when clicked, will close the WS component. Pressing `CTRL` + `X` keys in the keyboard will also do the same.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
 
 <br> <br>
 <br> <br>
@@ -137,7 +137,7 @@ IF | FF | <a name="C"></a>  C. Student Word Scope Specific Functions | Picture R
 | | | 
 | | | **2.2) Second**, through the Students Dashboard (`Students` → `Dashboard` → within the following column: `SWS` - `SWME` - `Reading` - `Generic` -&- `Snaps-Density`). All misread words of a selected completed Reading Assessment under each column, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. <br>| <a href="#F.9">**F.9**</a>, <a href="#F.10">**F.10**</a>
 | | | 
-<ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list.| <a href="#F.2">**F.2**</a>|[#470](https://github.com/LearningStewards/ML/issues/470)
+<ul><li>[x] </li> | | **3**) The `Skip`/`Previous` buttons are used to navigate through the loaded word list. Pressing `CTRL` + left or right arrow (`←` `→`) key in the keyboard can also be use to navigate through words in the WS assignment.| <a href="#F.2">**F.2**</a>|[#470](https://github.com/LearningStewards/ML/issues/470)|[#1116](https://github.com/LearningStewards/ML/issues/1116)
 <ul><li>[x] </li> | | **4**) On going WS assignment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments.
 | | |
 <ul><li>[ ] </li> |<ul><li>[ ] </li>  | <a name="Name"></a>  **WS Assignment Naming Convention**| | [#997](https://github.com/LearningStewards/ML/issues/997)
