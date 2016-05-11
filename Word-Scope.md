@@ -8,7 +8,7 @@
 <a href="#Segment"> &nbsp;&nbsp; **Word Segmentation View**</a> <br>
 <a href="#Main"> &nbsp;&nbsp; **Main Word Scope View**</a> <br>
 <a href="#Sample"> &nbsp;&nbsp; **Sample Words and Pictures**</a> <br>
-<a href="#Blend"> &nbsp;&nbsp; **Legal Blend/Combine**</a> <br>
+<a href="#Blend"> &nbsp;&nbsp; **Legal Blend/Combine/Specially Grouped**</a> <br>
 <a href="#Test"> &nbsp;&nbsp; **The Test Button**</a> <br>
 <a href="#H"> &nbsp;&nbsp; **Keyboard `H` Key as a Hint**</a> <br>
 <a href="#X"> &nbsp;&nbsp; **The `X` Button**</a> <br> <br>
@@ -80,9 +80,9 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | |For **Manual WS** in Stewards menu, the sample words will be filtered from the existing words located in `Settings`-> `Words`.<br> Sample words will be sorted using the simplest/shortest words first with pictures.| | [#931](https://github.com/LearningStewards/ML/issues/931)
 <ul><li>[x] </li> | |For **Letter Mode**, the sample words will be filtered from all grade K Word Lists.| | [#1035](https://github.com/LearningStewards/ML/issues/1035)
 | | |
-| | | <a name="Blend"></a> **Legal Blend/Combine/Special Group**
-<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine/Special group.| <a href="#F.2">**F.2**</a>
-<ul><li>[x] </li> | | **7**) The box boundary lines as well as the letter inside will turn red when dragged to a wrong letter or if it's not at all part of a legal blend/combine. If the letters are legal Blend/Combine/Special group, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
+| | | <a name="Blend"></a> **Legal Blend/Combine/Specially Grouped**
+<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine/Specially Grouped.| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | **7**) The box boundary lines as well as the letter inside will turn red when dragged to a wrong letter or if it's not at all part of a legal Blend/Combine/Specially Grouped. If the letters are legal Blend/Combine/Specially Grouped, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
 | | | 
 | | | <a name="Test"></a>  **The Test Button**
 <ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a check `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assignment is done. This button can be clicked using the mouse or by simply pressing the `Enter` key in the keyboard.| <a href="#F.2">**F.2**</a> |[#551](https://github.com/LearningStewards/ML/issues/551), [#426](https://github.com/LearningStewards/ML/issues/426) [#1116](https://github.com/LearningStewards/ML/issues/1116)
