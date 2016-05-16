@@ -58,7 +58,7 @@
 IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | 
-| | | These are the common functions applicable for both **Manual** and **Student Assignment Modes**. Specific features & functions will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638), [#385](https://github.com/LearningStewards/ML/issues/385)
+| | | These are the common functions applicable for both **Student Assignment** and  **Steward Modes**. Specific features & functions of the different WS exercises will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638), [#385](https://github.com/LearningStewards/ML/issues/385)
 | | | 
 | | | <a name="Segment"></a> **Word Segmentation View** | <a href="#F.1">**F.1**</a> |[#439](https://github.com/LearningStewards/ML/issues/439)
 <ul><li>[x] </li> | |**1**) The Word Segmentation View will be loaded first if the assessed word has more than one (**1**) segment. Here, segments of the assessed word should be properly identified to move on to the **Main WS View**.
@@ -169,6 +169,9 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |<a name="Feature"></a> **Feature Updates**
+<ul><li>[ ] </li> | |Apply Steward Word Scope UI Changes ||[#1327](https://github.com/LearningStewards/ML/issues/1327)
+<ul><li>[ ] </li> | |Cache WS Letter Mode in Regular Mode ||[#1322](https://github.com/LearningStewards/ML/issues/1322)
+<ul><li>[ ] </li> | |Remove View Button When Running Steward WS Classroom Assignment Mode ||[#1321](https://github.com/LearningStewards/ML/issues/1321)
 <ul><li>[ ] </li> | |Exclude Words From Being WS Sample ||[#1298](https://github.com/LearningStewards/ML/issues/1298)
 <ul><li>[ ] </li> | |Distribute Samples to Get the Highest Coverage in Classroom Word Scope ||[#1296](https://github.com/LearningStewards/ML/issues/1296)
 <ul><li>[ ] </li> | |Apply UI Changes to WS Assignment Creator ||[#1268](https://github.com/LearningStewards/ML/issues/1268)
@@ -178,6 +181,11 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 <ul><li>[ ] </li> | |Define rules for Word Scope ||[#164](https://github.com/LearningStewards/ML/issues/164) _In Blocker_
 | | |
 | | | <a name="Bugs"></a>  **Issues/Bugs**
+<ul><li>[ ] </li> | |Fix Bug on Classroom Generic WS Assignment  ||[#1337](https://github.com/LearningStewards/ML/issues/1337)
+<ul><li>[ ] </li> | |Missing Letter B common PCUE in the Letter Mode PCUE String ||[#1328](https://github.com/LearningStewards/ML/issues/1328)
+<ul><li>[ ] </li> | |Fix Bug Related to The Use of `CTRL` + `X` While in Steward WS ||[#1324](https://github.com/LearningStewards/ML/issues/1324)
+<ul><li>[ ] </li> | |Fix Problem with WS Sample Not Displaying Image ||[#1312](https://github.com/LearningStewards/ML/issues/1312)
+<ul><li>[ ] </li> | |Fix Letter Mode Not Loading in Non-classroom Mode ||[#1311](https://github.com/LearningStewards/ML/issues/1311)
 <ul><li>[ ] </li> | |Fix Loading Issues in WS When Using a Long Monosyllabic Word ||[#1157](https://github.com/LearningStewards/ML/issues/1157)
 <ul><li>[ ] </li> | |Fix Bug on Loading of Words in Student WS ||[#1066](https://github.com/LearningStewards/ML/issues/1066)
 <ul><li>[ ] </li> | |Disable Right Click From Student Word Scope Segmentation View ||[#1047](https://github.com/LearningStewards/ML/issues/1047)
