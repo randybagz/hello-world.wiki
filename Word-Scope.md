@@ -4,6 +4,7 @@
 <a href="#Definition">**Definition of Terms**</a> <br>
 <a href="#Purpose">**Purpose**</a> <br>
 <a href="#Users">**Users**</a> <br> <br>
+
 <a href="#A">**General Functions**</a> <br>
 <a href="#Segment"> &nbsp;&nbsp; **Word Segmentation View**</a> <br>
 <a href="#Main"> &nbsp;&nbsp; **Main Word Scope View**</a> <br>
@@ -12,14 +13,20 @@
 <a href="#Test"> &nbsp;&nbsp; **The Test Button**</a> <br>
 <a href="#H"> &nbsp;&nbsp; **Keyboard `H` Key as a Hint**</a> <br>
 <a href="#X"> &nbsp;&nbsp; **The `X` Button**</a> <br> <br>
+
 <a href="#B">**Steward Word Scope Specific Functions**</a> <br> 
 <a href="#Manual"> &nbsp;&nbsp; **Manual Mode**</a> <br> 
 <a href="#Letter"> &nbsp;&nbsp; **Letter Mode**</a> <br> <br>
+
 <a href="#C">**Student Word Scope Specific Functions**</a> <br> 
 <a href="#Name"> &nbsp;&nbsp; **WS Assignment Naming Convention**</a> <br> <br>
+
+<a href="#C">**Classroom Word Scope Specific Functions**</a> <br>
+
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
 <a href="#Feature"> &nbsp;&nbsp; **Outstanding Feature Updates**</a> <br> 
 <a href="#Bugs">**Outstanding Issues/Bugs**</a> <br> <br>
+
 <a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br> 
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
@@ -61,14 +68,14 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | | These are the common functions applicable for both **Student Assignment** and  **Steward Modes**. Specific features & functions of the different WS exercises will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638), [#385](https://github.com/LearningStewards/ML/issues/385)
 | | | 
 | | | <a name="Segment"></a> **Word Segmentation View** | <a href="#F.1">**F.1**</a> |[#439](https://github.com/LearningStewards/ML/issues/439)
-<ul><li>[x] </li> | |**1**) The Word Segmentation View will be loaded first if the assessed word has more than one (**1**) segment. Here, segments of the assessed word should be properly identified to move on to the **Main WS View**.
-<ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking one of the small triangle `▲` button which is separating each letter of the assessed word. If a segment is erroneously pinpointed, the clicked triangle `▲` button will turn orange and a `Try Again` notification will pop up. For every segment properly identified, a check `√` symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551)
+<ul><li>[x] </li> | |**1**) If the assessed word has more than one (**1**) segment the **Word Segmentation View** will be loaded first.
+<ul><li>[x] </li> | |**2**) Indicate the proper placement/grouping of each segment by clicking one of the small triangle **`▲`** button which is separating each letter of the assessed word. You can also use the left or right arrow (**`←` `→`**) key in the keyboard to move through the triangle **`▲`** buttons and then press the enter key. If a segment is erroneously pinpointed, the selected triangle **`▲`** button will turn orange and a **`Try Again`** notification will pop up. For every segment properly identified, a check **`√`** symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551) [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | | 
 | | | <a name="Main"></a>  **Main Word Scope View**
 <ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the **Main WS View** will be automatically loaded.| <a href="#F.2">**F.2**</a>  
 | | | **4**) The assessed word will then be displayed in two (**2**):
-<ul><li>[x] </li> | | The **upper display** - shows the word as a whole, separated by a dot _"•"_ in-between segments, as necessary. Here, the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;| <a href="#F.2">**F.2**</a>
-<ul><li>[x] </li> | | The **lower display** - is where the user can browse and select a PCUE style per letter. Each letter is placed in boxes and can only be viewed per segment. To cycle through available PCUE styles of a letter, the user may use the navigation arrows `‹›` provided per box  or simply press the keyboard's letter `P` when focus, a red arrow `↑` below a box, is pointing on the desired letter. Pressing the left or right arrow (`←` `→`) key in the keyboard will move the focus from each letters to the right or left as well. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display or do the following - press the up arrow key `↑` in the keyboard to move the selection from the lower display boxes to the Upper display, then press the left or right arrow (`←` `→`) key to move within the segments, once the desired segment is selected, press the down arrow `↓` key to load the said segment and transfer the focus back to the lower display.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
+<ul><li>[x] </li> | | The **upper display** - shows the word as a whole, separated by a dot **"•"** in-between segments, as necessary. Here, the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | The **lower display** - is where the user can browse and select a PCUE style per letter. Each letter is placed in boxes and can only be viewed per segment. To cycle through available PCUE styles of a letter, the user may use the navigation arrows **`‹›`** provided per box  or simply press the keyboard's letter **`P`** when focus, a red arrow **`↑`** below a box, is pointing on the desired letter. Pressing the left or right arrow (**`←` `→`**) key in the keyboard will move the focus from each letters to the right or left as well. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display or do the following - press the up arrow key **`↑`** in the keyboard to move the selection from the lower display boxes to the Upper display, then press the left or right arrow (**`←` `→`**) key to move within the segments, once the desired segment is selected, press the down arrow **`↓`** key to load the said segment and transfer the focus back to the lower display.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | |
 | | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (**6**) letters to maintain its display integrity. Segments with more than six (**6**) letters will still be loaded but it may distort the display and may cover the side buttons._||[#486](https://github.com/LearningStewards/ML/issues/486) [#1121](https://github.com/LearningStewards/ML/issues/1121)
 | | | 
