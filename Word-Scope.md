@@ -118,8 +118,7 @@ IF | FF | <a name="B"></a>  B. Steward Word Scope Specific Functions | Picture R
 | | | <a name="Letter"></a> **Letter Mode**  ||[#957](https://github.com/LearningStewards/ML/issues/957#issue-141613676)
 <ul><li>[x] </li> | | **5**) Clicking the `A` Letter Mode button located at the upper left corner of the Stewards WS set-up page window will load _Letter Mode_.| <a href="#F.5">**F.5**</a>
 <ul><li>[x] </li> | | **6**) The Alphabet, placed at the bottom of the page, is clickable per letter. Once a letter is selected, all available PCUE strings for that letter existing in the word source will be loaded. This will be grouped in three as applicable. <br> <br> _At the left side are:_ (1) Bold/Alpha, (2) Black/Common (3) Gray/Silent and (4)SCHWA/Smaller. <br> _At the middle are:_ (1) Similar/Stretched-Scrunched-Rotated and (2) Dissimilar/Elevated-Lowered. <br> _At the right side are:_ (1) Combinations, (2) Blends and (3) Specially Grouped Letters <br> <br> Selecting one of the PCUE will load a maximum  of four (**4**) sample words and pictures for that PCUE depending on the availability in the word source.| <a href="#F.5">**F.5**</a>
-| | |
-<ul><li>[x] </li> | | **7**) Word source for Letter mode may vary depending on the apps set-up. <br> <br> Regular mode: _all grade **K** Word List_ <br> Student mode: _student's ASW_ <br> Classroom mode (Vocabulary Source - Classroom): _All class students' ASW_ <br> Classroom mode (Vocabulary Source - Word List): _all grade **K** Word List_| <a href="#F.5">**F.5**</a>
+<ul><li>[x] </li> | | **7**) Word source for Letter mode may vary depending on the apps set-up. <br> <br> Regular mode: _all grade **K** Word List_ <br> Student mode: _student's ASW_ <br> Classroom mode with Vocabulary Source <br> &nbsp;&nbsp; Classroom: _All class students' ASW_ <br> &nbsp;&nbsp; Word List: _all grade **K** Word List_| <a href="#F.5">**F.5**</a>
 
 <br> <br>
 <br> <br>
