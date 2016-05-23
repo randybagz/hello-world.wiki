@@ -69,16 +69,15 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | | These are the common functions applicable for both **Student Assignment** and  **Steward Modes**. Specific features & functions of the different WS exercises will be discussed in details separately.| | [#164](https://github.com/LearningStewards/ML/issues/164#issue-87022766), [#638](https://github.com/LearningStewards/ML/issues/638), [#385](https://github.com/LearningStewards/ML/issues/385)
 | | | 
 | | | <a name="Segment"></a> **Word Segmentation View** | <a href="#F.1">**F.1**</a> |[#439](https://github.com/LearningStewards/ML/issues/439)
-<ul><li>[x] </li> | |**1**) If the assessed word has more than one (**1**) <a href="#Syllable">**segment**</a> the **Word Segmentation View** will be loaded first.
+<ul><li>[x] </li> | |**1**) If the assessed word has more than one (**1**) <a href="#Syllable">**segment**</a>, the **Word Segmentation View** will be loaded first.
 <ul><li>[x] </li> | |**2**) To indicate the proper placement/grouping of each segment, just click one of the small triangle **`▲`** buttons which is separating each letter of the assessed word. You can also use the left or right arrow (**`←` `→`**) key in the keyboard to move through the triangle **`▲`** buttons and then press the **`Enter`** key. If a segment is erroneously pinpointed, the selected triangle **`▲`** button will turn orange and a **`Try Again`** notification will pop up. For every segment properly identified, a check **`√`** symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551) [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | | 
 | | | <a name="Main"></a>  **Main Word Scope View**
 <ul><li>[x] </li> | | **3**) Once all segments are properly recognized, or, if the word have only one segment, the **Main WS View** will be automatically loaded.| <a href="#F.2">**F.2**</a>  
 | | | **4**) The assessed word will then be displayed in two (**2**):
 <ul><li>[x] </li> | | The **upper display** - shows the word as a whole, separated by a dot **"•"** in-between segments, as necessary. Here, the current state of the word in WS is shown, meaning, any changes made on each letter in the lower display will be reflected here;| <a href="#F.2">**F.2**</a>
-<ul><li>[x] </li> | | The **lower display** - is where the user can browse and select a <a href="#PCUE">**PCUE**</a> style per letter. Each letter is placed in boxes and can only be viewed per segment. To cycle through available PCUE styles of a letter, the user may use the navigation arrows **`‹›`** provided per box  or simply press the keyboard's letter **`P`** when focus, a red arrow **`↑`** below a box, is pointing on the desired letter. Pressing the left or right arrow (**`←` `→`**) key in the keyboard will move the focus from each letters to the right or left as well. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display or do the following - press the up arrow key **`↑`** in the keyboard to move the selection from the lower display boxes to the Upper display, then press the left or right arrow (**`←` `→`**) key to move within the segments, once the desired segment is selected, press the down arrow **`↓`** key to load the said segment and transfer the focus back to the lower display.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
-| | |
-| | <ul><li>[ ] </li> | **Note:** _Currently, the lower display can only accommodate a maximum of six (**6**) letters to maintain its display integrity. Segments with more than six (**6**) letters will still be loaded but it may distort the display and may cover the side buttons._||[#486](https://github.com/LearningStewards/ML/issues/486) [#1121](https://github.com/LearningStewards/ML/issues/1121)
+<ul><li>[x] </li> | | The **lower display** - is where the user can browse and select a <a href="#PCUE">**PCUE**</a> style per letter. Each letter is placed in boxes and can only be viewed per segment. To cycle through available PCUE styles of a letter, the user may use the navigation arrows **`‹›`** provided per box  or simply press the keyboard's letter **`P`** when focus, a red arrow **`↑`** below a box, is pointing on the desired letter. Pressing the left or right arrow (**`←` `→`**) key in the keyboard will move the focus from each letters to the right or left as well. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display, or, do the following - press the up arrow key **`↑`** in the keyboard to move the selection from the lower display boxes to the Upper display, then press the left or right arrow (**`←` `→`**) key to move within the segments, once the desired segment is selected, press the down arrow **`↓`** key to load the said segment and transfer the focus back to the lower display.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
+| <ul><li>[x] </li> ||The lower display can accommodate long monosyllabic words. Boxes will be automatically resized to fit the screen.||[#486](https://github.com/LearningStewards/ML/issues/486) [#1121](https://github.com/LearningStewards/ML/issues/1121) [#1157](https://github.com/LearningStewards/ML/issues/1157)
 | | | 
 | | | <a name="Sample"></a>  **Sample Words and Pictures** | | [#730](https://github.com/LearningStewards/ML/issues/730) [#864](https://github.com/LearningStewards/ML/issues/864)
 <ul><li>[x] </li> | | **5**) For each PCUE style of a letter, when selected, a maximum of four (**4**) sample words with pictures, if there's any, will be displayed in a row at the upper part of the WS window. There will be a red arrow **`↑`** below each sample word pointing to the involved letter.| <a href="#F.2">**F.2**</a>
@@ -88,17 +87,17 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 <ul><li>[x] </li> | |For **Manual WS** in Stewards menu, the sample words will be filtered from the existing words located in `Settings`-> `Words`.<br> Sample words will be sorted using the simplest/shortest words first with pictures.| | [#931](https://github.com/LearningStewards/ML/issues/931)
 <ul><li>[x] </li> | |For **Letter Mode**, the sample words will be filtered from all grade K Word Lists.| | [#1035](https://github.com/LearningStewards/ML/issues/1035)
 | | | **Classroom Mode**
-<ul><li>[x] </li> | |There are two sources of sample words available for a class dependent on the Vocabulary Source chosen. But this option is available for Admin only. <br> <br> **First:** When Vocabulary Source is set to Classroom (**`Settings`** -> **`Classroom Setup`** -> **`Vocabulary Source:Classroom`**), the sample words will be taken from ASWs of all students in the class. <br> <br>**1st sample**_ will be selected from the most common words in the ASWs of all the students in the class.<br> _**2nd sample**_ will be taken using the same process in the 1st sample but this time, only from ASWs of students excluding the ones to whom the 1st sample was taken. <br> **3rd** and **4th sample** will repeat 2nd sample process.<br><br> Should there be no other available students to sourced out the sample, it will be taken from the most common words of the class irregardless from which students it is from.<br> <br> **Second:** When Vocabulary Source is set to Word List (**`Settings`** -> **`Classroom Setup`** -> **`Vocabulary Source:Word List`**), sample words will be taken from the grade **K** Word List. | | [#1250](https://github.com/LearningStewards/ML/issues/1250) [#1296](https://github.com/LearningStewards/ML/issues/1296)
+<ul><li>[x] </li> | |There are two sources of sample words available for a class dependent on the Vocabulary Source chosen. But this option is available for Admin only. <br> <br> **First:** When Vocabulary Source is set to Classroom (**`Settings`** -> **`Classroom Setup`** -> **`Vocabulary Source:Classroom`**), the sample words will be taken from ASWs of all students in the class. To present sample words that are common to all students, the following rules are applied in picking the words to use:  <br> <br>**1st sample**_ will be selected from the most common words in the ASWs of all the students in the class.<br> _**2nd sample**_ will be taken using the same process in the 1st sample but this time, only from ASWs of students not covered in the 1st sample. <br> **3rd** and **4th sample** will repeat the 2nd sample process. Should there be no other available students to sourced out the sample, the 1st sample rule will apply.<br> <br> **Second:** When Vocabulary Source is set to Word List (**`Settings`** -> **`Classroom Setup`** -> **`Vocabulary Source:Word List`**), sample words will be taken from the grade **K** Word List. | | [#1250](https://github.com/LearningStewards/ML/issues/1250) [#1296](https://github.com/LearningStewards/ML/issues/1296)
 | | |
 | | | <a name="Blend"></a> **Legal Blend/Combine/Specially Grouped**
-<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine/Specially Grouped.| <a href="#F.2">**F.2**</a>
-<ul><li>[x] </li> | | **7**) The box boundary lines as well as the letter inside will turn red when dragged to a wrong letter or if it's not at all part of a legal Blend/Combine/Specially Grouped. If the letters are legal Blend/Combine/Specially Grouped, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
+<ul><li>[x] </li> | | **6**) The lower display boxes can be dragged to adjacent letters to form a legal Blend/Combine/Specially Grouped letters.| <a href="#F.2">**F.2**</a>
+<ul><li>[x] </li> | | **7**) The box boundary lines as well as the letter inside will turn red when dragged to a wrong letter or if it's not at all part of a legal Blend/Combine/Specially Grouped Letters. If it's a legal Blend/Combine/Specially Grouped letters, it will now form a single box. An `X` button will replace the navigation arrows `‹›` below the box. The combined letters will be separated back to individual boxes if the `X` button is clicked.
 | | | 
 | | | <a name="Test"></a>  **The Test Button**
-<ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a check `√` symbol will be displayed and it will automatically move to the next word or to the *“Completed Assessment”* window if the WS assignment is done. This button can be clicked using the mouse or by simply pressing the `Enter` key in the keyboard.| <a href="#F.2">**F.2**</a> |[#551](https://github.com/LearningStewards/ML/issues/551), [#426](https://github.com/LearningStewards/ML/issues/426) [#1116](https://github.com/LearningStewards/ML/issues/1116)
+<ul><li>[x] </li> | | **8**) The `Test` button in the lower right corner of the window, if clicked, will check if the current state of each letter of the assessed word in WS has the correct PCUE style. A `Try Again` notification will pop up when there is/are erroneously PCUED letter/s. The said letter/s, in the upper display, will then turn to orange. If all are correctly PCUED, a check `√` symbol will be displayed and it will automatically move to the next word or to the _“Completed Assessment”_ window if the WS assignment is done. This button can be clicked using the mouse or by simply pressing the `Enter` key in the keyboard.| <a href="#F.2">**F.2**</a> |[#551](https://github.com/LearningStewards/ML/issues/551), [#426](https://github.com/LearningStewards/ML/issues/426) [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | | 
 | | | <a name="H"></a> **Keyboard `H` Key as a Hint**  ||[#523](https://github.com/LearningStewards/ML/issues/523)
-<ul><li>[x] </li> | | **9**) Holding down letter `H` in the keyboard will activate 'Hint' and will show the correctly segmented word in Segmentation view or the correctly PCUED word in main WS view, for as long as the said key is pressed.
+<ul><li>[x] </li> | | **9**) Holding down letter `H` in the keyboard will activate 'Hint' and will show the correctly segmented word in **Segmentation View** or the correctly PCUED word in **Main WS View**, for as long as the said key is pressed.
 | | | 
 | | | <a name="X"></a>  **The `X` Button**
 <ul><li>[x] </li> | | **10**) The `X` button on the lower left corner, when clicked, will close the WS component. Pressing `CTRL` + `X` keys in the keyboard will also do the same.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
@@ -111,18 +110,16 @@ IF | FF | <a name="B"></a>  B. Steward Word Scope Specific Functions | Picture R
 ---- | ------------ | ------------- | ----- |  -------------
 | | | | |[#503](https://github.com/LearningStewards/ML/issues/503)
 | | | <a name="Manual"></a> **Manual Mode**  
-<ul><li>[x] </li> | | **1**) The Steward Mode is launched from the Steward's menu (`Stewards` -> `Word Scope`).|<a href="#F.3">**F.3**</a>
-<ul><li>[x] </li> | | **2**) Initially, the Manual Mode will be loaded. The user can enter the word to be assessed in the text field and then click `Run` to load the Segmentation View or the Main WS View whichever is applicable. Or, instead of manually  entering a word in the text field, a dropdown list for all Word List available is also provided at the right side of the text field. This will run all the words of the selected Word List category. |<a href="#F.4">**F.4**</a>
-<ul><li>[x] </li> | | **3**) The user may exclude one or more PCUE styles by using the Exclude filter. |<a href="#F.4">**F.4**</a>
-| | | **4**) Please refer to General Functions for other features or uses available for “Manual Mode”.<br>
+<ul><li>[x] </li> | | **1**) The Steward WS is launched from the Steward's menu (`Stewards` -> `Word Scope`). The following WS exercises are available here: Manual Mode, Word List Mode, Letter Mode & Assignment Mode. The latter is only available when in a class. |<a href="#F.3">**F.3**</a>
+<ul><li>[x] </li> | | **2**) In _Manual Mode_, the user will enter the desired word to be assessed in the text field and then click `Run` to load Word Scope. PCUE filter is also available at the bottom of the page when this mode is used.  |<a href="#F.4">**F.4**</a>
+<ul><li>[x] </li> | | **3**) A drop down list for all Word List available is provided at the right side of the text field to run Word Scope in _Word List Mode_. All the listed words in the selected Word List will be loaded in Word Scope after clicking `Run`. This will run all the words of the selected Word List category. |<a href="#F.4">**F.4**</a>
+| | | **4**) Please refer to General Functions for other features or uses available for “Manual Mode” and "Word List Mode".<br>
 | | |
 | | | <a name="Letter"></a> **Letter Mode**  ||[#957](https://github.com/LearningStewards/ML/issues/957#issue-141613676)
-<ul><li>[x] </li> | | **5**) Letter Mode can be accessed by clicking the `A` Letter Mode button located at the upper left corner of the Manual Mode window.| <a href="#F.5">**F.5**</a>
-<ul><li>[x] </li> | | **6**) Selecting a letter, from the Alphabet at the bottom of the window, will load the available pcue styles in two (2).| <a href="#F.5">**F.5**</a>
-<ul><li>[x] </li> | | the **upper display** - shows all the available pcue styles of the selected letter grouped in three, separated by a dash "-", as applicable. <br> _At the left side are:_ (1) Bold/Alpha, (2) Black/Common (3) Gray/Silent and (4)SCHWA/Smaller. <br> _At the middle are:_ (1) Similar/Stretched-Scrunched-Rotated and (2) Dissimilar/Elevated-Lowered. <br> _At the right side are:_ (1) Combinations and (2) Blends
-<ul><li>[x] </li> | | and the **lower display** - displays the PCUE styles of the selected group in the upper display. Each PCUE style is placed in a box.
+<ul><li>[x] </li> | | **5**) Clicking the `A` Letter Mode button located at the upper left corner of the Stewards WS set-up page window will load _Letter Mode_.| <a href="#F.5">**F.5**</a>
+<ul><li>[x] </li> | | **6**) The Alphabet, placed at the bottom of the page, is clickable per letter. Once a letter is selected, all available PCUE strings for that letter existing in the word source will be loaded. This will be grouped in three as applicable. <br> <br> _At the left side are:_ (1) Bold/Alpha, (2) Black/Common (3) Gray/Silent and (4)SCHWA/Smaller. <br> _At the middle are:_ (1) Similar/Stretched-Scrunched-Rotated and (2) Dissimilar/Elevated-Lowered. <br> _At the right side are:_ (1) Combinations, (2) Blends and (3) Specially Grouped Letters <br> <br> Selecting one of the PCUE will load a maximum  of four (**4**) sample words and pictures for that PCUE depending on the availability in the word source.| <a href="#F.5">**F.5**</a>
 | | |
-<ul><li>[x] </li> | | **7**) Selecting a PCUE style in the lower display will load a maximum of four (4) sample words and pictures, if there are available, from the existing words in `Settings` -> `Words` Menu. | <a href="#F.5">**F.5**</a>
+<ul><li>[x] </li> | | **7**) Word source for Letter mode may vary depending on the apps set-up. When in the apps is in Regular mode, Word source will be from | <a href="#F.5">**F.5**</a>
 
 <br> <br>
 <br> <br>
@@ -179,23 +176,18 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |<a name="Feature"></a> **Feature Updates**
-<ul><li>[ ] </li> | |Apply Steward Word Scope UI Changes ||[#1327](https://github.com/LearningStewards/ML/issues/1327)
-<ul><li>[ ] </li> | |Cache WS Letter Mode in Regular Mode ||[#1322](https://github.com/LearningStewards/ML/issues/1322)
+<ul><li>[ ] </li> | |Restructure WS Assignments to Separate The Assignment From Results ||[#1361](https://github.com/LearningStewards/ML/issues/1361)
 <ul><li>[ ] </li> | |Remove View Button When Running Steward WS Classroom Assignment Mode ||[#1321](https://github.com/LearningStewards/ML/issues/1321)
 <ul><li>[ ] </li> | |Exclude Words From Being WS Sample ||[#1298](https://github.com/LearningStewards/ML/issues/1298)
 <ul><li>[ ] </li> | |Distribute Samples to Get the Highest Coverage in Classroom Word Scope ||[#1296](https://github.com/LearningStewards/ML/issues/1296)
-<ul><li>[ ] </li> | |Apply UI Changes to WS Assignment Creator ||[#1268](https://github.com/LearningStewards/ML/issues/1268)
-<ul><li>[ ] </li> | |Contain.Launching of WS Classroom Assignment Inside Word Scope ||[#1232](https://github.com/LearningStewards/ML/issues/1232)
 <ul><li>[ ] </li> | |Add Letter Mode to Student Word Scope ||[#1051](https://github.com/LearningStewards/ML/issues/1051)
 <ul><li>[ ] </li> | |Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope ||[#1021](https://github.com/LearningStewards/ML/issues/1021)
-<ul><li>[ ] </li> | |Define rules for Word Scope ||[#164](https://github.com/LearningStewards/ML/issues/164) _In Blocker_
 | | |
 | | | <a name="Bugs"></a>  **Issues/Bugs**
-<ul><li>[ ] </li> | |Fix Bug on Classroom Generic WS Assignment  ||[#1337](https://github.com/LearningStewards/ML/issues/1337)
-<ul><li>[ ] </li> | |Missing Letter B common PCUE in the Letter Mode PCUE String ||[#1328](https://github.com/LearningStewards/ML/issues/1328)
+<ul><li>[ ] </li> | |Fix Misaligned Arrows in Word Scope ||[#1372](https://github.com/LearningStewards/ML/issues/1372)
+<ul><li>[ ] </li> | |Fix Bug on Missing Skip and Previous Buttons in Students/Classroom Apps ||[#1357](https://github.com/LearningStewards/ML/issues/1357)
+<ul><li>[ ] </li> | |Fix Bug on Classroom Generic WS Assignment ||[#1337](https://github.com/LearningStewards/ML/issues/1337)
 <ul><li>[ ] </li> | |Fix Bug Related to The Use of `CTRL` + `X` While in Steward WS ||[#1324](https://github.com/LearningStewards/ML/issues/1324)
-<ul><li>[ ] </li> | |Fix Problem with WS Sample Not Displaying Image ||[#1312](https://github.com/LearningStewards/ML/issues/1312)
-<ul><li>[ ] </li> | |Fix Letter Mode Not Loading in Non-classroom Mode ||[#1311](https://github.com/LearningStewards/ML/issues/1311)
 <ul><li>[ ] </li> | |Fix Loading Issues in WS When Using a Long Monosyllabic Word ||[#1157](https://github.com/LearningStewards/ML/issues/1157)
 <ul><li>[ ] </li> | |Fix Bug on Loading of Words in Student WS ||[#1066](https://github.com/LearningStewards/ML/issues/1066)
 <ul><li>[ ] </li> | |Disable Right Click From Student Word Scope Segmentation View ||[#1047](https://github.com/LearningStewards/ML/issues/1047)
@@ -213,11 +205,18 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 IF | FF | <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
+<ul><li>[ ] </li> | |Missing Letter B common PCUE in the Letter Mode PCUE String ||[#1328](https://github.com/LearningStewards/ML/issues/1328)
+<ul><li>[ ] </li> | |Apply Steward Word Scope UI Changes ||[#1327](https://github.com/LearningStewards/ML/issues/1327)
+<ul><li>[ ] </li> | |Cache WS Letter Mode in Regular Mode ||[#1322](https://github.com/LearningStewards/ML/issues/1322)
+<ul><li>[ ] </li> | |Fix Problem with WS Sample Not Displaying Image ||[#1312](https://github.com/LearningStewards/ML/issues/1312)
+<ul><li>[ ] </li> | |Fix Letter Mode Not Loading in Non-classroom Mode ||[#1311](https://github.com/LearningStewards/ML/issues/1311)
 <ul><li>[ ] </li> | |Apply WSAC Pcue Options Changes ||[#1278](https://github.com/LearningStewards/ML/issues/1278)
+<ul><li>[ ] </li> | |Apply UI Changes to WS Assignment Creator ||[#1268](https://github.com/LearningStewards/ML/issues/1268)
 <ul><li>[ ] </li> | |Cache Letter Mode Pcue String in Classroom Mode From Source ASWs ||[#1267](https://github.com/LearningStewards/ML/issues/1267)
 <ul><li>[ ] </li> | |Change Logic To Use All Words From All Students in The Class to Generate Letter String for Letter Mode ||[#1259](https://github.com/LearningStewards/ML/issues/1259)
 <ul><li>[ ] </li> | |Fix Letter Mode Error ||[#1258](https://github.com/LearningStewards/ML/issues/1258)
 <ul><li>[ ] </li> | |Change Logic For Using Class ASWs as Sample Words in Word Scope ||[#1254](https://github.com/LearningStewards/ML/issues/1254)
+<ul><li>[ ] </li> | |Contain.Launching of WS Classroom Assignment Inside Word Scope ||[#1232](https://github.com/LearningStewards/ML/issues/1232)
 <ul><li>[ ] </li> | |Create Links to Different WS Features When in Classroom Mode ||[#1202](https://github.com/LearningStewards/ML/issues/1202)
 <ul><li>[ ] </li> | |Fix Loading Error of All WS in the Classroom Mode (in Live only ||[#1195](https://github.com/LearningStewards/ML/issues/1195)
 <ul><li>[ ] </li> | |Remove "Enable Classroom Mode" Switch When Starting a Generic WS Assignment (in Live only) ||[#1191](https://github.com/LearningStewards/ML/issues/1191)
@@ -304,6 +303,7 @@ IF | FF | <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Pictu
 <ul><li>[x] </li> | |Add Core Oral to Word Scope ||[#182](https://github.com/LearningStewards/ML/issues/182)
 <ul><li>[x] </li> | |Create new Core Oral core word classification and make available to modules ||[#179](https://github.com/LearningStewards/ML/issues/179)
 <ul><li>[x] </li> | |Create use case for Word Scope ||[#165](https://github.com/LearningStewards/ML/issues/165)
+<ul><li>[ ] </li> | |Define rules for Word Scope ||[#164](https://github.com/LearningStewards/ML/issues/164) _In Blocker_
 <ul><li>[x] </li> | |Create spec for Word Scope ||[#139](https://github.com/LearningStewards/ML/issues/139)
 <br><br>
 <br><br>
