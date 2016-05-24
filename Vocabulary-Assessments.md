@@ -23,13 +23,13 @@
 <dl> <dd><a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. </dd> 
 <dl> <dd>**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. </dd>
 <dl> <dd><a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. </dd>
-<dl> <dd><a name="OM"></a> **Oral Mode** - a VA feature that, when turned on, automatically provide a picture and/or word hint, depending on availability, on each assessed word and, in turn, these words can only be now tagged as Oral or Unrecognized words depending on the student's response. </dd>
+<dl> <dd><a name="OM"></a> **Oral Mode** - a VA feature that automatically provide a picture and/or word hint, depending on availability, on each assessed word. When turned on, assessed words can only be tagged as Oral or Unrecognized words. </dd>
 <dl> <dd><a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that the student can read on sight.  </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that the student can read on sight. </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that the student use and understand though can't read it on sight.  </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that the student can use and understand though can't read it on sight. </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that the student can't read and don't understand. </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that a student can read on sight.  </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that a student can read on sight. </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that a student use and understand but can't read it on sight.  </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that a student can use and understand but can't read it on sight. </dd>
+<dl> <dd>&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that a student can't read with or without hint. </dd>
 <dl> <dd>**VA Status:**  </dd>
 <dl> <dd>&nbsp;&nbsp; **Completed** - finished or closed assessment. </dd>
 <dl> <dd>&nbsp;&nbsp; <a name="Queue"></a>**Queued** - currently on queue Word Lists for assessment. </dd>
