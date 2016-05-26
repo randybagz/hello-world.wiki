@@ -103,21 +103,6 @@ IF | FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 <br> <br>
 <br> <br>
 
-
-IF | FF | <a name="B"></a>  B. Steward Mode Specific Functions | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
-| | |
-
-<br> <br>
-<br> <br>
-
-IF | FF | <a name="C"></a>  C. Student Assignment Mode Specific Functions | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
-| | |
-
-<br> <br>
-<br> <br>
-
 IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
