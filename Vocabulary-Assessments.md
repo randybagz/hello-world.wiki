@@ -104,7 +104,7 @@ IF | FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 
 IF | FF | <a name="SIW"></a> B. Student Interest Words | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-| | | A <a href="#WL">**Word List**</a> is used to start a VA, except when <a href="#SIW">**SIW**</a> is used. So to start, here are the things to know about Word Lists.||[#13](https://github.com/LearningStewards/ML/issues/13) [#23](https://github.com/LearningStewards/ML/issues/23) [#61](https://github.com/LearningStewards/ML/issues/61) [#65](https://github.com/LearningStewards/ML/issues/65) [#66](https://github.com/LearningStewards/ML/issues/66) [#111](https://github.com/LearningStewards/ML/issues/111)
+| | | Still thinking......||[#13](https://github.com/LearningStewards/ML/issues/13) [#23](https://github.com/LearningStewards/ML/issues/23) [#61](https://github.com/LearningStewards/ML/issues/61) [#65](https://github.com/LearningStewards/ML/issues/65) [#66](https://github.com/LearningStewards/ML/issues/66) [#111](https://github.com/LearningStewards/ML/issues/111) [#154](https://github.com/LearningStewards/ML/issues/154)
 
 <br> <br>
 <br> <br>
