@@ -10,18 +10,20 @@
 <a href="#Main"> &nbsp;&nbsp; **Main Word Scope View**</a> <br>
 <a href="#Sample"> &nbsp;&nbsp; **Sample Words and Pictures**</a> <br>
 <a href="#Blend"> &nbsp;&nbsp; **Legal Blend/Combine/Specially Grouped**</a> <br>
-<a href="#Test"> &nbsp;&nbsp; **The Test Button**</a> <br>
 <a href="#H"> &nbsp;&nbsp; **Keyboard `H` Key as a Hint**</a> <br>
-<a href="#X"> &nbsp;&nbsp; **The `X` Button**</a> <br> <br>
+<a href="#Test"> &nbsp;&nbsp; **The Test Button**</a> <br>
+<a href="#X"> &nbsp;&nbsp; **The `X` Button**</a> <br>
+<a href="#Skip"> &nbsp;&nbsp; **The `Skip`/`Previous` Buttons**</a> <br> <br>
 
 <a href="#B">**Steward Word Scope Specific Functions**</a> <br> 
-<a href="#Manual"> &nbsp;&nbsp; **Manual Mode**</a> <br> 
+<a href="#Manual"> &nbsp;&nbsp; **Manual Mode**</a> <br>
+<a href="#WL"> &nbsp;&nbsp; **Word List Mode**</a> <br>
+<a href="#AM"> &nbsp;&nbsp; **Assignment Mode**</a> <br> <br>
 <a href="#Letter"> &nbsp;&nbsp; **Letter Mode**</a> <br> <br>
+<a href="#SWC"> &nbsp;&nbsp; **Sample Words Sources**</a> <br> <br>
 
 <a href="#C">**Student Word Scope Specific Functions**</a> <br> 
 <a href="#Name"> &nbsp;&nbsp; **WS Assignment Naming Convention**</a> <br> <br>
-
-<a href="#C">**Classroom Word Scope Specific Functions**</a> <br>
 
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
 <a href="#Feature"> &nbsp;&nbsp; **Outstanding Feature Updates**</a> <br> 
@@ -96,29 +98,30 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | | <a name="X"></a>  **The `X` Button**
 <ul><li>[x] </li> | | **9**) The `X` button on the lower left corner, when clicked, will close the WS component. Pressing `CTRL` + `X` keys in the keyboard will also do the same.| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
 | | |
-| | | **The `Skip`/`Previous` Buttons**
+| | | <a name="Skip"></a>  **The `Skip`/`Previous` Buttons**
 <ul><li>[x] </li> | | **10**)  These are used to navigate through the loaded words for assessment. Pressing `CTRL` + left or right arrow (`←` `→`) key in the keyboard can also be used to navigate through the words.| <a href="#F.2">**F.2**</a>|[#470](https://github.com/LearningStewards/ML/issues/470)|[#1116](https://github.com/LearningStewards/ML/issues/1116)
 
 <br> <br>
 <br> <br>
 
-IF | FF | <a name="B"></a>  B. Steward Word Scope Exercises | Picture Ref. | Related Issue #
+IF | FF | <a name="B"></a>  B. WS Exercises in Stewards Menu | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | | |[#503](https://github.com/LearningStewards/ML/issues/503)
+| | | Steward WS Page
 <ul><li>[x] </li> | | **1**) The Steward WS is launched from the Steward's menu (`Stewards` -> `Word Scope`). The following WS exercises are available here: Manual Mode, Word List Mode, Letter Mode & Assignment Mode. The latter is only available when in a class. |<a href="#F.3">**F.3**</a>
 | | | <a name="Manual"></a> **Manual Mode**
 <ul><li>[x] </li> | | **2**) Here, the user enters the desired word to be assessed in the text field and then click `Run` to load Word Scope. PCUE filter is also available at the bottom of the page when this mode is used.  |<a href="#F.4">**F.4**</a>
-| | | <a name="Manual"></a> **Word List Mode**
+| | | <a name="WL"></a> **Word List Mode**
 <ul><li>[x] </li> | | **3**) A drop down list for all Word List available is provided at the right side of the text field to run Word Scope in _Word List Mode_. All the listed words in the selected Word List will be loaded in Word Scope after clicking `Run`. |<a href="#F.4">**F.4**</a>
 | | |
-| | | <a name="Manual"></a> **Assignment Mode**
+| | | <a name="AM"></a> **Assignment Mode**
 <ul><li>[x] </li> | | **4**) Available only when the apps is in Classroom mode. This is simply a link to each available WS assignment in the Class Apps menu for both Tailored & Generic Assignments.
 | | |
 | | | <a name="Letter"></a> **Letter Mode**  ||[#957](https://github.com/LearningStewards/ML/issues/957#issue-141613676) [#1032](https://github.com/LearningStewards/ML/issues/1032) [#1142](https://github.com/LearningStewards/ML/issues/1142)
 <ul><li>[x] </li> | | **5**) Clicking the `A` Letter Mode button located at the upper left corner of the Stewards WS set-up page will load _Letter Mode_.| <a href="#F.5">**F.5**</a>
 <ul><li>[x] </li> | | **6**) The Alphabet, placed at the bottom of the page, is clickable per letter. Once a letter is selected, all available PCUE strings for that letter existing in the word source will be loaded. This will be grouped in three as applicable. <br> <br> _At the left side are:_ (1) Bold/Alpha, (2) Black/Common (3) Gray/Silent and (4)SCHWA/Smaller. <br> <br> _At the middle are:_ (1) Similar/Stretched-Scrunched-Rotated and (2) Dissimilar/Elevated-Lowered. <br> <br> _At the right side are:_ (1) Combinations, (2) Blends and (3) Specially Grouped Letters <br> <br> Selecting one of the PCUE strings will load a maximum  of four (**4**) sample words and pictures for that PCUE depending on the availability in the word source.| <a href="#F.5">**F.5**</a>
 | | |
-| | | <a name="Sample"></a> **Sample Words Sources**
+| | | <a name="SWC"></a> **Sample Words Sources**
 <ul><li>[x] </li> | | **7**) When the apps is in Regular, Student and Classroom modes with the latter's Vocabulary Source set to Word List:
 | | | Manual mode: Word Lists menu words with picture excluding homographs <br> Word List mode: Word Lists menu words with picture excluding homographs <br> Letter mode: K Lists <br> Assignment mode: Class ASW
 <ul><li>[x] </li> | | **8**) When the apps is in Classroom mode with Vocabulary Source set to Classroom:
@@ -130,17 +133,18 @@ IF | FF | <a name="B"></a>  B. Steward Word Scope Exercises | Picture Ref. | Rel
 <br> <br>
 <br> <br>
 
-IF | FF | <a name="C"></a>  C. Student Word Scope Specific Functions | Picture Ref. | Related Issue #
+IF | FF | <a name="C"></a>  C. WS Assignments in Student/Classroom Menu | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
-<ul><li>[x] </li> | | **1**) The Student WS is launched in the Students Menu (`Students` -> `Student App`).| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
+| | | Student/Class App Page
+<ul><li>[x] </li> | | **1**) The Student WS Assignment is launched in the Students Menu (`Students` >> `Student App`). This is accessible when the apps is in Regular or Students mode. <br> <br> The Class WS Assignment is launched in the Classroom Menu (`Classroom` >> `Class App`). This is accessible when the apps is in Classroom mode.| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
 | | | A Generic WS Assignment should be tagged to a student every time it is used. That student's ASW will be used for the WS sample words. A dropdown list of students will be provided right after starting the assignment.| <a href="#F.11">**F.11**</a> | [#981](https://github.com/LearningStewards/ML/issues/981), [#934](https://github.com/LearningStewards/ML/issues/934)
-<ul><li>[x] </li> | | **2**) WS assignment could be generated in two ways.
 | | | 
-| | | **2.1) First**, through the Content menu (`Content` → `Exercises` → `Word Scope`).| <a href="#F.7">**F.7**</a>|[#430](https://github.com/LearningStewards/ML/issues/430)
+<ul><li>[x] </li>  | | WS Assignment from Content Menu
+| | | **2**) WS assignment could be generated in two ways. <br><br> First is through the Content menu (`Content` >> `Exercises` >> `Word Scope`).| <a href="#F.7">**F.7**</a>|[#430](https://github.com/LearningStewards/ML/issues/430)
 | | | The following field or options should be filled out to filter the words in the assignment:
 | | |<dl> <dd> **(a) Student** - choose from a drop-down list provided </dd>| <a href="#F.8">**F.8**</a>
-| | |<dl> <dd> **(b) Grade** - currently disabled </dd>| <a href="#F.8">**F.8**</a>
+| | |<dl> <dd> **(b) Grade** - Student's grade will be automatically loaded once it's selected. </dd>| <a href="#F.8">**F.8**</a>
 | | |<dl> <dd> **(c) From Generic Word Lists** - ticking the box will hide all the available options under _(d) "Student Words"_ including the _"Include Student's Survey Words"_ option. Only one Generic Word List category can be chosen from the list loaded in the "Options" box. <br> From here, if the "From Generic Word Lists" box is ticked, proceed directly to **(e) Focus**. </dd>| <a href="#F.8">**F.8**</a>, <a href="#F.13">**F.13**</a>| [#929](https://github.com/LearningStewards/ML/issues/929)
 | | |<dl> <dd> **(d) Student Words** - the students ASW will be used here, filtered by the options selected below. </dd>| <a href="#F.8">**F.8**</a>
 | | |<dl> <dd> _(d-1)__1st row options_ <br> you may choose one (1) or all of the following: `Core Sight` - `Sight` - `Core Oral` - `Oral` </dd> <br> <dl> <dd>_(d-2)__2nd row options_ <br> choose only one (1) of the following: `Aggregate` - `Grade` - `Category`  </dd>| <a href="#F.8">**F.8**</a>
