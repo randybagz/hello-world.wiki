@@ -175,19 +175,19 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 | | |<a name="Feature"></a> **Feature Updates**
+<ul><li>[ ] </li> | |Overlay Word Scope With Statistics When a Designated Key is Pressed ||[#1396](https://github.com/LearningStewards/ML/issues/1396)
+<ul><li>[ ] </li> | |Auto-rebuild WS-affected Cache When a Word is Modified ||[#1387](https://github.com/LearningStewards/ML/issues/1387)
+<ul><li>[ ] </li> | |Create UI Buttons for Refreshing the Various Cache for Word Scope ||[#1383](https://github.com/LearningStewards/ML/issues/1383)
+<ul><li>[ ] </li> | |Adjust WS to use data from user student/class ASWS ||[#1381](https://github.com/LearningStewards/ML/issues/1381)
+<ul><li>[ ] </li> | |Create Public-facing Word Scope Manual and Letter Modes ||[#1375](https://github.com/LearningStewards/ML/issues/1375)
 <ul><li>[ ] </li> | |Restructure WS Assignments to Separate The Assignment From Results ||[#1361](https://github.com/LearningStewards/ML/issues/1361)
-<ul><li>[ ] </li> | |Remove View Button When Running Steward WS Classroom Assignment Mode ||[#1321](https://github.com/LearningStewards/ML/issues/1321)
-<ul><li>[ ] </li> | |Exclude Words From Being WS Sample ||[#1298](https://github.com/LearningStewards/ML/issues/1298)
 <ul><li>[ ] </li> | |Distribute Samples to Get the Highest Coverage in Classroom Word Scope ||[#1296](https://github.com/LearningStewards/ML/issues/1296)
 <ul><li>[ ] </li> | |Add Letter Mode to Student Word Scope ||[#1051](https://github.com/LearningStewards/ML/issues/1051)
 <ul><li>[ ] </li> | |Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope ||[#1021](https://github.com/LearningStewards/ML/issues/1021)
 | | |
 | | | <a name="Bugs"></a>  **Issues/Bugs**
+<ul><li>[ ] </li> | |Fix bug on saving WS assignments from Student's Dashboard ||[#1391](https://github.com/LearningStewards/ML/issues/1391)
 <ul><li>[ ] </li> | |Fix Misaligned Arrows in Word Scope ||[#1372](https://github.com/LearningStewards/ML/issues/1372)
-<ul><li>[ ] </li> | |Fix Bug on Missing Skip and Previous Buttons in Students/Classroom Apps ||[#1357](https://github.com/LearningStewards/ML/issues/1357)
-<ul><li>[ ] </li> | |Fix Bug on Classroom Generic WS Assignment ||[#1337](https://github.com/LearningStewards/ML/issues/1337)
-<ul><li>[ ] </li> | |Fix Bug Related to The Use of `CTRL` + `X` While in Steward WS ||[#1324](https://github.com/LearningStewards/ML/issues/1324)
-<ul><li>[ ] </li> | |Fix Loading Issues in WS When Using a Long Monosyllabic Word ||[#1157](https://github.com/LearningStewards/ML/issues/1157)
 <ul><li>[ ] </li> | |Fix Bug on Loading of Words in Student WS ||[#1066](https://github.com/LearningStewards/ML/issues/1066)
 <ul><li>[ ] </li> | |Disable Right Click From Student Word Scope Segmentation View ||[#1047](https://github.com/LearningStewards/ML/issues/1047)
 <ul><li>[ ] </li> | |Apply Layout Changes to Steward Word Scope ||[#982](https://github.com/LearningStewards/ML/issues/982)
@@ -204,11 +204,16 @@ IF | FF | <a name="D"></a>  D. Outstanding Updates/Issues/bugs | Picture Ref. | 
 IF | FF | <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
+<ul><li>[ ] </li> | |Fix Bug on Missing Skip and Previous Buttons in Students/Classroom Apps ||[#1357](https://github.com/LearningStewards/ML/issues/1357)
+<ul><li>[ ] </li> | |Fix Bug on Classroom Generic WS Assignment ||[#1337](https://github.com/LearningStewards/ML/issues/1337)
 <ul><li>[ ] </li> | |Missing Letter B common PCUE in the Letter Mode PCUE String ||[#1328](https://github.com/LearningStewards/ML/issues/1328)
 <ul><li>[ ] </li> | |Apply Steward Word Scope UI Changes ||[#1327](https://github.com/LearningStewards/ML/issues/1327)
+<ul><li>[ ] </li> | |Fix Bug Related to The Use of `CTRL` + `X` While in Steward WS ||[#1324](https://github.com/LearningStewards/ML/issues/1324)
 <ul><li>[ ] </li> | |Cache WS Letter Mode in Regular Mode ||[#1322](https://github.com/LearningStewards/ML/issues/1322)
+<ul><li>[ ] </li> | |Remove View Button When Running Steward WS Classroom Assignment Mode ||[#1321](https://github.com/LearningStewards/ML/issues/1321)
 <ul><li>[ ] </li> | |Fix Problem with WS Sample Not Displaying Image ||[#1312](https://github.com/LearningStewards/ML/issues/1312)
 <ul><li>[ ] </li> | |Fix Letter Mode Not Loading in Non-classroom Mode ||[#1311](https://github.com/LearningStewards/ML/issues/1311)
+<ul><li>[ ] </li> | |Exclude Words From Being WS Sample ||[#1298](https://github.com/LearningStewards/ML/issues/1298)
 <ul><li>[ ] </li> | |Apply WSAC Pcue Options Changes ||[#1278](https://github.com/LearningStewards/ML/issues/1278)
 <ul><li>[ ] </li> | |Apply UI Changes to WS Assignment Creator ||[#1268](https://github.com/LearningStewards/ML/issues/1268)
 <ul><li>[ ] </li> | |Cache Letter Mode Pcue String in Classroom Mode From Source ASWs ||[#1267](https://github.com/LearningStewards/ML/issues/1267)
@@ -222,6 +227,7 @@ IF | FF | <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Pictu
 <ul><li>[ ] </li> | |Fix Bug Where Selecting a Classroom Results in an Error ||[#1190](https://github.com/LearningStewards/ML/issues/1190)
 <ul><li>[ ] </li> | |Fix Bug on Combined Letters Missing Sample Words in WS When the First Letter is Capitalized||[#1167](https://github.com/LearningStewards/ML/issues/1167)
 <ul><li>[ ] </li> | |Add Generate PDF Check Box and Change Some Text in Word Scope Assignment Creator||[#1161](https://github.com/LearningStewards/ML/issues/1161)
+<ul><li>[ ] </li> | |Fix Loading Issues in WS When Using a Long Monosyllabic Word ||[#1157](https://github.com/LearningStewards/ML/issues/1157)
 <ul><li>[ ] </li> | |Implement Classroom Mode in Steward Word Scope Letter Mode||[#1142](https://github.com/LearningStewards/ML/issues/1142)
 <ul><li>[ ] </li> | |Implement Classroom WS Assignments||[#1141](https://github.com/LearningStewards/ML/issues/1141)
 <ul><li>[ ] </li> | |Implement Classroom Mode||[#1140](https://github.com/LearningStewards/ML/issues/1140)
