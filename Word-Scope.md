@@ -107,7 +107,7 @@ IF | FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 IF | FF | <a name="B"></a>  B. WS Exercises in Stewards Menu | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | | | |[#503](https://github.com/LearningStewards/ML/issues/503)
-| | | Steward WS Page
+| | | **Steward WS Page**
 <ul><li>[x] </li> | | **1**) The Steward WS is launched from the Steward's menu (`Stewards` -> `Word Scope`). The following WS exercises are available here: Manual Mode, Word List Mode, Letter Mode & Assignment Mode. The latter is only available when in a class. |<a href="#F.3">**F.3**</a>
 | | | <a name="Manual"></a> **Manual Mode**
 <ul><li>[x] </li> | | **2**) Here, the user enters the desired word to be assessed in the text field and then click `Run` to load Word Scope. PCUE filter is also available at the bottom of the page when this mode is used.  |<a href="#F.4">**F.4**</a>
@@ -122,7 +122,7 @@ IF | FF | <a name="B"></a>  B. WS Exercises in Stewards Menu | Picture Ref. | Re
 <ul><li>[x] </li> | | **6**) The Alphabet, placed at the bottom of the page, is clickable per letter. Once a letter is selected, all available PCUE strings for that letter existing in the word source will be loaded. This will be grouped in three as applicable. <br> <br> _At the left side are:_ (1) Bold/Alpha, (2) Black/Common (3) Gray/Silent and (4)SCHWA/Smaller. <br> <br> _At the middle are:_ (1) Similar/Stretched-Scrunched-Rotated and (2) Dissimilar/Elevated-Lowered. <br> <br> _At the right side are:_ (1) Combinations, (2) Blends and (3) Specially Grouped Letters <br> <br> Selecting one of the PCUE strings will load a maximum  of four (**4**) sample words and pictures for that PCUE depending on the availability in the word source.| <a href="#F.5">**F.5**</a>
 | | |
 | | | <a name="SWC"></a> **Sample Words Sources**
-<ul><li>[x] </li> | | **7**) When the apps is in Regular, Student and Classroom modes with the latter's Vocabulary Source set to Word List: <br> <br> **Manual mode**: _Word Lists with picture excluding homographs_ <br> **Word List mode**: _Word Lists with picture excluding homographs_ <br> Assignment mode: _Word Lists with picture excluding homographs_ <br> **Letter mode**: _K Lists_ 
+<ul><li>[x] </li> | | **7**) When the apps is in Regular, Student and Classroom modes with the latter's Vocabulary Source set to Word List: <br> <br> **Manual mode**: _Word Lists with picture excluding homographs_ <br> **Word List mode**: _Word Lists with picture excluding homographs_ <br> **Assignment mode**: _Word Lists with picture excluding homographs_ <br> **Letter mode**: _K Lists_ 
 <ul><li>[x] </li> | | **8**) When the apps is in Classroom mode with Vocabulary Source set to Classroom, all exercises will use Class ASWs.
 | | |
 <ul><li>[ ] </li> | | **9**) Sample words cache will be automatically updated whenever there's a modification made to a word included in the word source. Modification includes addition, deletion or any changes/revisions/updates made on a word in Word Manager and Word List page.
