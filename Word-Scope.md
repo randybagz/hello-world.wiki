@@ -181,7 +181,7 @@ IF | FF | <a name="C"></a>  D. Public-Facing Mini App | Picture Ref. | Related I
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
 <ul><li>[x] </li> | | **1**) Access the App through this link: https://mymagicladder.org/test-neri/word_scope_app.
-| | | Letter and Manual modes are the only available WS exercises in the Mini App. Word Source for both word sample and PCUE strings, as of now, is limited to the K-Lists.| |Create Public-facing Word Scope Manual and Letter Modes ||[#1375](https://github.com/LearningStewards/ML/issues/1375)
+| | | Letter and Manual modes are the only available WS exercises in the Mini App. Word Source for both word sample and PCUE strings, as of now, is limited to the K-Lists.| |[#1375](https://github.com/LearningStewards/ML/issues/1375)
 
 <br> <br>
 <br> <br>
