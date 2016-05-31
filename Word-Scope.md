@@ -6,28 +6,28 @@
 <a href="#Users">**Users**</a> <br> <br>
 
 <a href="#A">**General Functions**</a> <br>
-<a href="#Segment"> &nbsp;&nbsp; **Word Segmentation View**</a> <br>
-<a href="#Main"> &nbsp;&nbsp; **Main Word Scope View**</a> <br>
-<a href="#Sample"> &nbsp;&nbsp; **Sample Words and Pictures**</a> <br>
-<a href="#Blend"> &nbsp;&nbsp; **Legal Blend/Combine/Specially Grouped**</a> <br>
-<a href="#H"> &nbsp;&nbsp; **Keyboard `H` Key as a Hint**</a> <br>
-<a href="#Test"> &nbsp;&nbsp; **The Test Button**</a> <br>
-<a href="#X"> &nbsp;&nbsp; **The `X` Button**</a> <br>
-<a href="#Skip"> &nbsp;&nbsp; **The `Skip`/`Previous` Buttons**</a> <br> <br>
+&nbsp;&nbsp; <a href="#Segment"> **Word Segmentation View**</a> <br>
+&nbsp;&nbsp; <a href="#Main"> **Main Word Scope View**</a> <br>
+&nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
+&nbsp;&nbsp; <a href="#Blend"> **Legal Blend/Combine/Specially Grouped**</a> <br>
+&nbsp;&nbsp; <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
+&nbsp;&nbsp; <a href="#Test"> **The Test Button**</a> <br>
+&nbsp;&nbsp; <a href="#X"> **The `X` Button**</a> <br>
+&nbsp;&nbsp; <a href="#Skip"> **The `Skip`/`Previous` Buttons**</a> <br> <br>
 
 <a href="#B">**Steward Word Scope Specific Functions**</a> <br> 
-<a href="#Manual"> &nbsp;&nbsp; **Manual Mode**</a> <br>
-<a href="#WL"> &nbsp;&nbsp; **Word List Mode**</a> <br>
-<a href="#AM"> &nbsp;&nbsp; **Assignment Mode**</a> <br>
-<a href="#Letter"> &nbsp;&nbsp; **Letter Mode**</a> <br>
-<a href="#SWC"> &nbsp;&nbsp; **Sample Words Sources**</a> <br> <br>
+&nbsp;&nbsp; <a href="#Manual"> **Manual Mode**</a> <br>
+&nbsp;&nbsp; <a href="#WL"> **Word List Mode**</a> <br>
+&nbsp;&nbsp; <a href="#AM"> **Assignment Mode**</a> <br>
+&nbsp;&nbsp; <a href="#Letter"> **Letter Mode**</a> <br>
+&nbsp;&nbsp; <a href="#SWC"> **Sample Words Sources**</a> <br> <br>
 
 <a href="#C">**Student Word Scope Specific Functions**</a> <br> 
-<a href="#Name"> &nbsp;&nbsp; **WS Assignment Naming Convention**</a> <br> <br>
+&nbsp;&nbsp; <a href="#Name"> **WS Assignment Naming Convention**</a> <br> <br>
 
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
-<a href="#Feature"> &nbsp;&nbsp; **Outstanding Feature Updates**</a> <br> 
-<a href="#Bugs">**Outstanding Issues/Bugs**</a> <br> <br>
+&nbsp;&nbsp; <a href="#Feature"> **Outstanding Feature Updates**</a> <br> 
+&nbsp;&nbsp; <a href="#Bugs">**Outstanding Issues/Bugs**</a> <br> <br>
 
 <a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br> 
 <a href="#F">**Screenshots**</a> <br> 
