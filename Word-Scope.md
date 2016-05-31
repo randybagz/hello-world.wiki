@@ -123,9 +123,8 @@ IF | FF | <a name="B"></a>  B. WS Exercises in Stewards Menu | Picture Ref. | Re
 | | |
 | | | <a name="SWC"></a> **Sample Words Sources**
 <ul><li>[x] </li> | | **7**) When the apps is in Regular, Student and Classroom modes with the latter's Vocabulary Source set to Word List:
-| | | Manual mode: Word Lists menu words with picture excluding homographs <br> Word List mode: Word Lists menu words with picture excluding homographs <br> Letter mode: K Lists <br> Assignment mode: Class ASW
-<ul><li>[x] </li> | | **8**) When the apps is in Classroom mode with Vocabulary Source set to Classroom:
-| | | Manual mode: Class ASW <br> Word List mode: Class ASW <br> Letter mode: Class ASW <br> Assignment mode: Class ASW
+| | | Manual mode: Word Lists with picture excluding homographs <br> Word List mode: Word Lists with picture excluding homographs <br> Letter mode: K Lists <br> Assignment mode: Class ASW
+<ul><li>[x] </li> | | **8**) When the apps is in Classroom mode with Vocabulary Source set to Classroom, all exercises will use the Class ASWs.
 | | |
 <ul><li>[ ] </li> | | **9**) Sample words cache will be automatically updated whenever there's a modification made to a word included in the word source. Modification includes addition, deletion or any changes/revisions/updates made on a word.
 | | | **10**) Please refer to General Functions for other features or uses available.<br>
@@ -172,7 +171,7 @@ IF | FF | <a name="C"></a>  C. WS Assignments in Student/Classroom Menu | Pictur
 | | |<dl> <dd> **(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. _LN_) </dd>
 | | |<dl> <dd> **(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_) </dd>
 | | |
-| | | **7**) Please refer to General Functions for other features or uses available for _“Student Assignment Mode”_.
+| | | **7**) Please refer to General Functions for other features or uses available.<br>
 
 <br> <br>
 <br> <br>
@@ -180,8 +179,9 @@ IF | FF | <a name="C"></a>  C. WS Assignments in Student/Classroom Menu | Pictur
 IF | FF | <a name="C"></a>  D. Public-Facing Mini App | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
-<ul><li>[x] </li> | | **1**) Access the App through this link: https://mymagicladder.org/test-neri/word_scope_app.
-| | | Letter and Manual modes are the only available WS exercises in the Mini App. Word Source for both word sample and PCUE strings, as of now, is limited to the K-Lists.| |[#1375](https://github.com/LearningStewards/ML/issues/1375)
+<ul><li>[x] </li> | | **1**) Anyone can access and use this Mini App through this link: https://mymagicladder.org/test-neri/word_scope_app.
+| | | Letter and Manual modes are the only available WS exercises in the Mini App. Word Source for both word sample and PCUE strings, as of now, is limited to K Word Lists.| |[#1375](https://github.com/LearningStewards/ML/issues/1375)
+| | | **2**) Please refer to General Functions for other features or uses available.<br>
 
 <br> <br>
 <br> <br>
