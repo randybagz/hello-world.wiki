@@ -173,13 +173,16 @@ IF | FF | <a name="C"></a>  C. WS Assignments in Student/Classroom Menu | Pictur
 | | |<dl> <dd> **(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_) </dd>
 | | |
 | | | **7**) Please refer to General Functions for other features or uses available for _“Student Assignment Mode”_.
+
 <br> <br>
 <br> <br>
 
-IF | FF | <a name="C"></a>  D. WS in Classroom Mode Specific Functions | Picture Ref. | Related Issue #
+IF | FF | <a name="C"></a>  D. Public-Facing Mini App | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 | | |
-<ul><li>[x] </li> | | **1**) 
+<ul><li>[x] </li> | | **1**) Access the App through this link: https://mymagicladder.org/test-neri/word_scope_app.
+| | | Letter and Manual modes are the only available WS exercises in the Mini App. Word Source for both word sample and PCUE strings, as of now, is limited to the K-Lists.| |Create Public-facing Word Scope Manual and Letter Modes ||[#1375](https://github.com/LearningStewards/ML/issues/1375)
+
 <br> <br>
 <br> <br>
 
