@@ -1,3 +1,1 @@
-h2. Table of Contents
-
-"Available here.":https://github.com/randybagz/hello-world/wiki/A--Table-of-Contents
+[[A  Table of Contents]]
