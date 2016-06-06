@@ -1,4 +1,4 @@
-**Table of Contents:**
+## Table of Contents:
 
 <a href="#Scope">**Scope**</a> <br>
 <a href="#Definition">**Definition of Terms**</a> <br>
@@ -33,11 +33,11 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
-<a name="Scope"></a> **Scope**
+## <a name="Scope"></a> Scope
 <dl> <dd> Covers all functions, feature updates and development issues related to Word Scope.</dd>
 
 <br> <br> 
-<a name="Definition"></a> **Definition of Terms**
+## <a name="Definition"></a> Definition of Terms
 <dl> <dd> <a name="PCUE"> **PCUE** - . </dd>
 <dl> <dd> **Word Scope (WS)** - a component of the **"My Magic Ladder"** app which serves as a tool to learn about unfamiliar, non-sight words. </dd>
 <dl> <dd> **Classroom Mode** - the apps mode that sets information and functions per class. </dd>
@@ -51,16 +51,17 @@
 <dl> <dd> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
 
 <br> <br> 
-<a name="Purpose"></a> **Purpose**
+## <a name="Purpose"></a> Purpose
 <dl> <dd> This app component is designed to provide an exercise environment to learn about unfamiliar, non-sight words. </dd>
 
 <br> <br> 
-<a name="Users"> **Users**
+## <a name="Users"> Users
 <dl> <dd> **Admin** can create WS assignment for students but only for those that are under the logged in organization. </dd>
 <dl> <dd> **Steward** can create WS assignment for students but only for those that are assigned to him/her and are under the logged in organization. </dd>
 <dl> <dd> **Student** the examinee or the intended recipient of the generated WS assignment. </dd>
 
 <br> <br>
+## Functions and Features
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented. <br>
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature. <br>
 
