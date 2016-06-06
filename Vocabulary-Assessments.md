@@ -1,4 +1,4 @@
-**Table of Contents:**
+## Table of Contents:
 
 <a href="#Scope">**Scope**</a> <br>
 <a href="#Definition">**Definition of Terms**</a> <br>
@@ -14,11 +14,11 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
-<a name="Scope"></a> **Scope**<br>
+## <a name="Scope"></a> Scope
 <dl> <dd>Covers all functions, feature updates and development issues related to Vocabulary Assessments.</dd> 
 
 <br> <br>
-<a name="Definition"></a> **Definition of Terms**
+## <a name="Definition"></a> Definition of Terms
 <dl> <dd>**Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary.</dd>
 <dl> <dd><a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. </dd> 
 <dl> <dd>**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. </dd>
@@ -38,20 +38,21 @@
 <dl> <dd>&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. </dd>
 
 <br> <br> 
-<a name="Purpose"></a> **Purpose** <br>
+## <a name="Purpose"></a> Purpose
 <dl> <dd> This app component is designed to provide an exercise environment to test students vocabulary.</dd>
 
 <br> <br> 
-<a name="Users"></a> **Users** (their functions in relation to VA)
+## <a name="Users"></a> Users (_their functions in relation to VA_)
 <dl> <dd> <a name="SA"></a> **Super Admin** manages "Grades" in the apps. </dd>
 <dl> <dd> <a name="Admin"></a> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. They also managed "Categories" in Word Lists. </dd>
 <dl> <dd>**Steward** can create Vocabulary Assessments for students but only for those that are assigned to him/her and are under the logged in organization. </dd>
 <dl> <dd>**Student** the examinee or the intended recipient of the VA Assessments.</dd>
 
 <br> <br>
+
+## Features and Functions
 ** Implemented Feature (IF) - check designates rule is confirmed or implemented. <br>
 ** Future Feature (FF) - check designates rule is part of a non-implemented possible future feature. <br>
-
 
 IF | FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
