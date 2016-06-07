@@ -27,7 +27,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#MR"> **Miscellaneous Rules**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SK"> **Shortcut Keys**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#VAR"> **VA Report**</a> <br>
-<a href="#list"> **Word Lists**</a> <br>
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
 <a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br>
 <a href="#F">**Screenshots**</a> <br> 
@@ -103,22 +102,6 @@ IF/FF | <a name="A"></a>  A. General Functions | Picture Ref. | Related Issue #
 |<ul><li>[X] </li> | **21.) <a name="VAR"></a> VA Report.** <br> This is located also in Assessments' menu (**`Assessments` >> `Vocabulary` >> `Index`**). Here, a list of all taken VA will be shown with the following columns: <br><br> **`Stewards`** <br> **`Student`**<br> **`Grade-Cat`** <br> **`Status`** - `Open`, `Open-Q`- _for open and currently on queue_, `Closed` and `Stopped` <br> **`Date Started`** <br> **`Last Run`** and <br> <dl> **`Actions`** - the following are accessible in this column: <br> <dd> **(1)** `Select Report Type` dropdown list with the following filter options - Sight Words, Sight Words-Aggregated, Oral Words, Oral Words-Aggregated, Unrecognized Words, Unrecognized Words-Aggregated. <br> **(2)** `Stopped` button for VA with stopped status <br> `Continue` button for VA with Open-Q status <br> `Start` button for VA with Open status <br> clicking either of this buttons will load its related VA. <br> **(3)** clicking `View` button will load the tabular form of the result of the related VA; the list of words already assessed and its ASW tag whether its a Sight, Oral, Unrecognized or Core. <br> **(4)** `Delete` button </dd> <br> <br> For Admin, the list here can be filtered as to `Stewards`, `Student`, `Word List Category` and `Status`. For Stewards, there are only `Word List Category` and `Status` filters available. ||[#9](https://github.com/LearningStewards/ML/issues/9) [#16](https://github.com/LearningStewards/ML/issues/16) [#124](https://github.com/LearningStewards/ML/issues/124) 
 | 
 |<ul><li>[ ] </li> | _**Note:**_ _If an assessed word list is replaced with new words, the student should be able to take again that word list. Ideally the status of the VA would switch from closed to open (continue). HOWEVER running it would only display the words that were new and not previously ran._ | |[#1228](https://github.com/LearningStewards/ML/issues/1228)
-
-
-<br> <br>
-<br> <br>
-
-IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
-|<ul><li>[X] </li> | A <a href="#WL">**Word List**</a> is used to start a VA, except when <a href="#SIW">**SIW**</a> is used. So to start, here are the things to know about Word Lists.
-|<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Word Lists`**).
-|<ul><li>[X] </li> | **2.)** In the Word Lists page, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the `List Words` button under Actions column.
-|<ul><li>[X] </li> | **3.)** The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
-|<ul><li>[X] </li> | <a name="B-4"></a> **4.)** A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (**4**) columns for the following: <br> &nbsp; (**_1st column_**) the word; <br> &nbsp; (**_2nd column_**) number of syllables; <br> &nbsp; (**_3rd column_**) Parts of a Sentence (**POS**); <br> &nbsp; the accepted POS are: <br> &nbsp;&nbsp;&nbsp;&nbsp; **N** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PN** &nbsp;&nbsp;&nbsp; -for Proper Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PRN** &nbsp; -for Pronoun <br> &nbsp;&nbsp;&nbsp;&nbsp; **V** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Verb <br> &nbsp;&nbsp;&nbsp;&nbsp; **AJ** &nbsp;&nbsp;&nbsp;&nbsp; -for Adjectives <br> &nbsp;&nbsp;&nbsp;&nbsp; **PREP** -for Preposition <br> &nbsp;&nbsp;&nbsp;&nbsp; **INT** &nbsp;&nbsp;&nbsp; -for Interjection <br> &nbsp;&nbsp;&nbsp;&nbsp; **CONJ** -for Conjunction <br> &nbsp;&nbsp;&nbsp;&nbsp; **N/A** &nbsp;&nbsp;&nbsp; -if POS is Not Applicable <br> &nbsp; and (**_4th column_**) word hint. <br> <br> It is assumed that the first row is the header and is not read.
-|<ul><li>[X] </li> | **5.)** To add a new Grade and Category combination, just simply click the `+ New` button then select Grade and Category combination. A dropdown list is provided in each field to choose from. A _"Please correct the following errors: There is already a list for that Grade and Category"_ notification will pop up if an existing combination is added. 
-|<ul><li>[X] </li> | **6.)** Existing words on a Word List can also be updated in the "Upload Words" page. This page will be loaded right after successfully adding a new Grade and Category combination, and, can also be accessed through the `Upload` button in Actions column. Here, instructions are provided as to how to upload words for the chosen Grade and Category combination. Please refer to <a href="#B-4">**B-4**</a> for the upload file requirements.
-|<ul><li>[X] </li> | **7.)** Only Admin can archive/delete a word list and replace/update words in a word list. <br> <br> If a word list is archived, all its associated words should also be archived. <br> <br> If a word list category is archived, all its associated word lists should also be archived. <br> <br> If either the grade or the word list category is archived, the grade or the word list category and its words should not be available for future transactions, but should remain in the background for VA transaction history. <br> <br> A word list cannot be archived or replaced with new words if it has incomplete assessments. <br> <br> When a word list is replaced with new words, old words should not be available for future VAs, but should be retained as VA transaction history student data.
-|<ul><li>[ ] </li> | **8.)** 
  
 <br> <br>
 <br> <br>
