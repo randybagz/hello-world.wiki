@@ -15,7 +15,7 @@
 <br><br>
 
 ## <a name="Scope"></a> Scope
-<dl> <dd>Covers all functions, feature updates and development issues related to Words, Words Categories and Word Lists.</dd> 
+<dl> <dd>Covers all functions, feature updates and development issues related to Words, Word Categories, Pictures, Generic Word Lists and Word Lists.</dd> 
 
 <br> <br>
 ## <a name="Definition"></a> Definition of Terms
@@ -30,23 +30,16 @@
 <dl> <dd>&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that a student use and understand but can't read it on sight.  </dd>
 <dl> <dd>&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that a student can use and understand but can't read it on sight. </dd>
 <dl> <dd>&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that a student can't read with or without hint. </dd>
-<br>
-<dl> <dd>**VA Status:**  </dd>
-<dl> <dd>&nbsp;&nbsp; **Completed** - finished or closed assessment. </dd>
-<dl> <dd>&nbsp;&nbsp; <a name="Queue"></a>**Queued** - currently on queue Word Lists for assessment. </dd>
-<dl> <dd>&nbsp;&nbsp; **Incomplete** - partially done VA taken out of the queue. </dd>
-<dl> <dd>&nbsp;&nbsp; **Stopped** - purposely stopped VA using the `Stop` button. </dd>
 
 <br> <br> 
 ## <a name="Purpose"></a> Purpose
-<dl> <dd> This app component is designed to provide an exercise environment to test students vocabulary.</dd>
+<dl> <dd> This app component is designed to provide a repository of word requirements for the apps different exercises.</dd>
 
 <br> <br> 
 ## <a name="Users"></a> Users (_their functions in relation to VA_)
 <dl> <dd> <a name="SA"></a> **Super Admin** manages "Grades" in the apps. </dd>
 <dl> <dd> <a name="Admin"></a> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. They also managed "Categories" in Word Lists. </dd>
 <dl> <dd>**Steward** can create Vocabulary Assessments for students but only for those that are assigned to him/her and are under the logged in organization. </dd>
-<dl> <dd>**Student** the examinee or the intended recipient of the VA Assessments.</dd>
 
 <br> <br>
 
@@ -68,10 +61,10 @@ IF/FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 || **Word List Access**
 |<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Word Lists`**).
-|<ul><li>[X] </li> | **2.)** In the Word Lists page, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the **`List Words`** button under Actions column.
+|<ul><li>[X] </li> | **2.)** In the Word Lists page, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the **`List Words`** button under **Actions** column.
 |<ul><li>[X] </li> | **3.)** The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
 || **Adding a New Word List**
-|<ul><li>[X] </li> | <a name="B-4"></a> **4.)** To add a new Word List, just simply click the **`+New`** button in the main Word Lists page. After that, **New Word List** page will be loaded. There a new Grade and Category combination will be required. A dropdown list is provided for each field to choose from. A _"Please correct the following errors: There is already a list for that Grade and Category"_ notification will pop up if an existing combination is selected.
+|<ul><li>[X] </li> | <a name="B-4"></a> **4.)** To add a new Word List, just simply click the **`+New`** button in the main Word Lists page. After that, **New Word List** page will be loaded. There a new Grade and Category combination will be required. A dropdown list is provided for each field to choose from. Once filled out, click the `Save` button. A _"Please correct the following errors: There is already a list for that Grade and Category"_ notification will pop up if an existing combination is selected.
 |<ul><li>[X] </li> | **5.)** Adding words to a new Word List or updating an existing one would require a CSV file upload. The file should not exceeds 1MB and it's content should have four (**4**) columns for the following: <br> &nbsp; (**_1st column_**) the word; <br> &nbsp; (**_2nd column_**) number of syllables; <br> &nbsp; (**_3rd column_**) Parts of a Sentence (**POS**); <br> &nbsp; the accepted POS are: <br> &nbsp;&nbsp;&nbsp;&nbsp; **N** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PN** &nbsp;&nbsp;&nbsp; -for Proper Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PRN** &nbsp; -for Pronoun <br> &nbsp;&nbsp;&nbsp;&nbsp; **V** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Verb <br> &nbsp;&nbsp;&nbsp;&nbsp; **AJ** &nbsp;&nbsp;&nbsp;&nbsp; -for Adjectives <br> &nbsp;&nbsp;&nbsp;&nbsp; **PREP** -for Preposition <br> &nbsp;&nbsp;&nbsp;&nbsp; **INT** &nbsp;&nbsp;&nbsp; -for Interjection <br> &nbsp;&nbsp;&nbsp;&nbsp; **CONJ** -for Conjunction <br> &nbsp;&nbsp;&nbsp;&nbsp; **N/A** &nbsp;&nbsp;&nbsp; -if POS is Not Applicable <br> &nbsp; and (**_4th column_**) word hint. <br> <br> It is assumed that the first row is the header and is not read. 
 |<ul><li>[X] </li> | **6.)** Existing words on a Word List can also be updated in the "Upload Words" page. This page will be loaded right after successfully adding a new Grade and Category combination, and, can also be accessed through the `Upload` button in Actions column. Here, instructions are provided as to how to upload words for the chosen Grade and Category combination. Please refer to <a href="#B-4">**B-4**</a> for the upload file requirements.
 |<ul><li>[X] </li> | **7.)** Only Admin can archive/delete a word list and replace/update words in a word list. <br> <br> If a word list is archived, all its associated words should also be archived. <br> <br> If a word list category is archived, all its associated word lists should also be archived. <br> <br> If either the grade or the word list category is archived, the grade or the word list category and its words should not be available for future transactions, but should remain in the background for VA transaction history. <br> <br> A word list cannot be archived or replaced with new words if it has incomplete assessments. <br> <br> When a word list is replaced with new words, old words should not be available for future VAs, but should be retained as VA transaction history student data.
