@@ -1,11 +1,9 @@
 
-
-(e.g., [GitHub](https://github.com/))
 [Home](Home)
 
 ## Table of Contents:
 
-**[[Scope|#Scope]]** <br>
+<a href="#Scope">**Scope**</a> <br>
 <a href="#Definition">**Definition of Terms**</a> <br>
 <a href="#Purpose">**Purpose**</a> <br>
 <a href="#Users">**Users**</a> <br>
@@ -16,8 +14,8 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
-## Scope
-<dl> <dd>Covers all functions, feature updates and development issues related to Words, Word Categories, Pictures, Generic Word Lists and Word Lists.</dd> 
+## <a name="Scope"></a> Scope
+<dl> <dd>Covers all functions, feature updates and development issues related to the following `Settings` menu in the app: Words, Word Categories, Pictures, Generic Word Lists and Word Lists.</dd> 
 
 <br> <br>
 ## <a name="Definition"></a> Definition of Terms
@@ -25,23 +23,15 @@
 <dl> <dd><a name="WL"></a> **Word Lists** - a list of words under a specific grade and category. </dd> 
 <dl> <dd>**Interest Assessments or Surveys (IA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students comprehension and known words by answering topical questions. </dd>
 <dl> <dd><a name="SIW"></a> **Student Interest Words (SIW)** - a special class of Word List from completed "Surveys" or Interest Assessments. </dd>
-<dl> <dd><a name="OM"></a> **Oral Mode** - a VA feature that automatically provide a picture and/or word hint, depending on availability, on each assessed word. When turned on, assessed words can only be tagged as Oral or Unrecognized words. </dd>
-<dl> <dd><a name="ASW"></a> **Assessed Student Words (ASW)** - all assessed words: Core Sight, Sight, Core Oral, Oral, and Unrecognized words. </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="Sight"></a> **Sight Words (S)** - words that a student can read on sight.  </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="CS"></a> **Core Sight Words (CS)** - SIW that a student can read on sight. </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="Oral"></a> **Oral Words (O)** - words that a student use and understand but can't read it on sight.  </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="CO"></a> **Core Oral Words (CO)** SIW that a student can use and understand but can't read it on sight. </dd>
-<dl> <dd>&nbsp;&nbsp;<a name="U"></a> **Unrecognized Words (U)** - words that a student can't read with or without hint. </dd>
 
 <br> <br> 
 ## <a name="Purpose"></a> Purpose
-<dl> <dd> This app component is designed to provide a repository of word requirements for the apps different exercises.</dd>
+<dl> <dd> This app component is designed to provide a repository of words as requirements for the apps different exercises.</dd>
 
 <br> <br> 
-## <a name="Users"></a> Users (_their functions in relation to VA_)
+## <a name="Users"></a> Users
 <dl> <dd> <a name="SA"></a> **Super Admin** manages "Grades" in the apps. </dd>
-<dl> <dd> <a name="Admin"></a> **Admin** can create Vocabulary Assessments for students but only for those that are under the logged in organization. They also managed "Categories" in Word Lists. </dd>
-<dl> <dd>**Steward** can create Vocabulary Assessments for students but only for those that are assigned to him/her and are under the logged in organization. </dd>
+<dl> <dd> <a name="Admin"></a> **Admin** managed all Words related menus in the app. </dd>
 
 <br> <br>
 
@@ -49,17 +39,20 @@
 - [x] **Implemented Feature** (_**IF**_) - check designates rule is confirmed or implemented. <br>
 - [ ] **Future Feature** (_**FF**_) - designates rule is part of a non-implemented possible future feature. <br>
 
-IF/FF | <a name="WM"></a> Word Manager | Picture Ref. | Related Issue #
+IF/FF | <a name="WM"></a> A. Word Manager | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 || **Word Manager Access**
 |<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Words`**).
+|| **Word Manager Main Page**
+|<ul><li>[X] </li> | **2.)** The following can be found in the Word Manager Main page: <br> <br> **Word Search Function set:** <dl> <dd> **`Search` button** - Click this once parameters were already set in the search filters to process the word search. Latest search filters used will persist and will be automatically loaded on the succeeding page access. </dd> <dl> <dd> **Search Text Field** - this may be used for a simple, unfiltered, word search. Manually entering a word, like the word "apple", in the text field, and hitting the `Search` button, will generate all entries in the Word Manager with the word "apple" in it. </dd> <dl> <dd> **Search Filters:** <ul><li>[ ] **With Pictures** - selecting this will limit the search result to words with available pictures only. </li> <li>[ ] **GCWL** or **Grade-Category Word List** - will limit the result to words that are listed under a Word List. If GCWL & Advanced filters are selected together will</li> </ul> </dd> 
+|| **Adding A New Word**
 |<ul><li>[X] </li> | **2.)** 
 | 
 
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
+IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
 || **Word List Access**
 |<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Word Lists`**).
