@@ -8,7 +8,6 @@
 <a href="#Users">**Users**</a> <br>
 <a href="#WM">**Word Manager**</a> <br>
 <a href="#list">**Word Lists**</a> <br>
-
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
 <a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br>
 <a href="#F">**Screenshots**</a> <br> 
@@ -147,7 +146,7 @@ IF/FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
 |First row (word) in CSV file is not uploaded to word list |[#280](https://github.com/LearningStewards/ML/issues/280)
 |Fix bug on archiving word list |[#268](https://github.com/LearningStewards/ML/issues/268)
 |Stricter validation of POS in word list CSV upload |[#235](https://github.com/LearningStewards/ML/issues/235)
-|Add Word List Categories New Sub Categories |[#209](https://github.com/LearningStewards/ML/issues/209)
+|Add Word List Categories New Sub Categories |<a href="https://github.com/LearningStewards/ML/issues/209" target="_blank">#209</a>
 |
 <br><br>
 <br><br>
