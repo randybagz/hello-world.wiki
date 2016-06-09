@@ -1,8 +1,11 @@
+
+
+(e.g., [GitHub](https://github.com/))
 [Home](Home)
 
 ## Table of Contents:
 
-<a href="#Scope">**Scope**</a> <br>
+**[[Scope|#Scope]]** <br>
 <a href="#Definition">**Definition of Terms**</a> <br>
 <a href="#Purpose">**Purpose**</a> <br>
 <a href="#Users">**Users**</a> <br>
@@ -13,7 +16,7 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
-## <a name="Scope"></a> Scope
+## Scope
 <dl> <dd>Covers all functions, feature updates and development issues related to Words, Word Categories, Pictures, Generic Word Lists and Word Lists.</dd> 
 
 <br> <br>
@@ -146,7 +149,7 @@ IF/FF | <a name="list"></a> Word Lists | Picture Ref. | Related Issue #
 |First row (word) in CSV file is not uploaded to word list |[#280](https://github.com/LearningStewards/ML/issues/280)
 |Fix bug on archiving word list |[#268](https://github.com/LearningStewards/ML/issues/268)
 |Stricter validation of POS in word list CSV upload |[#235](https://github.com/LearningStewards/ML/issues/235)
-|Add Word List Categories New Sub Categories |<a href="https://github.com/LearningStewards/ML/issues/209" target="_blank">#209</a>
+|Add Word List Categories New Sub Categories |[#209](https://github.com/LearningStewards/ML/issues/209){:target="_blank"}
 |
 <br><br>
 <br><br>
