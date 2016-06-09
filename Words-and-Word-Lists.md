@@ -148,7 +148,7 @@ IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 |First row (word) in CSV file is not uploaded to word list |[#280](https://github.com/LearningStewards/ML/issues/280)
 |Fix bug on archiving word list |[#268](https://github.com/LearningStewards/ML/issues/268)
 |Stricter validation of POS in word list CSV upload |[#235](https://github.com/LearningStewards/ML/issues/235)
-|Add Word List Categories New Sub Categories |[#209](https://github.com/LearningStewards/ML/issues/209){:target="_blank"}
+|Add Word List Categories New Sub Categories |[#209](https://github.com/LearningStewards/ML/issues/209)
 |
 <br><br>
 <br><br>
