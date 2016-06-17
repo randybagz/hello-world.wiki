@@ -13,6 +13,8 @@
 &nbsp;&nbsp; <a href="#WMT">**Word Manager Table**</a> <br>
 &nbsp;&nbsp; <a href="#ANW">**Adding A New Word**</a> <br>
 <a href="#list">**Word Lists**</a> <br>
+<a href="#GWL">**Generic Word Lists**</a> <br>
+<a href="#Pics">**Pictures**</a> <br>
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
 <a href="#E">**Applied Features and Resolved Issues/Bugs**</a> <br>
 <a href="#F">**Screenshots**</a> <br> 
@@ -47,12 +49,12 @@ IF/FF | <a name="WM"></a> A. Word Manager | Picture Ref. | Related Issue #
 || <a name="WMA"></a>**Word Manager Access**
 |<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Words`**).
 || <a name="WMP"></a>**Word Manager Main Page**
-|<ul><li>[X] </li> | **2.)** The following are available in the **Word Manager Main Page**: <br> <br> **Word Search Function set:** <dl> <dd> **`Search` button** - Click this after parameters were supplied in the search filters to process the word search. Latest search filters used will persist, meaning, it will be automatically loaded on the succeeding page access. </dd> <dl> <dd> **Search Text Field** - this may be used for a simple, unfiltered, word search. Manually entering a word, like the word "_**apple**_", will generate all entries from the Word Manager with the word "_**apple**_" after hitting the **`Search`** button. </dd> <dl> <dd> **Search Filters:** <ul><li>[ ] **`With Pictures`** - this will limit the search result to words with available pictures only if selected. </li> <li>[ ] **`GCWL`** or **Grade-Category Word Lists** - will limit the result to words that are listed under a Word List. If **`GCWL`** & **`Advanced`** filters are selected together, _drop down lists for **`Grade`** & **`Category`**_ will be added to **`Advanced`** sub-filters. </li> </li> <li>[ ] **`Exact Match`** - this will limit the search result to a word or words that are exactly the same as the **Search Text Field** input.</li> </li> <li>[ ] **`Advanced`** - the following sub-filters will be made available upon selection: <ul><li> **`Grade`** - a dropdown list of all Grades. This is available only when the `GCWL` filter is also selected.</li> <li> **`Category`** - a dropdown list of all word Categories. This is available only when the `GCWL` filter is also selected.</li> <li> **`POS`** - a dropdown list of existing Part of Speech.</li> <li> **`Syllable #`** - a text field for number of syllables input. Modifiers are also available: **`=`**, **`>`** & **`<`**.  </li> <li> **`Letter #`** - a text field for number of letters input. Modifiers are also available: **`=`**, **`>`** & **`<`**. </li> <li> **`PCUE`** - a dropdown list of available PCUE strings. A `Target` text field is also provided to limit the search to a specific letter or group of letters. </li> </ul> </ul> </dd> <dl> <dd> **`+New` button** - for adding a new word in the Word Manager. Please refer <a href="#2nd">**here**</a> for the details on how to add a new Word using this button. </dd> <dl> <dd> **`Export to CSV` button** - for exporting search results. Output will be in CSV format.</dd> <dl> <dd> **`Create into Generic List`** button - all currently listed words in the Word Manager Table will be made into a Generic List once this button is clicked. Generic Word List Name & Grade must be filled out first in the Dialogue box that pops up. Just press either the **`Save`** or **`Cancel`** button, whichever is necessary, afterwards. Make sure that the Generic Word List name and Grade combination is unique compared to the existing Generic List for it to be added. </dd> <dl> <dd> **`Reset` button** - will bring the page to its default state showing all words that are connected to a Word List.</dd> <dl> <dd> A **Summary Statement**, composed of only one (**1**) sentence, declaring the number of words found on a search is also available. This can be found next to the **`Create into Generic List`** button.</dd>
+|<ul><li>[X] </li> | **2.)** **Word Search Function set:** <dl> <dd> **`Search`** button - click this after parameters were supplied in the search filters to process the word search. Latest search filters used will persist, meaning, it will be automatically loaded on the succeeding page access. </dd> <dl> <dd> **Search Text Field** - this may be used for a simple, unfiltered word search, leaving all other filters clear of any selection. Manually entering a word, like the word "_**apple**_", will generate all entries from the Word Manager with the word "_**apple**_" after hitting the **`Search`** button. </dd> <dl> <dd> **Search Filters:** <ul><li>[ ] **`With Pictures`** - this will limit the search result to words with available pictures only if selected. </li> <li>[ ] **`GCWL`** or **Grade-Category Word Lists** - will limit the result to words that are listed under a Word List. If **`GCWL`** & **`Advanced`** filters are selected together, _drop down lists for **`Grade`** & **`Category`**_ will be added to **`Advanced`** sub-filters. </li> </li> <li>[ ] **`Exact Match`** - this will limit the search result to a word or words that are exactly the same as the **Search Text Field** input.</li> </li> <li>[ ] **`Advanced`** - the following sub-filters will be made available upon selection: <ul><li> **`Grade`** - a dropdown list of all Grades. This is available only when the `GCWL` filter is also selected.</li> <li> **`Category`** - a dropdown list of all word Categories. This is available only when the `GCWL` filter is also selected.</li> <li> **`POS`** - a dropdown list of existing Part of Speech.</li> <li> **`Syllable #`** - a text field for number of syllables input. Modifiers are also available: **`=`**, **`>`** & **`<`**.  </li> <li> **`Letter #`** - a text field for number of letters input. Modifiers are also available: **`=`**, **`>`** & **`<`**. </li> <li> **`PCUE`** - a dropdown list of available PCUE strings. A `Target` text field is also provided to limit the search to a specific letter or group of letters. </li> </ul> </ul> </dd> <dl> <dd> **`+New`** button - for adding a new word in the Word Manager. Please refer <a href="#2nd">**here**</a> for the details on how to add a new Word using this button. </dd> <dl> <dd> **`Export to CSV`** button - for exporting search results. Output will be in CSV format.</dd> <dl> <dd> **`Create into Generic List`** button - all currently listed words in the **Word Manager Table** will be made into a **Generic List** once this button is clicked. **Generic Word List Name** & **Grade** must be filled out first in the **Dialogue box** that pops up. Just press either the **`Save`** or **`Cancel`** button, whichever is necessary, afterwards. Make sure that the **Name-Grade** combination is unique compared to the existing **Generic List** for it to be added. </dd> <dl> <dd> **`Reset`** button - will bring the page to its default state showing all words that are connected to a Word List.</dd> <dl> <dd> A **Summary Statement**, composed of only one (**1**) sentence, declaring the number of words found on a search is also available. This can be found next to the **`Create into Generic List`** button.</dd>
 || <a name="WMT"></a>**Word Manager Table**
 ||  **3.)** By default, words that are shown here are those that are listed under a **Grade-Category Word List**. <br> <br> The table has the following columns:<br> <br> <dl> <dd> **Word** - the words available or those found as a result of a search made.</dd> <dl> <dd> **Part of Speech** - for the list of available POS please refer <a href="#POS">**here**</a>.</dd>  <dl> <dd> **Syllables** - number of syllables of the related word</dd> <dl> <dd> **Hint** - a clue/hint for the student.</dd> <dl> <dd> **Picture** - of the related word</dd> <dl> <dd> **Picture Hint**</dd> <dl> <dd> **Audio** audio file of the related word</dd> <dl> <dd> **In List** - showing the Word List/s the related word is currently listed, if there's any. <dl> <dd> **`+Add`** button is also available to add the related word to a Word List. If clicked, a dropdown list of all existing Word Lists will pop up. <dl> <dd> **`Save`** or **`Cancel`** buttons - Just make the required selection and hit one of these buttons to close the pop up window. </dd> <dl> <dd> **`Transfer`** or **`Remove`** buttons - If a word is already listed under a Word List, it can be transferred to other Word List or be removed. </dd> <dl> <dd> A word can be added to more than one (**1**) Word List. </dd> </dd> </dd> <dl> <dd> **Excluded From WS Samples** - with a `Yes` or `No` tag. <dl> <dd> A `Yes` tag means the related word is currently excluded to be used as sample word in Word Scope.</dd>  <dl> <dd> A `No` tag simply means it can be used as sample word in Word Scope.</dd> </dd> <dl> <dd> **Modified** - Date and time of the latest modification made on the related word. </dd> <dl> <dd> **By** - Name of the latest user who modified the related word. </dd>  <dl> <dd> **Actions** - with the following action buttons:  <dl> <dd> <ul><li> **`Edit`** - this will open the **Edit Word Page** where current details of the related word is loaded. Editable fields or data is similar to those provided in the <a href="#2nd">**New Word Page**</a>.</li>  <li> **`Clone`** - this is a handy way to add new words by cloning data of an existing word and providing just minor editing. Once clicked, the **New Word Page** will be loaded with the fields already filled out using the cloned words data. </li>  <li>  **`Remove`** - this will remove the related word from the **Word Manager**.</li> </ul></dd> </dd> <br> The List of words maybe be presented in different pages, as necessary, which can be browse through by clicking the page number buttons at the bottom of the table.
 || <a name="ANW"></a>**Adding A New Word**
-||  **4.)** A word can be added in the Word Manager in two (**2**) ways:<br> <dl> <dd> _**First**_, is through CSV upload in Word List menu. Here, word/s in the CSV file uploaded that are not yet existing in the Word Manager will be automatically added.This will be discussed further in the Word List section. </dd> <dl> <dd> <a name="2nd"></a>  _**Second**_, is through manual addition using the **`+New`** button in the **Word Manager Main Page**. Once clicked, the **New Word Page** will be loaded. The following data are needed for the new word addition: <ul><li> Fill in the word to be added in the **Word** text field. This is required.</li> <li> Select the new word's Part of Speech from the POS dropdown list. This is also required.</li> <li> Fill in the new word's number of syllables in the **Number of Syllables** text field. This is required as well.</li> <li> Provide a hint for the new word in the **Hint** text field. This is required also.</li> <li> **`Exclude from Word Scope as Sample`** - selecting this will provide a `Yes` tag in the **Excluded From WS Samples** column in the Word Manager table. In turn, the related word won't be used as Word Scope sample.</li> <li> **Upload Picture** section - this is optional. A picture can either be uploaded by clicking the **`Choose File`** button or selected from the existing pictures in the Gallery by clicking the **`Select from Gallery`** button.</li> <li> Picture hint text field is also provided.</li> <li> Uploading audio file is also allowed. Just click the provided **`Choose File`** button.</li> <li> Simply click the **`Save`** button at the bottom of the page to add the new word or select **`Cancel`** button to cancel.</li></ul>
-|<ul><li>[X] </li> | **5.)** **SIW** are excluded in the Word Manager.
+||  **4.)** A word can be added in the Word Manager in two (**2**) ways:<br> <dl> <dd> _**First**_, is through CSV upload in Word List menu. Here, word/s in the CSV file uploaded that are not yet existing in the Word Manager will be automatically added.This will be discussed further in the Word List section. </dd> <dl> <dd> <a name="2nd"></a>  _**Second**_, is through manual addition using the **`+New`** button in the **Word Manager Main Page**. Once clicked, the **New Word Page** will be loaded. The following data are required for the new word addition unless otherwise stated: <ul><li> Fill in the word to be added in the **Word** text field. </li> <li> Select the new word's Part of Speech from the POS dropdown list. </li> <li> Fill in the new word's number of syllables in the **Number of Syllables** text field. </li> <li> Provide a hint for the new word in the **Hint** text field. </li> <li> **`Exclude from Word Scope as Sample`** - selecting this will provide a `Yes` tag in the **Excluded From WS Samples** column in the Word Manager table. In turn, the related word won't be used as Word Scope sample.</li> <li> **Upload Picture** section - this is currently optional. A picture can either be uploaded by clicking the **`Choose File`** button or selected from the existing pictures in the Gallery by clicking the **`Select from Gallery`** button.</li> <li> Picture hint text field may also be filled out if needed.</li> <li> Uploading audio file is also allowed. Just click the provided **`Choose File`** button.</li> <li> Simply click the **`Save`** button at the bottom of the page to add the new word or select **`Cancel`** button to cancel.</li></ul>
+|<ul><li>[X] </li> | **5.)** **SIW** are excluded in the Word Manager?
  
 
 <br> <br>
@@ -74,19 +76,19 @@ IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="list"></a> B. Generic Word Lists | Picture Ref. | Related Issue #
+IF/FF | <a name="GWL"></a> C. Generic Word Lists | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-|| **Word List Access**
-|<ul><li>[X] </li> | 
+|| **Generic Word List Access**
+|<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Generic Word Lists`**).
 
 
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="list"></a> B. Pictures | Picture Ref. | Related Issue #
+IF/FF | <a name="Pics"></a> D. Pictures | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-|| **Word List Access**
-|<ul><li>[X] </li> | 
+|| **Pictures Access**
+|<ul><li>[X] </li> | **1.)** It's located in Settings menu (**`Settings` >> `Pictures`**).
 
 
 <br> <br>
@@ -97,12 +99,12 @@ IF/FF | <a name="list"></a> B. Pictures | Picture Ref. | Related Issue #
 ------------- | ----- |
 |
 |<a name="Feature"></a> **Feature Updates**
+|Include VA Options When Cloning Word Lists|[#1422](https://github.com/LearningStewards/ML/issues/1422)
+|Make Add VA Option Dialog Draggable|[#1421](https://github.com/LearningStewards/ML/issues/1421)
+|Add validation to Generic Word Lists|[#1414](https://github.com/LearningStewards/ML/issues/1414)
 |Create Universal Word List|[#1400](https://github.com/LearningStewards/ML/issues/1400)
-|Add Audio to a Word|[#1398](https://github.com/LearningStewards/ML/issues/1398)
-|Auto-rebuild WS-affected Cache When a Word is Modified|[#1387](https://github.com/LearningStewards/ML/issues/1387)
 |Refactor Word List/Word List Category Org Association Structure|[#1288](https://github.com/LearningStewards/ML/issues/1288)
 |Reopen VAs If Any of The Word Lists In It Has Its Contents Modified (_Blocker_)|[#1228](https://github.com/LearningStewards/ML/issues/1228)
-|Create Generic List from Word Search|[#1098](https://github.com/LearningStewards/ML/issues/1098)
 |Add Ability to Sort Rows By Clicking the Header in Word Manager|[#1097](https://github.com/LearningStewards/ML/issues/1097)
 |Create List View of Pictures (_Backlog_)|[#844](https://github.com/LearningStewards/ML/issues/844)
 |Change Picture Upload Word Association (_Backlog_)|[#841](https://github.com/LearningStewards/ML/issues/841)
@@ -112,7 +114,6 @@ IF/FF | <a name="list"></a> B. Pictures | Picture Ref. | Related Issue #
 |Add to IA Word List Categories & New Sub Categories (_Backlog_)|[#208](https://github.com/LearningStewards/ML/issues/208)
 |
 | <a name="Bugs"></a>  **Issues/Bugs**
-|Fix Bug on Compound Words in Word Manager Being Excluded When Exported to CSV|[#1388](https://github.com/LearningStewards/ML/issues/1388)
 |
 
 
@@ -121,6 +122,9 @@ IF/FF | <a name="list"></a> B. Pictures | Picture Ref. | Related Issue #
 
 <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Issue #
 ------------- | ----- |
+|Add Audio to a Word|[#1398](https://github.com/LearningStewards/ML/issues/1398)
+|Fix Bug on Compound Words in Word Manager Being Excluded When Exported to CSV|[#1388](https://github.com/LearningStewards/ML/issues/1388)
+|Auto-rebuild WS-affected Cache When a Word is Modified|[#1387](https://github.com/LearningStewards/ML/issues/1387)
 |Ignore Duplicate Values in Word List CSV Import|[#1360](https://github.com/LearningStewards/ML/issues/1360)
 |Fix Bug on Missing Newly Added Category and Word List|[#1343](https://github.com/LearningStewards/ML/issues/1343)
 |Fix Missing Picture After Editing a Word in Word Manager|[#1329](https://github.com/LearningStewards/ML/issues/1329)
@@ -139,6 +143,7 @@ IF/FF | <a name="list"></a> B. Pictures | Picture Ref. | Related Issue #
 |Fix Bug Where the New Button Does Not Appear in Word Lists Categories Page|[#1150](https://github.com/LearningStewards/ML/issues/1150)
 |Fix Bug on Exporting a Word List|[#1149](https://github.com/LearningStewards/ML/issues/1149)
 |Fix Bug on Generic List Modify and By Columns|[#1100](https://github.com/LearningStewards/ML/issues/1100)
+|Create Generic List from Word Search|[#1098](https://github.com/LearningStewards/ML/issues/1098)
 |Keep All Selected Options in Advanced Filter to Persist|[#1093](https://github.com/LearningStewards/ML/issues/1093)
 |Create Advanced Filters in Word Manager|[#1004](https://github.com/LearningStewards/ML/issues/1004)
 |Remove Syllable Field Requirement in Adding Word to a Generic List|[#980](https://github.com/LearningStewards/ML/issues/980)
