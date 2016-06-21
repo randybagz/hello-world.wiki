@@ -81,7 +81,7 @@ IF/FF | <a name="GWL"></a> C. Generic Word Lists | Picture Ref. | Related Issue 
 ---- | ------------ | ------------- | ----- |  -------------
 || **Generic Word List Access**
 |<ul><li>[X] </li> | **1.)** Generic Word List is located in the Settings menu (**`Settings` >> `Generic Word Lists`**).
-|<ul><li>[X] </li> | 
+|<ul><li>[X] </li> | Generic Word List Page
 
 
 
