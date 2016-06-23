@@ -14,7 +14,7 @@ Buttons|Apps Page/s Using Each Button|Remarks
 ---- | ------------ | ------------
 xxxxxxxxxxxxxxxxxxxx|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx||
 ![image](https://cloud.githubusercontent.com/assets/17246900/14740732/cbeab3b4-08c3-11e6-86df-e799cfdcc25b.png)| `Add` button <dl> <dd> &#8226; In List column of the Words Manager Table in `Settings` menu &#8594; `Words` </dd>
-![image](https://cloud.githubusercontent.com/assets/17246900/15419135/9944a92c-1e96-11e6-92a8-0eb32a3ff5bd.png)| `Add A New Grade` button <dl> <dd> &#8226; `Assessments` menu &#8594; `Survey` &#8594; `Questions` &#8594; `New` </dd>
+![add a new grade](https://cloud.githubusercontent.com/assets/17246900/16292179/93876694-3941-11e6-98d5-3a9f5473ef5d.png)| `Add A New Grade` button <dl> <dd> &#8226; `Assessments` menu &#8594; `Survey` &#8594; `Questions` &#8594; `New` </dd>
 ![image](https://cloud.githubusercontent.com/assets/17246900/15419039/f452b3fa-1e95-11e6-9e1d-05e85e924db1.png)| `Add A New Question` button <dl> <dd> &#8226; `Assessments` menu &#8594; `Survey` &#8594; `Template` &#8594; `New` </dd>
 ![image](https://cloud.githubusercontent.com/assets/17246900/15419205/16551c58-1e97-11e6-8df7-2a63eea3b117.png)| `Add Another Multiple Choice` button <dl> <dd> &#8226; `Assessments` menu &#8594; `Survey` &#8594; `Questions` &#8594; `New` </dd>
 ![image](https://cloud.githubusercontent.com/assets/17246900/15419752/e58f8690-1e9a-11e6-9894-a32097b92de2.png)| `Add New Word` button <dl> <dd> &#8226; `Content` menu &#8594; `Exercises` &#8594; `Sentence Builder` </dd>
