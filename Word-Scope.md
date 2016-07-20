@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## Table of Contents:
 
 <a href="#Scope">**Scope**</a> <br>
@@ -177,27 +179,42 @@ IF/FF | <a name="C"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 ----- |  -------------
 | 
 |<a name="Feature"></a> **Feature Updates**
-| Overlay Word Scope With Statistics When a Designated Key is Pressed |[#1396](https://github.com/LearningStewards/ML/issues/1396)
-Auto-rebuild WS-affected Cache When a Word is Modified |[#1387](https://github.com/LearningStewards/ML/issues/1387)
+| Make WS Layout More Responsive |[#1549](https://github.com/LearningStewards/ML/issues/1549)
+| Add New WS Setting for Silent Pcue Pattern |[#1546](https://github.com/LearningStewards/ML/issues/1546)
+| Add ESL Mode to Public Word Scope |[#1545](https://github.com/LearningStewards/ML/issues/1545)
+| Add Play Sound Button For WS Letter Boxes |[#1544](https://github.com/LearningStewards/ML/issues/1544)
+| Add Visual Appearance Sequencing to 'Play Word Sound' in Regular WS |[#1543](https://github.com/LearningStewards/ML/issues/1543)
+|Make Word Scope Settings a Super Admin Only Feature |[#1511](https://github.com/LearningStewards/ML/issues/1511)
+|Re-position Chevron Arrows in WS |[#1509](https://github.com/LearningStewards/ML/issues/1509)
+|Add Friendly Name Field to Word Scope Settings |[#1500](https://github.com/LearningStewards/ML/issues/1500)
+|Upgrade WS Audio to New Version of the Library API |[#1498](https://github.com/LearningStewards/ML/issues/1498)
+|Run Wordscope on Enter Press |[#1497](https://github.com/LearningStewards/ML/issues/1497)
+|Create Switch To Enable/Disable Audio Mode in Public Word Scope |[#1496](https://github.com/LearningStewards/ML/issues/1496)
+|Allow Regular WS Target Word Pattern State Audio To Be Played |[#1477](https://github.com/LearningStewards/ML/issues/1477)
+|Add Another Button to Letter Mode That Displays and Says Each Sample Sequentially. |[#1468](https://github.com/LearningStewards/ML/issues/1468)
+|Add Link to WS From Word Pop-up in Reading App |[#1409](https://github.com/LearningStewards/ML/issues/1409)
 | Create UI Buttons for Refreshing the Various Cache for Word Scope |[#1383](https://github.com/LearningStewards/ML/issues/1383)
 | Adjust WS to use data from user student/class ASWS |[#1381](https://github.com/LearningStewards/ML/issues/1381)
-| Create Public-facing Word Scope Manual and Letter Modes |[#1375](https://github.com/LearningStewards/ML/issues/1375)
 | Restructure WS Assignments to Separate The Assignment From Results |[#1361](https://github.com/LearningStewards/ML/issues/1361)
-| Distribute Samples to Get the Highest Coverage in Classroom Word Scope |[#1296](https://github.com/LearningStewards/ML/issues/1296)
 | Add Letter Mode to Student Word Scope |[#1051](https://github.com/LearningStewards/ML/issues/1051)
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
 | 
 | <a name="Bugs"></a>  **Issues/Bugs**
-| Fix bug on saving WS assignments from Student's Dashboard |[#1391](https://github.com/LearningStewards/ML/issues/1391)
-| Fix Misaligned Arrows in Word Scope |[#1372](https://github.com/LearningStewards/ML/issues/1372)
+| Fix Missing Number of Sound Value in Stewards WS |[#1539](https://github.com/LearningStewards/ML/issues/1539)
+| Code Clean-up |[#1532](https://github.com/LearningStewards/ML/issues/1532)
+| Fix Missing Red Arrow Focus in WS When Grouping Letters |[#1531](https://github.com/LearningStewards/ML/issues/1531)
+| Fix PHP Error When Generating WS Assignment for Language Class |[#1530](https://github.com/LearningStewards/ML/issues/1530)
+| Fix/Investigate Php Error on WS Assignment Generation (for a Certain Student Only) |[#1523](https://github.com/LearningStewards/ML/issues/1523)
+| Disallow Reopening Recently Completed VA When the Browser's Back Arrow Button Is Clicked|[#1470](https://github.com/LearningStewards/ML/issues/1470)
+| Fix/Investigate Bug on Running The Word "Heavier" in All Word Scope Exercises|[#1443](https://github.com/LearningStewards/ML/issues/1443)
+| Fix Bug on WS Segmentation Always Getting The Right Answer By Hitting Enter|[#1437](https://github.com/LearningStewards/ML/issues/1437)
+| Make sure to exclude pcue options that don't have picture samples in Public Facing WS App|[#1431](https://github.com/LearningStewards/ML/issues/1431)
+| Support Apostrophes in WS|[#1411](https://github.com/LearningStewards/ML/issues/1411)
 | Fix Bug on Loading of Words in Student WS |[#1066](https://github.com/LearningStewards/ML/issues/1066)
 | Disable Right Click From Student Word Scope Segmentation View |[#1047](https://github.com/LearningStewards/ML/issues/1047)
 | Apply Layout Changes to Steward Word Scope |[#982](https://github.com/LearningStewards/ML/issues/982)
 | Allow Support for Hyphens in Word Scope |[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
 | Fix Bug on Word Scope Display with Multi Word Sample |[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
-
-
-
 
 
 <br> <br>
@@ -206,6 +223,23 @@ Auto-rebuild WS-affected Cache When a Word is Modified |[#1387](https://github.c
 <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Issue #
  ----- |  -------------
 | 
+| Test All Pcue Options in Content -> WS |[#1510](https://github.com/LearningStewards/ML/issues/1510)
+| Fix Word Scope Settings Bugs |[#1502](https://github.com/LearningStewards/ML/issues/1502)
+| Remove Black Dot At the Left Side of the Letter Mode pages |[#1499](https://github.com/LearningStewards/ML/issues/1499)
+| Investigate/Fix WS Manual Pcue Filters Problem |[#1490](https://github.com/LearningStewards/ML/issues/1490)
+| Create Interface for Configuring Word Scope Settings |[#1482](https://github.com/LearningStewards/ML/issues/1482)
+| Add Pcue Sound Switch to WS Letter Mode |[#1467](https://github.com/LearningStewards/ML/issues/1467)
+| Make Word Scope Sample Picture Play the Sound When Clicked |[#1454](https://github.com/LearningStewards/ML/issues/1454)
+| Exempt Public-facing Pages From Organization Selection |[#1450](https://github.com/LearningStewards/ML/issues/1450)
+| Investigate Single Rotated R In Letter Mode |[#1433](https://github.com/LearningStewards/ML/issues/1433)
+| Investigate/Fix Unnecessarily Small Pcue Strings of Letter O and R in Stewards WS Letter Mode |[#1432](https://github.com/LearningStewards/ML/issues/1432)
+| Add Letter Mode and Manual Mode to Public-Facing WS Target in URL |[#1427](https://github.com/LearningStewards/ML/issues/1427)
+| Modify WS Runner to Accept a Word From the URL |[#1408](https://github.com/LearningStewards/ML/issues/1408)
+| Overlay Word Scope With Statistics When a Designated Key is Pressed |[#1396](https://github.com/LearningStewards/ML/issues/1396)
+| Fix bug on saving WS assignments from Student's Dashboard |[#1391](https://github.com/LearningStewards/ML/issues/1391)
+| Auto-rebuild WS-affected Cache When a Word is Modified |[#1387](https://github.com/LearningStewards/ML/issues/1387)
+| Create Public-facing Word Scope Manual and Letter Modes |[#1375](https://github.com/LearningStewards/ML/issues/1375)
+| Fix Misaligned Arrows in Word Scope |[#1372](https://github.com/LearningStewards/ML/issues/1372)
 | Fix Bug on Missing Skip and Previous Buttons in Students/Classroom Apps |[#1357](https://github.com/LearningStewards/ML/issues/1357)
 | Fix Bug on Classroom Generic WS Assignment |[#1337](https://github.com/LearningStewards/ML/issues/1337)
 | Missing Letter B common PCUE in the Letter Mode PCUE String |[#1328](https://github.com/LearningStewards/ML/issues/1328)
@@ -216,6 +250,7 @@ Auto-rebuild WS-affected Cache When a Word is Modified |[#1387](https://github.c
 | Fix Problem with WS Sample Not Displaying Image|[#1312](https://github.com/LearningStewards/ML/issues/1312)
 | Fix Letter Mode Not Loading in Non-classroom Mode |[#1311](https://github.com/LearningStewards/ML/issues/1311)
 | Exclude Words From Being WS Sample |[#1298](https://github.com/LearningStewards/ML/issues/1298)
+| Distribute Samples to Get the Highest Coverage in Classroom Word Scope |[#1296](https://github.com/LearningStewards/ML/issues/1296)
 | Apply WSAC Pcue Options Changes |[#1278](https://github.com/LearningStewards/ML/issues/1278)
 | Apply UI Changes to WS Assignment Creator |[#1268](https://github.com/LearningStewards/ML/issues/1268)
 | Cache Letter Mode Pcue String in Classroom Mode From Source ASWs |[#1267](https://github.com/LearningStewards/ML/issues/1267)
