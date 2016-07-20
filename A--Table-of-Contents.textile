@@ -5,5 +5,5 @@ h2. Wiki Entries
 # [[A Little Cloud]]
 # [[ML UI UX Design Standards]]
 # [[Vocabulary Assessments]]
-# [[Word Scope]]
+# [[Word Scope 2]]
 # [[Words and Word Lists]]
