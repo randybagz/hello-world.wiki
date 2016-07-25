@@ -109,10 +109,10 @@ IF/FF | <a name="Pics"></a> D. Pictures | Picture Ref. | Related Issue #
 
 IF/FF | <a name="Pics"></a> E. Mini Word List | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-|| Data in **Mini Word List** page is used for the public facing app pages.
+|| **E-1)** Data in **Mini Word List** page is used for the public facing app pages.
 || **Mini Word List Access**
-|<ul><li>[X] </li> | **D-1)** **Mini Word List** is located in **Settings** menu (**`Settings` >> `Mini Word List`**).
-|| For other functions and features please refer to the <a href="#list">**Word List**</a> provisions above.
+|<ul><li>[X] </li> | **E-2)**  **Mini Word List** is located in **Settings** menu (**`Settings` >> `Mini Word List`**).
+|| **E-3)** For other functions and features please refer to the <a href="#list">**Word List**</a> provisions above.
 
 
 <br> <br>
