@@ -15,7 +15,8 @@
 &nbsp;&nbsp; <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
 &nbsp;&nbsp; <a href="#Test"> **The Test Button**</a> <br>
 &nbsp;&nbsp; <a href="#X"> **The `X` Button**</a> <br>
-&nbsp;&nbsp; <a href="#Skip"> **The `Skip`/`Previous` Buttons**</a> <br> <br>
+&nbsp;&nbsp; <a href="#Skip"> **The `Skip`/`Previous` Buttons**</a> <br>
+&nbsp;&nbsp; <a href="#TCA"> **The Chevron Arrows**</a> <br> <br>
 
 <a href="#B">**Steward Word Scope Specific Functions**</a> <br> 
 &nbsp;&nbsp; <a href="#Manual"> **Manual Mode**</a> <br>
@@ -24,8 +25,12 @@
 &nbsp;&nbsp; <a href="#Letter"> **Letter Mode**</a> <br>
 &nbsp;&nbsp; <a href="#SWC"> **Sample Words Sources**</a> <br> <br>
 
-<a href="#C">**Student Word Scope Specific Functions**</a> <br> 
-&nbsp;&nbsp; <a href="#Name"> **WS Assignment Naming Convention**</a> <br> <br>
+<a href="#C">**WS Assignments in Student/Classroom App**</a> <br> 
+&nbsp;&nbsp; <a href="#SCAP"> **Student/Class App Page**</a> <br> 
+&nbsp;&nbsp; <a href="#TWSA"> **Types of WS Assignment**</a> <br> 
+&nbsp;&nbsp; <a href="#SamWS"> **Sample Word Source**</a> <br> 
+&nbsp;&nbsp; <a href="#WSAC"> **WS Assignment Creator**</a> <br> 
+&nbsp;&nbsp; <a href="#Conven"> **WS Assignment Naming Convention**</a> <br> <br>
 
 <a href="#D">**Outstanding Updates/Issues/bugs**</a> <br> 
 &nbsp;&nbsp; <a href="#Feature"> **Outstanding Feature Updates**</a> <br> 
@@ -76,13 +81,13 @@ IF/FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | <a name="Segment"></a> **Word Segmentation View** | <a href="#F.1">**F.1**</a> |[#439](https://github.com/LearningStewards/ML/issues/439)
 <ul><li>[x] </li> |**A-1**) If the assessed word has more than one (**1**) <a href="#Syllable">**segment**</a>, the **Word Segmentation View** will be loaded first.
 <ul><li>[x] </li> |**A-2**) To indicate the proper placement/grouping of each segment, just choose and click one of the small triangle **`▲`** buttons which is separating each letter of the assessed word. You can also use the left or right arrow (**`←` `→`**) key in the keyboard to move through the triangle **`▲`** buttons and, once the choice is made and selected, just press the **`Enter`** key. If a segment is erroneously pinpointed, the selected triangle **`▲`** button will turn orange and a **`Try Again`** notification will pop up. For every segment properly identified, a check **`√`** symbol will be displayed.||[#551](https://github.com/LearningStewards/ML/issues/551) [#1116](https://github.com/LearningStewards/ML/issues/1116)
-<ul><li>[x] </li> |**A-3**) Segmentation may also be skipped deliberately. In **Stewards** and **Public Facing** pages **Manual WS**, simply select **SEG** in the **Exclude Pcue** filters located at the bottom of the page before running a word. For **Student Assignments**, it can be specified by deselecting **SEG** in the **Manual Override** >> **Filter by Pcue:Include** when creating the assignment from the **Word Scope Assignment Creator**.
+<ul><li>[x] </li> |**A-3**) Segmentation may also be skipped intentionally. In **Stewards** and **Public Facing** pages **Manual WS**, simply select **SEG** in the **Exclude Pcue** filters located at the bottom of the page before running a word. For **Student Assignments**, it can be specified by deselecting **SEG** in the **Manual Override** >> **Filter by Pcue:Include** when creating the assignment from **WSAC** in **Content Menu**.
 | |
 | | <a name="Main"></a> **Main Word Scope View**
 <ul><li>[x] </li> | **A-4**) Once all segments are properly identified, or, if segmentation is not required, the **Main WS View** will be automatically loaded.| <a href="#F.2">**F.2**</a>  
 | | **4**) The assessed word will then be displayed in two (**2**):
 <ul><li>[x] </li> | The **upper display** - shows the word as a whole, separated by a dot **"•"** in-between segments, as necessary. Changes made on each letter in the lower display will also be reflected here;| <a href="#F.2">**F.2**</a>
-<ul><li>[x] </li> | The **lower display** - is where the user can browse and select a <a href="#PCUE">**Pcue**</a> per letter. Each letter is placed in boxes and can only be viewed per segment. To cycle through available Pcues, the user may use the navigation arrows **`‹›`** provided per box  or simply press the keyboard's letter **`P`** when focus, a red arrow **`↑`** below a box, is pointing on the desired letter. Pressing the left or right arrow (**`←` `→`**) key in the keyboard will move the focus from each boxes to the right or left as well. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display, or, use the keyboard (_press the up arrow key **`↑`** to move the selection from the lower display boxes to the upper display, then press the left or right arrow (**`←` `→`**) key to move within the upper display segments, once the desired segment is selected, press the down arrow **`↓`** key to load the said segment and transfer the focus back to the lower display_).| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
+<ul><li>[x] </li> | The **lower display** - is where the user can browse and select a <a href="#PCUE">**Pcue**</a> per letter. Each letter is placed in boxes and can only be viewed per segment. To cycle through available Pcues, the user may simply click on the letter box. Each left click of the mouse will load the next pcue available. Pressing the navigation arrows **`‹›`** provided per box  or the keyboard's letter **`P`** (_when focus, a red arrow **`↑`** below a box, is pointing on the desired letter_) can also be used to cycle through letters Pcue. Pressing the left or right arrow (**`←` `→`**) key in the keyboard will move the focus from each boxes to the right or left. To view/load the segment desired in the lower display, the user can either just click on its related segment in the upper display, or, use the keyboard (_press the up arrow key **`↑`** to move the selection from the lower display boxes to the upper display, then press the left or right arrow (**`←` `→`**) key to move within the upper display segments, once the desired segment is selected, press the down arrow **`↓`** key to load the said segment and transfer the focus back to the lower display_).| <a href="#F.2">**F.2**</a> | [#1116](https://github.com/LearningStewards/ML/issues/1116)
 <ul><li>[x] </li>|Letter boxes will be automatically resized to fit long monosyllabic words.||[#486](https://github.com/LearningStewards/ML/issues/486) [#1121](https://github.com/LearningStewards/ML/issues/1121) [#1157](https://github.com/LearningStewards/ML/issues/1157)
 | |
 | |<a name="Sample"></a>  **Sample Words and Pictures** | | [#730](https://github.com/LearningStewards/ML/issues/730) [#864](https://github.com/LearningStewards/ML/issues/864)
@@ -105,7 +110,7 @@ IF/FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | <a name="Skip"></a>  **The `Skip`/`Previous` Buttons**
 <ul><li>[x] </li> | **A-11**)  These are used to navigate through the loaded words for assessment. Pressing **`CTRL`** + left or right arrow (**`←` `→`**) key in the keyboard can also be used to skip or return to previous words.| <a href="#F.2">**F.2**</a>|[#470](https://github.com/LearningStewards/ML/issues/470)|[#1116](https://github.com/LearningStewards/ML/issues/1116)
 | |
-| | <a name="Skip"></a>  **The Chevron Arrows**
+| | <a name="TCA"></a>  **The Chevron Arrows**
 <ul><li>[x] </li> | **A-12**) There are two **Chevron Arrows**, used in the app that is currently available only in **Stewards** and **Public Facing** pages. These are switched off by default.<br><br> The one located at the upper right side of the **WS** setup and **Letter Mode** pages, if switched on, will load the sample words one at a time from left to right. The sample words audio will be played also, if there's any, simultaneously with its corresponding picture and word. This is also disabled in the **WS** setup page of the **Public Facing** app. To enable this feature, click the **`Preferences`** button at the upper left corner, this will load the **My Preferences** page. There, make sure that the **`Instructor Mode`** radio button is selected then click **`Save`** afterwards. <br><br> The **Chevron Arrow** at the lower right side of the Letter mode page, if turned on, will play the selected letter's pcue strings audio, one at a time, from left to right.
 <br> <br>
 <br> <br>
@@ -142,25 +147,25 @@ IF/FF | <a name="B"></a>  B. WS Exercises in Stewards Menu | Picture Ref. | Rela
 IF/FF | <a name="C"></a>  C. WS Assignments in Student/Classroom App | Picture Ref. | Related Issue #
 ------------ | ------------- | ----- |  -------------
 | |
-| | **Student/Class App Page**
+| |  <a name="SCAP"></a> **Student/Class App Page**
 <ul><li>[x] </li> | **1**) The Student WS Assignment is launched in the Students Menu (`Students` >> `Student App`). This is accessible when the apps is in Regular or Students mode. <br> <br> The Class WS Assignment is launched in the Classroom Menu (`Classroom` >> `Class App`). This is accessible when the apps is in Classroom mode.| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
 | | 
-| | **Types of Ws Assignment**
+| | <a name="TWSA"></a> **Types of WS Assignment**
 |<ul><li>[X] </li> | **2**) There are two (**2**) types of WS Assignments: <br> <br> A **Tailored WS Assignment** - intended for a specific student or class. Here, on going assessment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments. <br> <br> A **Generic WS Assignment** should be tagged to a student when the app is in **Regular** or **Student** mode. A dropdown list of students will be provided right after starting the assignment.| <a href="#F.11">**F.11**</a> | [#981](https://github.com/LearningStewards/ML/issues/981), [#934](https://github.com/LearningStewards/ML/issues/934)
 | | 
-| | **Sample Word Source**
+| | <a name="SamWS"></a> **Sample Word Source**
 |<ul><li>[X] </li> | **3**) For **Regular** or **Student mode** - _Student's ASW_.  <br> <br> For **Classroom mode**, it depends on the **Vocabulary Source** selection: <dl> <dd> **Vocabulary Source:Classroom** - _Class ASW_ <br> **Vocabulary Source:Word List** - _existing words in Word Lists with picture, excluding homographs_.  </dd>
 | | 
-| | **Creating a WS Assignment**
+| | <a name="WSAC"></a> **WS Assignment Creator (WSAC)**
 |<ul><li>[X] </li> | **4**) WS assignment could be generated in two ways.| <a href="#F.7">**F.7**</a>|[#430](https://github.com/LearningStewards/ML/issues/430)
 | |
-<ul><li>[x] </li> | **WS Assignment from Content Menu** 
+<ul><li>[x] </li> | **WSAC in Content Menu** 
 || First is through the **Content Menu** (**`Content` >> `Exercises` >> `Word Scope`**). <br> The following field or options should be filled out to filter the words in the assignment: <br> <br> <dl> <dd> **(a) Student** - choose from a drop-down list provided </dd> <br> <dl> <dd> **(b) Grade** - Student's grade will be automatically loaded once it's selected. </dd> <br> <dl> <dd> **(c) From Generic Word Lists** - ticking the box will hide all the available options under _(**d**) "**Student Words**"_ including the _"**Include Student's Survey Words**"_ option. <br> Only one Generic Word List category can be chosen from the list loaded in the "Options" box. <br> If selected, proceed directly to _(**e**) **Focus**_. </dd> <br> <dl> <dd> **(d) Student Words** - the students ASW. <br><br> **_(d-1)_ _1st row options_** <br> To filter WS Assignment by ASW type, choose one (**1**) or all of the following: `Core Sight` - `Sight` - `Core Oral` - `Oral` </dd> <dl> <dd> **_(d-2)_ _2nd row options_** <br> Choose only one (**1**) of the following: <br> `Aggregate` <br> will load student's completed VA or, when in a Classroom, completed VA that is common to all Students, presented per grade and category <br> `Grade` <br> will load student's completed VA or, when in a Classroom, completed VA that is common to all Students, presented per grade <br> `Category` <br> will load student's completed VA or, when in a Classroom, completed VA that is common to all Students, presented per category <br> These lists will be loaded in the `Options` box located below _(**d-2**)_ </dd> <dl> <dd> You may also opt to select **_Include Student's Survey Words_** checkbox. </dd> <br> <dl> <dd> **(e) Focus** - you can only choose one (**1**) of the provided PCUE options. This is to limit the word and PCUE styles to include in the assignment. </dd> <br> <dl> <dd> **(f) Manual Override** - selecting this will load additional options to filter pcue manually: <br> _(**f-1**) Filter by Pcue: Include_ (select all that apply) <br> _(**f-2**) Print Pcue Examples_ <br> _(**f-3**) Filter by Pcue: Exclude_ (select all that apply) <br> _(**f-4**)Output Pcues_ (select all that apply) </dd> <br> <dl> <dd> **(g) Output Format** - select among the following: <br> **"Tailored App Assignment"** - intended for a specific student initially selected in **_(a) Student_** field or on a classroom currently logged in; <br> **"Generic App Assignment"** available only when _(**c**) **From Generic Word Lists**_ box is selected, this will create an assignment that can be used for any student or class in an Organization it is created; <br> **"text list"** will generate a text file of all word that will be included in the assignment. <br> **"Generate PDF"** Once Tailored or Generic App Assignment is selected, this additional filter will show up. You can choose from one (**1**) to three (**3**) number of columns of the generated WS Assignment PDF/printable output or, this may be left untouched if not needed. </dd> <br> <dl> <dd> **(h) `Create` Button** - click when done.  </dd>| <a href="#F.8">**F.8**</a>
 | | 
 | | **WS Assignment from Students Dashboard** 
 <ul><li>[X] </li>| In the **Students Dashboard** (**`Students` >> `Dashboard` >> within the following column: `SWS` - `SWME` - `Reading` - `Generic` -&- `Snaps-Density`**). <br><br> All misread words of a selected entry, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. Assignments generated from here is for the individual student only. | <a href="#F.9">**F.9**</a>, <a href="#F.10">**F.10**</a>
 | |
-<ul><li>[X] </li>  | <a name="Name"></a> **WS Assignment Naming Convention**| | [#997](https://github.com/LearningStewards/ML/issues/997)
+<ul><li>[X] </li>  | <a name="Conven"></a> **WS Assignment Naming Convention**| | [#997](https://github.com/LearningStewards/ML/issues/997)
 | | **5)** **Document name prefix**: <dl> <dd> **(a)** If only one list in the `Options` box is selected - either one `Category`, `Grade` or Word List for `Aggregate`, the name of the selected list should be the starting name of the assignment (e.g. _Basics_, _Grade K_ or _K - Basics_) </dd> <dl> <dd> **(b)** If all the lists are selected, it should start with **"AGG - ALL"** </dd> <dl> <dd> **(c)** If there are more than one list selected but not all, it should start with **"AGG - PART"** </dd> <br><br> **Document name suffix**: <dl> <dd> **(a)** If _"Include Student Survey Words"_ is selected, then we add a suffix **"SSW"** </dd> <dl> <dd> **(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. _LN_) </dd> <dl> <dd> **(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_) </dd>
 | |
 | |**6**) Please refer to General Functions for other features or uses available.<br>
