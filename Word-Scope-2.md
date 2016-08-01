@@ -152,16 +152,16 @@ IF/FF | <a name="C"></a>  C. WS Assignments in Student/Classroom App | Picture R
 ------------ | ------------- | ----- |  -------------
 | |
 | |  <a name="SCAP"></a> **Student/Class App Page**
-<ul><li>[x] </li> | **C-1**) The **Student WS Assignment** is launched in the **Students Menu** (**`Students`** >> **`Student App`**). This is accessible when the apps is in **Regular** or **Stewards** mode. <br> <br> The **Class WS Assignment** is launched in the **Classroom Menu** (**`Classroom`** >> **`Class App`**). This is accessible when the apps is in **Classroom** mode.| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
+<ul><li>[x] </li> | **C-1**)<br> The **Student WS Assignment** is launched in the **Students Menu** (**`Students`** >> **`Student App`**). This is accessible when the apps is in **Regular** or **Stewards** mode. <br> <br> The **Class WS Assignment** is launched in the **Classroom Menu** (**`Classroom`** >> **`Class App`**). This is accessible when the apps is in **Classroom** mode.| <a href="#F.6">**F.6**</a>, <a href="#F.12">**F.12**</a>
 | | 
 | | <a name="TWSA"></a> **Types of WS Assignment**
-|<ul><li>[X] </li> | **C-2**) There are two (**2**) types of **WS Assignments**: <br> <br> A **Tailored WS Assignment** - intended for a specific student or class. Here, on going assessment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments. <br> <br> A **Generic WS Assignment** should be tagged to a student when the app is in **Regular** or **Student** mode. A dropdown list of students will be provided right after starting the assignment.| <a href="#F.11">**F.11**</a> | [#981](https://github.com/LearningStewards/ML/issues/981), [#934](https://github.com/LearningStewards/ML/issues/934)
+|<ul><li>[X] </li> | **C-2**)<br> There are two (**2**) types of **WS Assignments**: <br> <br> A **Tailored WS Assignment** - intended for a specific student or class. Here, on going assessment can be postponed and relaunched. Only remaining unassessed or skipped words will be loaded on the succeeding assessments. <br> <br> A **Generic WS Assignment** should be tagged to a student when the app is in **Regular** or **Student** mode. A dropdown list of students will be provided right after starting the assignment.| <a href="#F.11">**F.11**</a> | [#981](https://github.com/LearningStewards/ML/issues/981), [#934](https://github.com/LearningStewards/ML/issues/934)
 | | 
 | | <a name="SamWS"></a> **Sample Word Source**
-|<ul><li>[X] </li> | **C-3**) For **Regular** or **Student mode** - _Student's ASW_.  <br> <br> For **Classroom mode**, it depends on the **Vocabulary Source** selection: <dl> <dd> **Vocabulary Source:Classroom** - _Class ASW_ <br> **Vocabulary Source:Word List** - _existing words in Word Lists with picture, excluding homographs_.  </dd>
+|<ul><li>[X] </li> | **C-3**)<br> For **Regular** or **Student mode** - _Student's ASW_.  <br> <br> For **Classroom mode**, it depends on the **Vocabulary Source** selection: <dl> <dd> **Vocabulary Source:Classroom** - _Class ASW_ <br> **Vocabulary Source:Word List** - _existing words in Word Lists with picture, excluding homographs_.  </dd>
 | | 
 | | <a name="WSAC"></a> **WS Assignment Creator (WSAC)**
-|<ul><li>[X] </li> | **C-4**) WS assignment could be generated in two ways.| <a href="#F.7">**F.7**</a>|[#430](https://github.com/LearningStewards/ML/issues/430)
+|<ul><li>[X] </li> | **C-4**)<br> WS assignment could be generated in two ways.| <a href="#F.7">**F.7**</a>|[#430](https://github.com/LearningStewards/ML/issues/430)
 | |
 <ul><li>[x] </li> | **WSAC in Content Menu** 
 || First is through the **Content Menu** (**`Content` >> `Exercises` >> `Word Scope`**). <br> The following field or options should be filled out to filter the words in the assignment: <br> <br> <dl> <dd> **(a) Student** - choose from a drop-down list provided </dd> <br> <dl> <dd> **(b) Grade** - Student's grade will be automatically loaded once it's selected. </dd> <br> <dl> <dd> **(c) From Generic Word Lists** - ticking the box will hide all the available options under _(**d**) "**Student Words**"_ including the _"**Include Student's Survey Words**"_ option. <br> Only one Generic Word List category can be chosen from the list loaded in the "Options" box. <br> If selected, proceed directly to _(**e**) **Focus**_. </dd> <br> <dl> <dd> **(d) Student Words** - the students ASW. <br><br> **_(d-1)_ _1st row options_** <br> To filter WS Assignment by ASW type, choose one (**1**) or all of the following: `Core Sight` - `Sight` - `Core Oral` - `Oral` </dd> <dl> <dd> **_(d-2)_ _2nd row options_** <br> Choose only one (**1**) of the following: <br> `Aggregate` <br> will load student's completed VA or, when in a Classroom, completed VA that is common to all Students, presented per grade and category <br> `Grade` <br> will load student's completed VA or, when in a Classroom, completed VA that is common to all Students, presented per grade <br> `Category` <br> will load student's completed VA or, when in a Classroom, completed VA that is common to all Students, presented per category <br> These lists will be loaded in the `Options` box located below _(**d-2**)_ </dd> <dl> <dd> You may also opt to select **_Include Student's Survey Words_** checkbox. </dd> <br> <dl> <dd> **(e) Focus** - you can only choose one (**1**) of the provided PCUE options. This is to limit the word and PCUE styles to include in the assignment. </dd> <br> <dl> <dd> **(f) Manual Override** - selecting this will load additional options to filter pcue manually: <br> _(**f-1**) Filter by Pcue: Include_ (select all that apply) <br> _(**f-2**) Print Pcue Examples_ <br> _(**f-3**) Filter by Pcue: Exclude_ (select all that apply) <br> _(**f-4**)Output Pcues_ (select all that apply) </dd> <br> <dl> <dd> **(g) Output Format** - select among the following: <br> **"Tailored App Assignment"** - intended for a specific student initially selected in **_(a) Student_** field or on a classroom currently logged in; <br> **"Generic App Assignment"** available only when _(**c**) **From Generic Word Lists**_ box is selected, this will create an assignment that can be used for any student or class in an Organization it is created; <br> **"text list"** will generate a text file of all word that will be included in the assignment. <br> **"Generate PDF"** Once Tailored or Generic App Assignment is selected, this additional filter will show up. You can choose from one (**1**) to three (**3**) number of columns of the generated WS Assignment PDF/printable output or, this may be left untouched if not needed. </dd> <br> <dl> <dd> **(h) `Create` Button** - click when done.  </dd>| <a href="#F.8">**F.8**</a>
@@ -170,9 +170,9 @@ IF/FF | <a name="C"></a>  C. WS Assignments in Student/Classroom App | Picture R
 <ul><li>[X] </li>| In the **Students Dashboard** (**`Students` >> `Dashboard` >> within the following column: `SWS` - `SWME` - `Reading` - `Generic` -&- `Snaps-Density`**). <br><br> All misread words of a selected entry, if there's any, will form a WS assignment after clicking the `Create WS Assignment` button. Assignments generated from here is for the individual student only. | <a href="#F.9">**F.9**</a>, <a href="#F.10">**F.10**</a>
 | |
 <ul><li>[X] </li>  | <a name="Conven"></a> **WS Assignment Naming Convention**| | [#997](https://github.com/LearningStewards/ML/issues/997)
-| | **C-5)** **Document name prefix**: <dl> <dd> **(a)** If only one list in the `Options` box is selected - either one `Category`, `Grade` or Word List for `Aggregate`, the name of the selected list should be the starting name of the assignment (e.g. _Basics_, _Grade K_ or _K - Basics_) </dd> <dl> <dd> **(b)** If all the lists are selected, it should start with **"AGG - ALL"** </dd> <dl> <dd> **(c)** If there are more than one list selected but not all, it should start with **"AGG - PART"** </dd> <br><br> **Document name suffix**: <dl> <dd> **(a)** If _"Include Student Survey Words"_ is selected, then we add a suffix **"SSW"** </dd> <dl> <dd> **(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. _LN_) </dd> <dl> <dd> **(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_) </dd>
+| | **C-5)**<br> **Document name prefix**: <dl> <dd> **(a)** If only one list in the `Options` box is selected - either one `Category`, `Grade` or Word List for `Aggregate`, the name of the selected list should be the starting name of the assignment (e.g. _Basics_, _Grade K_ or _K - Basics_) </dd> <dl> <dd> **(b)** If all the lists are selected, it should start with **"AGG - ALL"** </dd> <dl> <dd> **(c)** If there are more than one list selected but not all, it should start with **"AGG - PART"** </dd> <br><br> **Document name suffix**: <dl> <dd> **(a)** If _"Include Student Survey Words"_ is selected, then we add a suffix **"SSW"** </dd> <dl> <dd> **(b)** If focus is selected without manual override, add the focus pcue abbreviation (e.g. _LN_) </dd> <dl> <dd> **(c)** If manual override is on, add suffixes separated by dash for all options selected under _"Filter by PCUE: Include"_ options (e.g. _LN-SL-SEG_) </dd>
 | |
-| |**C-6**) Please refer to General Functions for other features or uses available.<br>
+| |**C-6**)<br> Please refer to General Functions for other features or uses available.<br>
 
 <br> <br>
 <br> <br>
@@ -180,9 +180,9 @@ IF/FF | <a name="C"></a>  C. WS Assignments in Student/Classroom App | Picture R
 IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Issue #
 ------------ | ------------- | ----- |  -------------
 | |
-<ul><li>[x] </li> | **D-1**) Anyone can access and use this Mini App through this link: https://mymagicladder.org/test-neri/word_scope_app.
+<ul><li>[x] </li> | **D-1**)<br> Anyone can access and use this Mini App through this link: https://mymagicladder.org/test-neri/word_scope_app.
 | | Letter and Manual modes are the only available WS exercises in the Mini App. Word Source for both word sample and PCUE strings, as of now, is limited to K Word Lists.| |[#1375](https://github.com/LearningStewards/ML/issues/1375)
-| |**2**) Please refer to General Functions for other features or uses available.<br>
+| |**D-2**)<br> Please refer to General Functions for other features or uses available.<br>
 
 <br> <br>
 <br> <br>
@@ -191,6 +191,11 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 ----- |  -------------
 | 
 |<a name="Feature"></a> **Feature Updates**
+| Add ESL Switch in WS User Preferences |[#1571](https://github.com/LearningStewards/ML/issues/1571)
+| Pre-load Translation Value to Avoid Delay |[#1570](https://github.com/LearningStewards/ML/issues/1570)
+| Create a New Preference to Control The Initial Setting of Pcue Letter Sound Button |[#1569](https://github.com/LearningStewards/ML/issues/1569)
+| Create Word Translation Overlay in Public Word Scope |[#1555](https://github.com/LearningStewards/ML/issues/1555)
+| Create Guest User Preferences Page |[#1554](https://github.com/LearningStewards/ML/issues/1554)
 | Make WS Layout More Responsive |[#1549](https://github.com/LearningStewards/ML/issues/1549)
 | Add New WS Setting for Silent Pcue Pattern |[#1546](https://github.com/LearningStewards/ML/issues/1546)
 | Add ESL Mode to Public Word Scope |[#1545](https://github.com/LearningStewards/ML/issues/1545)
@@ -212,12 +217,12 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
 | 
 | <a name="Bugs"></a>  **Issues/Bugs**
+| Make Sure Red Lines Cover Only The Included Letters in Special Grouping |[#1568](https://github.com/LearningStewards/ML/issues/1568)
 | Fix Missing Number of Sound Value in Stewards WS |[#1539](https://github.com/LearningStewards/ML/issues/1539)
 | Code Clean-up |[#1532](https://github.com/LearningStewards/ML/issues/1532)
 | Fix Missing Red Arrow Focus in WS When Grouping Letters |[#1531](https://github.com/LearningStewards/ML/issues/1531)
 | Fix PHP Error When Generating WS Assignment for Language Class |[#1530](https://github.com/LearningStewards/ML/issues/1530)
 | Fix/Investigate Php Error on WS Assignment Generation (for a Certain Student Only) |[#1523](https://github.com/LearningStewards/ML/issues/1523)
-| Disallow Reopening Recently Completed VA When the Browser's Back Arrow Button Is Clicked|[#1470](https://github.com/LearningStewards/ML/issues/1470)
 | Fix/Investigate Bug on Running The Word "Heavier" in All Word Scope Exercises|[#1443](https://github.com/LearningStewards/ML/issues/1443)
 | Fix Bug on WS Segmentation Always Getting The Right Answer By Hitting Enter|[#1437](https://github.com/LearningStewards/ML/issues/1437)
 | Make sure to exclude pcue options that don't have picture samples in Public Facing WS App|[#1431](https://github.com/LearningStewards/ML/issues/1431)
@@ -235,11 +240,14 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 <a name="F"></a>  F. Applied Features and Resolved Issues/Bugs | Issue #
  ----- |  -------------
 | 
+| Restore assets/js/angular/services/word-scope-app.js in dev |[#1563](https://github.com/LearningStewards/ML/issues/1563)
+| Change Public Word Scope's HTML Page Title |[#1552](https://github.com/LearningStewards/ML/issues/1552)
 | Test All Pcue Options in Content -> WS |[#1510](https://github.com/LearningStewards/ML/issues/1510)
 | Fix Word Scope Settings Bugs |[#1502](https://github.com/LearningStewards/ML/issues/1502)
 | Remove Black Dot At the Left Side of the Letter Mode pages |[#1499](https://github.com/LearningStewards/ML/issues/1499)
 | Investigate/Fix WS Manual Pcue Filters Problem |[#1490](https://github.com/LearningStewards/ML/issues/1490)
 | Create Interface for Configuring Word Scope Settings |[#1482](https://github.com/LearningStewards/ML/issues/1482)
+| Disallow Reopening Recently Completed VA When the Browser's Back Arrow Button Is Clicked|[#1470](https://github.com/LearningStewards/ML/issues/1470)
 | Add Pcue Sound Switch to WS Letter Mode |[#1467](https://github.com/LearningStewards/ML/issues/1467)
 | Make Word Scope Sample Picture Play the Sound When Clicked |[#1454](https://github.com/LearningStewards/ML/issues/1454)
 | Exempt Public-facing Pages From Organization Selection |[#1450](https://github.com/LearningStewards/ML/issues/1450)
