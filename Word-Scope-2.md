@@ -16,7 +16,8 @@
 &nbsp;&nbsp; <a href="#Test"> **The Test Button**</a> <br>
 &nbsp;&nbsp; <a href="#X"> **The `X` Button**</a> <br>
 &nbsp;&nbsp; <a href="#Skip"> **The `Skip`/`Previous` Buttons**</a> <br>
-&nbsp;&nbsp; <a href="#TCA"> **The Chevron Arrows**</a> <br> <br>
+&nbsp;&nbsp; <a href="#TCA"> **The Chevron Arrows**</a> <br> 
+&nbsp;&nbsp; <a href="#TAB"> **The Audio Buttons**</a><br><br>
 
 <a href="#B">**Steward Word Scope Specific Functions**</a> <br> 
 &nbsp;&nbsp; <a href="#Manual"> **Manual Mode**</a> <br>
@@ -33,6 +34,8 @@
 &nbsp;&nbsp; <a href="#Conven"> **WS Assignment Naming Convention**</a> <br> <br>
 
 <a href="#D">**Public-Facing Mini App**</a> <br> 
+
+
 <a href="#E">**Outstanding Updates/Issues/bugs**</a> <br> 
 &nbsp;&nbsp; <a href="#Feature"> **Outstanding Feature Updates**</a> <br> 
 &nbsp;&nbsp; <a href="#Bugs">**Outstanding Issues/Bugs**</a> <br> <br>
@@ -114,7 +117,7 @@ IF/FF | <a name="A">  A. General Functions | Picture Ref. | Related Issue #
 | | <a name="TCA"></a>  **The Chevron Arrows**
 <ul><li>[x] </li> | **A-12**)<br> There are two (**2**) **Chevron Arrows**, used in the app that is currently available only in **Stewards** and **Public Facing** pages. These are switched off by default.<br><br> The one located at the upper right side of the **WS** setup and **Letter Mode** pages, if switched on, will load the sample words one at a time from left to right. The sample words audio will be played also, if there's any, simultaneously with its corresponding picture and word. This is disabled by default in the **WS** setup page of the **Public Facing** app. To enable this feature, click the **`Preferences`** button at the upper left corner, in the loaded **My Preferences** page, make sure that the **`Instructor Mode`** radio button is selected then click **`Save`** afterwards. <br><br> The **Chevron Arrow** at the lower right side of the **Letter Mode** page, if turned on, will play the selected letter's pcue strings audio, one at a time, from left to right.
 | |
-| | <a name="TCA"></a>  **The Audio Buttons**
+| | <a name="TAB"></a>  **The Audio Buttons**
 <ul><li>[x] </li> | **A-13**)<br> Currently, there are three (**3**) audio play buttons used in **Word Scope**. Two (**2**) in **Regular Word Scope** and one (**1**) in **Letter Mode**. <br><br> One is in line with the asswssws's words upper display of the **Regular Word Scope**. When this button is clicked, the target word display line would disappear and then letter by letter reappear as pcued in the letter boxes below in sync with that letter's pcued sound being played. <br><br> Another one is placed in line with the lower display letter boxes. If this is activated or switched on, each click on a letter box will play the current pcued version of its related letter. <br><br> The one placed on the lower right corner of **Letter Mode** just above a **Chevron** arrow, if activated or switched on, a click on one of the pcue string will play its pcue sound.
 <br> <br>
 <br> <br>
@@ -182,9 +185,11 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 | |
 <ul><li>[x] </li> | **D-1**)<br> Anyone can access and use this **Mini App** through this link: https://mymagicladder.org/ml/word_scope_app or https://mymagicladder.org/ml/pws/_____ (providing the word to be assessed at the blank portion).
 | | **D-2**)<br> **Letter** and **Manual** modes are the only available **WS** exercises in the **Mini App**. 
-| | **D-3**)<br> **Sample Word Source**, as of now, is limited to **K Word Lists** loaded in the Mini Word Lists page (**`Settings`** >> **`Mini word Lists`**).| |[#1375](https://github.com/LearningStewards/ML/issues/1375)
-| |**D-4**)<br> The **Preferences** page, accessible through clicking the **`Preferences`** button located at the upper left corner of the **Mini App** main page, will provide a number of settings.
-| |**D-4**)<br> Please refer to General Functions for other features or uses available.<br>
+| | **D-3**)<br> **Sample Word Source**, as of now, is limited to **K Word Lists** loaded in the **Mini Word Lists** page (**`Settings`** >> **`Mini word Lists`**).| |[#1375](https://github.com/LearningStewards/ML/issues/1375)
+| |**D-4**)<br> Clicking the **`Preferences`** button located at the upper left corner of the **Mini App** main page, will load the **Preferences** page. The following can be set in this page: <br> <br> <dl> <dd> **`Letter Sound Button`** <br>selecting this will set the Audio button in line with the lower display Letter boxes to be turned on by default. The said button can still be turned off if wanted. </dd> <br> <dl> <dd> **`Start Pcued`** <br> when selected, words for assessment will be automatically pcued upon loading. </dd> <br> <dl> <dd> **`Instructor Mode`** <br> this will enable (if selected) or disable (deselected) the upper **Chevron Arrow**. </dd> <br> <dl> <dd> **`ESL Mode`** <br> this will enable (if selected) or disable (deselected) the **`Translate`** button and **`Primary Language`** dropdown list. The latter is located also in the **Mini App Preferences** page. **`Translate`** button caption is dependent on the language selected from the dropdown list. </dd> <br>
+| |**D-5**)<br> Due to the additional buttons (**`Preferences`** and **`Translate`**) in the **Mini Apps**, **`X`** button is removed and **`A` Letter Mode** is transferred to its place in the lower left corner of the page. **`Translate`** button is placed in the middle-left side of the main **Mini App** page.
+| |**D-6**)<br> Pcue filter options are available only in the **Mini App _/word_scope_app_** page.
+| |**D-7**)<br> Please refer to <a href="#A"> **General Functions** </a> and <a href="#B"> **WS Exercises in Stewards Menu** </a> for other features or uses available.<br>
 
 <br> <br>
 <br> <br>
@@ -375,30 +380,30 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 <a name="G"></a> G. Screenshots |
 ---- | 
 | <a name="F.1"></a> **F.1** 
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14105657/93603600-f5df-11e5-8fa5-350ab532900c.png)
+| 
 | <a name="F.2"></a>  **F.2**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14106102/c3ceae14-f5e1-11e5-9871-0f11a7e00826.png)
+| 
 | <a name="F.3"></a>  **F.3**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14106310/de324134-f5e2-11e5-9716-77da1e84d8f2.png)
+| 
 | <a name="F.4"></a>  **F.4**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14106821/697881ba-f5e6-11e5-85da-2b576b320ece.png)
+| 
 | <a name="F.5"></a>  **F.5**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14106925/347e9386-f5e7-11e5-867e-5861215d0d7d.png)
+| 
 | <a name="F.6"></a>  **F.6**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14107096/69f3bf86-f5e8-11e5-8c1b-8aaf5d79eabb.png)
+| 
 | <a name="F.7"></a>  **F.7**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14107167/0d5e6a86-f5e9-11e5-9760-ab9adfbd1462.png)
+| 
 | <a name="F.8"></a>  **F.8**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14107595/c4df7ce8-f5eb-11e5-952f-321b30d8c8c6.png)
+| 
 | <a name="F.9"></a>  **F.9**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14107871/f5b6f656-f5ec-11e5-8cf9-04c3409e5f9c.png)
+| 
 | <a name="F.10"></a>  **F.10**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14107775/9a8d761a-f5ec-11e5-975d-634534877169.png)
+| 
 | <a name="F.11"></a>  **F.11**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14108357/a15beeec-f5ef-11e5-844b-04cf2b099f55.png)
+| 
 | <a name="F.12"></a>  **F.12**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14108438/fcf080e2-f5ef-11e5-86ef-4ff98cdd37a2.png)
+| 
 | <a name="F.13"></a>  **F.13**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14108524/6ad02950-f5f0-11e5-9098-fc7d407f90e1.png)
+| 
 | <a name="F.14"></a>  **F.14**
-| ![image](https://cloud.githubusercontent.com/assets/17246900/14108636/e3b5082c-f5f0-11e5-9413-4d10d930ef5b.png)
+| 
