@@ -198,6 +198,11 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 ----- |  -------------
 | 
 |<a name="Feature"></a> **Feature Updates**
+| Make All Pcue Pattern Movement Controls Respect Letter-Audio Button |[#1644](https://github.com/LearningStewards/ML/issues/1644)
+| Change Highlighting Style of Word Segment |[#1643](https://github.com/LearningStewards/ML/issues/1643)
+| Add Segment Sound Out Audio Button |[#1642](https://github.com/LearningStewards/ML/issues/1642)
+| Create a New WS Setting to Set the Time Delay Between Playing Stitched Sound And Word Audio Recording |[#1641](https://github.com/LearningStewards/ML/issues/1641)
+| Implement Locking/Unlocking When Start Pcued Preference is On |[#1635](https://github.com/LearningStewards/ML/issues/1635)
 | Add ESL Switch in WS User Preferences |[#1571](https://github.com/LearningStewards/ML/issues/1571)
 | Pre-load Translation Value to Avoid Delay |[#1570](https://github.com/LearningStewards/ML/issues/1570)
 | Create a New Preference to Control The Initial Setting of Pcue Letter Sound Button |[#1569](https://github.com/LearningStewards/ML/issues/1569)
@@ -224,6 +229,8 @@ IF/FF | <a name="D"></a>  D. Public-Facing Mini App | Picture Ref. | Related Iss
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
 | 
 | <a name="Bugs"></a>  **Issues/Bugs**
+| Stop All Audio When the Skip/Previous Button is Pressed |[#1645](https://github.com/LearningStewards/ML/issues/1645)
+| Fix/Investigate Issue on Audio of Some K-List Words With Duplicate Entry in Word Manager Not Playing When Audio Button is Clicked |[#1637](https://github.com/LearningStewards/ML/issues/1637)
 | Make Sure Red Lines Cover Only The Included Letters in Special Grouping |[#1568](https://github.com/LearningStewards/ML/issues/1568)
 | Fix Missing Number of Sound Value in Stewards WS |[#1539](https://github.com/LearningStewards/ML/issues/1539)
 | Code Clean-up |[#1532](https://github.com/LearningStewards/ML/issues/1532)
