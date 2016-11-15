@@ -8,6 +8,7 @@
 &nbsp;&nbsp; <a href="#Main"> **Main Word Scope**</a> <br>
 &nbsp;&nbsp; <a href="#cycle"> **Focus and Pcue Cycle**</a> <br>
 &nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
+&nbsp;&nbsp; <a href="#cache"> **Letter Scope Sample Words Cache**</a> <br>
 &nbsp;&nbsp; <a href="#Blend"> **Legal Blend/Combine/Specially Grouped**</a> <br>
 &nbsp;&nbsp; <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
 &nbsp;&nbsp; <a href="#stat"> **Statistics**</a> <br>
@@ -22,7 +23,7 @@
 &nbsp;&nbsp; <a href="#Manual"> **Regular WS**</a> <br>
 &nbsp;&nbsp; <a href="#WL"> **Word List Mode**</a> <br>
 &nbsp;&nbsp; <a href="#AM"> **Assignment Mode**</a> <br>
-&nbsp;&nbsp; <a href="#Letter"> **Letter Mode**</a> <br>
+&nbsp;&nbsp; <a href="#Letter"> **Letter Scope**</a> <br>
 &nbsp;&nbsp; <a href="#SWC"> **Sample Words Sources**</a> <br> <br>
 
 <a href="#C">**WS Assignments in Student/Classroom App**</a> <br> 
@@ -32,7 +33,11 @@
 &nbsp;&nbsp; <a href="#WSAC"> **WS Assignment Creator**</a> <br> 
 &nbsp;&nbsp; <a href="#Conven"> **WS Assignment Naming Convention**</a> <br> <br>
 
-<a href="#D">**ML Lite**</a> <br> 
+<a href="#D">**ML Lite**</a> <br>
+&nbsp;&nbsp; <a href="#access"> **ML Lite Access**</a> <br>
+&nbsp;&nbsp; <a href="#users"> **Lite Users**</a> <br> 
+&nbsp;&nbsp; <a href="#pref"> **Preferences**</a> <br> 
+
 
 <br> <br>
 ## Functions and Features
