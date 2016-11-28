@@ -1,0 +1,115 @@
+[Home](Home)
+
+## Table of Contents:
+
+<a href="#A">**General Functions**</a> <br>
+&nbsp;&nbsp; **Prior to Running a VA** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Access"> **VA Access**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SAS"> **Selecting A Student**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WDO"> **Word Display Order**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SAWL"> **Selecting A Word List**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#VG"> **VA Grid Oral Mode switch**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SVA"> **VA Grid Stewardless switch**</a> <br>
+&nbsp;&nbsp; **While Running a Regular VA** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SW"> **Assessed Student Words**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SM"> **The Sight Mode**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#A9"> **The Oral Mode**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SV"> **Students View**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#StV"> **Stewards View**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#VIn"> **VA Information in Stewards View**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#A13"> **Stewards View Oral Mode Switch**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#RP"> **The `Redo Previous` Button**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#B+"> **Blinking `+` and `Stop` Buttons**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#PAss"> **Partial Assessment**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Stewardless"> **Stewardless VA**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#MR"> **Miscellaneous Rules**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SK"> **Shortcut Keys**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#VAR"> **VA Report**</a> <br>
+<a href="#list"> **Word Lists**</a> <br>
+
+<a href="#F">**Screenshots**</a> <br> 
+<br><br>
+
+
+
+<br> <br>
+
+## Features and Functions
+- [x] **Implemented Feature** (_**IF**_) - check designates rule is confirmed or implemented. <br>
+- [ ] **Future Feature** (_**FF**_) - (uncheck) rule is part of a non-implemented possible future feature. <br>
+
+**IF/FF** | <a name="A"></a>  **A. General Functions** | **Picture Ref.** | **Related Issue #**
+------------ | ------------- | ----- |  -------------
+| |
+| | These are the common functions applicable for all **VA** exercises. Features & functions specific for **VA** in <a href="#C">**ML**</a> and <a href="#D">**ML Lite**</a> will be addressed in details separately.| 
+| |
+| | **Prior to Running a VA** <br>
+|<ul><li>[X] </li> | **A-1.)** <br> <a name="Access"></a> **VA Access** <br> The **VA** is launched from the **Assessments**' menu (**`Assessments` >> `Vocabulary` >> `Start`**). Once accessed, the **VA** page will be loaded partially.| 
+|<ul><li>[X] </li> | **A-2.)** <br> <a name="SAS"></a> **Selecting A Student** <br> Click the **Student's** field and select the student from the dropdown list. After this, the rest of the page - the **VA** grid and the **`Start Assessment`** button - will be loaded. **VA** grid is the list of **Categories** and **Available Grades** with existing **Word List** for each **Category**. |
+|<ul><li>[X] </li> | **A-3.)** <br> <a name="WDO"></a> **Word Display Order** <br> This may be specified according to the complexity of the words by simply ticking one of the following options under the **Student** field: **`Easy to hard`**, **`Hard to easy`**  and  **`Random`**. Complexity of the words is determined by the number of letters a word has. **`Easy to hard`** is ticked by default.|
+| <ul><li>[X] </li>| **A-4.)** <br> <a name="SAWL"></a> **Selecting A Word List** <br> Put a tick against one of the available grades of the chosen category. Click the **'cue'** button that pops up right after. This will add the **Word List** in the queue located right next to the **`Start Assessment`** button. The assessments chosen, if it's more than one, will be applied in the same order in the queue. <a href="#Queue">**Queued**</a> **Word Lists** are colored green in the **Available Grades** column in the **VA** grid. **SIW** is included in the list of options in the **VA** grid. Please see ________ for details on **SIW**.| 
+|<ul><li>[X] </li> | **A-5.)** <br> <a name="VG"></a> **VA Grid <a href="#OM">Oral Mode</a>  Switch** <br> This may be turned on before running the assessment, just click the **`Yes`** button of the **Oral Mode** switch. It's turned off by default for non grade **K Word Lists**. For further explanation of this feature, please see also <a href="#A13">**A-13**</a>.|
+|<ul><li>[X] </li> | **A-6.)** <br> <a name="SVA"></a> **VA Grid <a href="#OM">Stewardless</a>  Switch** <br> To run <a href="#SteVA">**Stewardless VA**</a>, this switch must be turned on before running an assessment, just click the **`Yes`** button of the **Stewardless** switch. It will run only words with preset **VA** options in the **Word Manager**.
+|<ul><li>[X] </li> | **A-7.)** <br> Click the **`Start Assessment`** button to start the assessment.
+| | 
+| | **While Running a Regular VA**
+|<ul><li>[X] </li> | **A-8.)** <br> <a name="SW"></a> <a href="#ASW"> **Assessed Student Words**</a> <br> In the **VA** process, all assessed words will be stored and marked according to the student's response.
+|<ul><li>[X] </li> | **A-9.)** <br> ** <a name="SM"></a> The Sight Mode** <br> The **VA** has two levels for each word being assessed. The first level of the assessment, the **Sight Mode**, will test if the student can read the word on sight. Once the **`Yes`** button is clicked, it will tag the word as a <a href="#Sight">**Sight Word**</a> and will load the next word to be assessed or, if the assessment is completed, a completion notification will show. If the student is unable to recognize the word, select the **`No`** button.
+|<ul><li>[X] </li> | **A-10.)** <br> <a name="A9"></a> **The Oral Mode** <br> This level will be required only if the student was unable to read the word on the first level. Here, it will test if the word is known by the student. A word and/or picture hint will be shown, if there's any. If the student can demonstrate that they understand and know the word through the hints provided, even though they cannot read it on sight, the displayed word will be marked as an <a href="#Oral">**Oral Word**</a> by clicking the **`Yes`** button. <br> <br> Selecting the **`No`** button at this level will tag the word as an <a href="#U">**Unrecognized Word**</a>.
+|<ul><li>[X] </li> | **A-11.)** <br> <a name="SV"></a> **Students View** <br> By default, a full screen version of the **VA** will be loaded right after clicking the **`Start Assessment`** button.|
+|<ul><li>[X] </li> | **A-12.)** <br> <a name="StV"></a>  **Stewards View** <br> By clicking the **`+`** button, located at the bottom of the screen in the middle of the **`Yes`** and **`No`** buttons, will change the page to **Stewards** view. The **`+`** button symbol will change to **`-`** which when clicked will bring the **VA** back to full screen again and its symbol back to **`+`**.|
+|<ul><li>[X] </li> | **A-13.)** <br> <a name="VIn"></a> **VA Information in Stewards View** <br> The following information, related to the current running **VA**, are available when in **Stewards** view: <br> <br> **Student:** _student's name taking the **VA**_ <br> **Grade-Cat:**  _the **Word List** currently being assessed_ <br> **Date started:** _the date **VA** is started including the time_ <br> **Total words:** _number of words in the current **Word List**_ <br> **Assessed words:** _number of already assessed words of the current **Word List**_ <br> **Remaining words:** _remaining words for assessment of the current **Word List**_ <br> **Sight words:** _number of **Sight** words out of the total assessed words of the current **Word List**_ <br> **Oral words:** _number of **Oral** words out of the total assessed words of the current **Word List**_ <br> **Unrecognized words:** _number of **Unrecognized** words out of the total assessed words of the current Word List_ |
+|<ul><li>[X] </li> | <a name="A13"></a> **A-14.)** <br> **Stewards View Oral Mode Switch** <br> **Oral** mode **`Yes`** and **`No`** buttons will be visible as well when the **VA** is in **Stewards** view. Turning it on by clicking the **`Yes`** button will automatically change the window to **Students** view and, from then on, will load only the <a href="#A9">**Oral Mode level**</a> of the assessment. |
+|<ul><li>[X] </li> | **A-15.)** <br> <a name="RP"></a> **The `Redo Previous` Button** <br> Redoing assessed words is allowed one at a time from the latest assessed word going backwards.This button is visible and functioning only when the **VA** is in **Stewards** view and will appear only after assessing the first word. 
+|<ul><li>[X] </li> | **A-16.)** <br> <a name="B+"></a> **Blinking `+` and `Stop` Buttons** <br> Getting five **(5)** **Unrecognized** words within ten **(10)** or less assessed words will trigger the **`+`** button to flash every second in alternating red and gray color. Simultaneously, **`Stop`** button will also appear. This will serve as an alert message to the one conducting the **VA** that the assessment may be stopped. <br> <br> If the **VA** is continued, gaining five **(5)** **Sight** words for the last ten **(10)** assessed words will trigger the blinking **`+`** to turn off and, consequently, the removal of the **`Stop`** button. <br> <br> This feature is disabled on those words with hints and/or when the **Oral** mode is turned on. |
+|<ul><li>[X] </li> | **A-17.)** <br> <a name="PAss"></a> **Partial Assessment** <br> If a **VA** is interrupted (e.g. assessment page is closed while the **VA** is still actively running), the **VA** can be continued from where it was stopped.
+|<ul><li>[X] </li> | **A-18.)** <br> <a name="Stewardless"></a> **Stewardless VA** <br> The objective here is to select the correct word, among the provided options, that directly relates to the given picture. A picture of the word for assessment will be loaded together with four (**4**) **VA** options below it. The four (**4**) word options, where one of which is the correct word, are arranged randomly and placed in boxes, with an audio and **`√`** buttons each box. Once the picture is loaded, an audio recording for each word option will be played from left to right, highlighting each box which corresponds to the audio being played. The audio of the available options can be played anytime by simply clicking the audio button provided. Clicking any of the **`√`** button inside each box, signifying the student's answer, will trigger the loading of the next word for assessment, if there's still any, or the "Completed Assessment" page if the **VA** is done. If the correct word is selected, this will be tagged as an **Oral** word, if not, the word will be tagged as an **Unrecognized** word. For as long as the **VA** is not yet finished, words can be re-assessed or skipped by simply clicking the **"`→` skip"** or **"`←` redo"** button. The assessment can be stopped anytime by clicking the **`X`** button.
+|| 
+|| <a name="MR"></a> **Miscellaneous Rules**
+|<ul><li>[X] </li> | **A-19.)** <br> A Word List can be used only once per student.
+|<ul><li>[X] </li> | **A-20.)** <br> When running a VA on a Word List which contains words that were already tagged as either Core Sight or Sight word, those words will not be assessed again.
+|<ul><li>[X] </li> | **A-21.)** <br> Any assessed words of a student will be marked as Core word only if it matches any of that student's Interest Assessments responses.
+|<ul><li>[X] </li> | **A-22.)** <br> <a name="SK"></a> **Shortcut Keys:** <br> 'YES' =  `Y` or `←` _(Left arrow)_ key <br> 'NO' = `N` or `→` _(Right arrow)_ key <br> '-' = `-`  or `↓` _(Down arrow)_ key <br> '+' = `+` or `↑` _(Up arrow)_ key <br> 'Redo Previous' = `R` key <br> 'STOP' = `S` key
+|<ul><li>[X] </li> | **A-23.)** <br>  ** <a name="VAR"></a> VA Report.** <br> This is located also in Assessments' menu (**`Assessments` >> `Vocabulary` >> `Index`**). Here, a list of all taken VA will be shown with the following columns: <br><br> **`Stewards`** <br> **`Student`**<br> **`Grade-Cat`** <br> **`Status`** - `Open`, `Open-Q`- _for open and currently on queue_, `Closed` and `Stopped` <br> **`Date Started`** <br> **`Last Run`** and <br> <dl> **`Actions`** - the following are accessible in this column: <br> <dd> **(1)** `Select Report Type` dropdown list with the following filter options - Sight Words, Sight Words-Aggregated, Oral Words, Oral Words-Aggregated, Unrecognized Words, Unrecognized Words-Aggregated. <br> **(2)** `Stopped` button for VA with stopped status <br> `Continue` button for VA with Open-Q status <br> `Start` button for VA with Open status <br> clicking either of this buttons will load its related VA. <br> **(3)** clicking `View` button will load the tabular form of the result of the related VA; the list of words already assessed and its ASW tag whether its a Sight, Oral, Unrecognized or Core. <br> **(4)** `Delete` button </dd> <br> <br> For Admin, the list here can be filtered as to `Stewards`, `Student`, `Word List Category` and `Status`. For Stewards, there are only `Word List Category` and `Status` filters available. |
+| 
+|<ul><li>[ ] </li> | _**Note:**_ _If an assessed word list is replaced with new words, the student should be able to take again that word list. Ideally the status of the VA would switch from closed to open (continue). HOWEVER running it would only display the words that were new and not previously ran._ | 
+
+<br> <br>
+<br> <br>
+
+IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
+---- | ------------ | ------------- | ----- |  -------------
+|<ul><li>[X] </li> | A <a href="#WL">**Word List**</a> is used to start a VA, except when <a href="#SIW">**SIW**</a> is used. So to start, here are the things to know about Word Lists.
+|<ul><li>[X] </li> | **B-1.)** <br> It's located in Settings menu (**`Settings` >> `Word Lists`**).
+|<ul><li>[X] </li> | **B-2.)** <br> In the Word Lists page, you will find rows of paired grade and category. Each pair contain a relevant list of words which can be viewed by clicking the `List Words` button under Actions column.
+|<ul><li>[X] </li> | **B-3.)** <br> The list of "Grades" is maintained only by a <a href="#SA">**Super Admin**</a> while the list of "Categories" is maintained by <a href="#Admin">**Admins**</a>.
+|<ul><li>[X] </li> | <a name="B-4"></a> **B-4.)** <br> A word list is created when an admin adds words for a particular grade and category. The file should be a CSV file that does not exceeds 1MB and it's content should have four (**4**) columns for the following: <br> &nbsp; (**_1st column_**) the word; <br> &nbsp; (**_2nd column_**) number of syllables; <br> &nbsp; (**_3rd column_**) Parts of a Sentence (**POS**); <br> &nbsp; the accepted POS are: <br> &nbsp;&nbsp;&nbsp;&nbsp; **N** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PN** &nbsp;&nbsp;&nbsp; -for Proper Noun <br> &nbsp;&nbsp;&nbsp;&nbsp; **PRN** &nbsp; -for Pronoun <br> &nbsp;&nbsp;&nbsp;&nbsp; **V** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -for Verb <br> &nbsp;&nbsp;&nbsp;&nbsp; **AJ** &nbsp;&nbsp;&nbsp;&nbsp; -for Adjectives <br> &nbsp;&nbsp;&nbsp;&nbsp; **PREP** -for Preposition <br> &nbsp;&nbsp;&nbsp;&nbsp; **INT** &nbsp;&nbsp;&nbsp; -for Interjection <br> &nbsp;&nbsp;&nbsp;&nbsp; **CONJ** -for Conjunction <br> &nbsp;&nbsp;&nbsp;&nbsp; **N/A** &nbsp;&nbsp;&nbsp; -if POS is Not Applicable <br> &nbsp; and (**_4th column_**) word hint. <br> <br> It is assumed that the first row is the header and is not read.
+|<ul><li>[X] </li> | **B-5.)** <br> To add a new Grade and Category combination, just simply click the `+ New` button then select Grade and Category combination. A dropdown list is provided in each field to choose from. A _"Please correct the following errors: There is already a list for that Grade and Category"_ notification will pop up if an existing combination is added. 
+|<ul><li>[X] </li> | **B-6.)** <br> Existing words on a Word List can also be updated in the "Upload Words" page. This page will be loaded right after successfully adding a new Grade and Category combination, and, can also be accessed through the `Upload` button in Actions column. Here, instructions are provided as to how to upload words for the chosen Grade and Category combination. Please refer to <a href="#B-4">**B-4**</a> for the upload file requirements.
+|<ul><li>[X] </li> | **B-7.)** <br> Only Admin can archive/delete a word list and replace/update words in a word list. <br> <br> If a word list is archived, all its associated words should also be archived. <br> <br> If a word list category is archived, all its associated word lists should also be archived. <br> <br> If either the grade or the word list category is archived, the grade or the word list category and its words should not be available for future transactions, but should remain in the background for VA transaction history. <br> <br> A word list cannot be archived or replaced with new words if it has incomplete assessments. <br> <br> When a word list is replaced with new words, old words should not be available for future VAs, but should be retained as VA transaction history student data.
+|<ul><li>[ ] </li> | **B-8.)** <br> 
+ 
+<br> <br>
+<br> <br>
+
+IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Issue #
+------------ | ------------- | ----- |  -------------
+|<ul><li>[ ] </li> | 
+
+
+<br> <br>
+<br> <br>
+
+
+<a name="F"></a> F. Screenshots |
+---- | 
+| <a name="F.1"></a> **F.1** 
+| 
+| <a name="F.2"></a>  **F.2**
+| 
+| <a name="F.3"></a>  **F.3**
+| 
+| <a name="F.4"></a>  **F.4**
+| 
+| <a name="F.5"></a>  **F.5**
+| 
