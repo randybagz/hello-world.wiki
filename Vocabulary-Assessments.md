@@ -140,9 +140,8 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 ------------- | ----- |
 |
 |<a name="Feature"></a> **Feature Updates**
-|Make Stewardless Sight VA |[#1606](https://github.com/LearningStewards/ML/issues/1606)
-|Allow Assessed Sight Word To Be Repeated For Higher Grade Assessment |[#1476](https://github.com/LearningStewards/ML/issues/1476)
-|Create Student Vocabulary Assessment |[#1380](https://github.com/LearningStewards/ML/issues/1380)
+|Change The Message/Notice When Transitioning From Oral To Sight List When Running VA |[#1881](https://github.com/LearningStewards/ML/issues/1881)
+|Add Button From WS Screen to Immediately Start VA When Logged as Student |[#1874](https://github.com/LearningStewards/ML/issues/1874)
 |Reopen VAs If Any of The Word Lists In It Has Its Contents Modified |[#1228](https://github.com/LearningStewards/ML/issues/1228)
 |Create Switch to Toggle Pcue Display of Words in VA |[#857](https://github.com/LearningStewards/ML/issues/857)
 |Discuss feasibility of editing completed VAs and changing word status -OR- rerunning words |[#413](https://github.com/LearningStewards/ML/issues/413)
@@ -154,6 +153,8 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 |Define rules for IA > SIA > VA |[#111](https://github.com/LearningStewards/ML/issues/111)
 |
 | <a name="Bugs"></a>  **Issues/Bugs**
+|Fix Error Notice In VA Grid When Logged As A Steward |[#1872](https://github.com/LearningStewards/ML/issues/1872)
+|Fix/Investigate Discrepancies in the VA-Index Values |[#1647](https://github.com/LearningStewards/ML/issues/1647)
 |Disallow Reopening Recently Completed VA When the Browser's Back Arrow Button Is Clicked |[#1470](https://github.com/LearningStewards/ML/issues/1470)
 |Fix Database Concurrency Issues on Locking in VA |[#1457](https://github.com/LearningStewards/ML/issues/1457)
 |Fix Incorrect Count of Complete and Incomplete Assessments in Home Page |[#1017](https://github.com/LearningStewards/ML/issues/1017)
@@ -165,6 +166,24 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Issue #
 ------------- | ----- |
 |
+|Fix Bug in VA Index |[#1857](https://github.com/LearningStewards/ML/issues/1857)
+|Fix Persistent Loading Icon When Running VA Using A Student Account In ML Lite |[#1853](https://github.com/LearningStewards/ML/issues/1853)
+|Temporarily Allow Super Admin to Set Lite VA Word List Types |[#1842](https://github.com/LearningStewards/ML/issues/1842)
+|Fix Bug On Persistent Deleted VA From The Queue |[#1835](https://github.com/LearningStewards/ML/issues/1835)
+|Allow Lite Students to Run Pre-set VA Queue And/Or Continue Existing VAs |[#1833](https://github.com/LearningStewards/ML/issues/1833)
+|Clean-up VA Tables and Models |[#1767](https://github.com/LearningStewards/ML/issues/1767)
+|Add Check to Only Show Words Whose VA Options All Have an Audio |[#1763](https://github.com/LearningStewards/ML/issues/1763)
+|Constrain Filter Results in VA Options Dialog to GCWL |[#1715](https://github.com/LearningStewards/ML/issues/1715)
+|Create VA Settings Page |[#1678](https://github.com/LearningStewards/ML/issues/1678)
+|Put Time Limit for User Response in Stewardless VA |[#1677](https://github.com/LearningStewards/ML/issues/1677)
+|Make Manual Input Field Add Words To The Filters in VA Options Dialog |[#1676](https://github.com/LearningStewards/ML/issues/1676)
+|Fix Bug Where Apostrophes are Not Supported in VA Options Dialog |[#1675](https://github.com/LearningStewards/ML/issues/1675)
+|Choose Source Word in Multi-Word Targets for VA Options Dialog |[#1674](https://github.com/LearningStewards/ML/issues/1674)
+|Fix Bug in VA Where Picture Hint is Absent in Steward-Oral Mode |[#1662](https://github.com/LearningStewards/ML/issues/1662)
+|Implement New VA Options Dialog |[#1636](https://github.com/LearningStewards/ML/issues/1636)
+|Fix Issue on Pressing the Previous Button in Sight Word Assessor |[#1634](https://github.com/LearningStewards/ML/issues/1634)
+|Make Stewardless Sight VA |[#1606](https://github.com/LearningStewards/ML/issues/1606)
+|Allow Assessed Sight Word To Be Repeated For Higher Grade Assessment |[#1476](https://github.com/LearningStewards/ML/issues/1476)
 |Investigate Sluggishness of The Stewardless VA in Tablets |[#1459](https://github.com/LearningStewards/ML/issues/1459)
 |Disable Play Button For The New Word Until Picture Is Fully Loaded/Visible |[#1458](https://github.com/LearningStewards/ML/issues/1458)
 |Fix Distorted Pics in Stewardless VA |[#1455](https://github.com/LearningStewards/ML/issues/1455)
@@ -173,6 +192,7 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 |Fix Bugs on VA |[#1401](https://github.com/LearningStewards/ML/issues/1401)
 |Configure Options For Stewardless VA |[#1399](https://github.com/LearningStewards/ML/issues/1399)
 |Stewardless Vocabulary Assessment |[#1397](https://github.com/LearningStewards/ML/issues/1397)
+|Create Student Vocabulary Assessment |[#1380](https://github.com/LearningStewards/ML/issues/1380)
 |Fix Bug on Vocabulary Assessment Page Goes Blank When A Menu is Clicked |[#1347](https://github.com/LearningStewards/ML/issues/1347)
 |Fix Problems on Starting VA When in Steward Classroom Mode |[#1214](https://github.com/LearningStewards/ML/issues/1214)
 |Fix Number of Words Variance between Word Lists and VA |[#1172](https://github.com/LearningStewards/ML/issues/1172)
