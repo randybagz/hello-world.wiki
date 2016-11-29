@@ -2,11 +2,11 @@
 
 ## Table of Contents:
 
-<a href="#A">**General Functions**</a> <br>
-&nbsp;&nbsp; **Prior to Running a VA** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Access"> **VA Access**</a> <br>
+<a href="#A">**Stewards VA**</a> <br>
+&nbsp;&nbsp; **Running a VA from the VA Setup Page** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Access"> **VA Setup Page Access**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SAS"> **Selecting A Student**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WDO"> **Word Display Order**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WDO"> **Other VA Setup Page Items**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SAWL"> **Selecting A Word List**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#VG"> **VA Grid Oral Mode switch**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SVA"> **VA Grid Stewardless switch**</a> <br>
@@ -29,24 +29,19 @@
 
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
-
-
-
-<br> <br>
+<br><br>
 
 ## Features and Functions
 - [x] **Implemented Feature** (_**IF**_) - check designates rule is confirmed or implemented. <br>
 - [ ] **Future Feature** (_**FF**_) - (uncheck) rule is part of a non-implemented possible future feature. <br>
 
-**IF/FF** | <a name="A"></a>  **A. General Functions** | **Picture Ref.** | **Related Issue #**
+**IF/FF** | <a name="A"></a>  **A. Stewards VA** | **Picture Ref.** | **Related Issue #**
 ------------ | ------------- | ----- |  -------------
 | |
-| | These are the common functions applicable for all **VA** exercises. Features & functions specific for **VA** in <a href="#C">**ML**</a> and <a href="#D">**ML Lite**</a> will be addressed in details separately.| 
-| |
-| | **Prior to Running a VA** <br>
-|<ul><li>[X] </li> | **A-1.)** <br> <a name="Access"></a> **VA Access** <br> The **VA** is launched from the **Assessments**' menu (**`Assessments` >> `Vocabulary` >> `Start`**). Once accessed, the **VA** page will be loaded partially.| 
-|<ul><li>[X] </li> | **A-2.)** <br> <a name="SAS"></a> **Selecting A Student** <br> Click the **Student's** field and select the student from the dropdown list. After this, the rest of the page - the **VA** grid and the **`Start Assessment`** button - will be loaded. **VA** grid is the list of **Categories** and **Available Grades** with existing **Word List** for each **Category**. |
-|<ul><li>[X] </li> | **A-3.)** <br> <a name="WDO"></a> **Word Display Order** <br> This may be specified according to the complexity of the words by simply ticking one of the following options under the **Student** field: **`Easy to hard`**, **`Hard to easy`**  and  **`Random`**. Complexity of the words is determined by the number of letters a word has. **`Easy to hard`** is ticked by default.|
+| | **Running a VA from the VA Setup Page** <br>
+|<ul><li>[X] </li> | **A-1.)** <br> <a name="Access"></a> **VA Setup Page Access** <br> Stewards **VA** is currently available in **ML** apps only. It is launched from the **Assessments**' menu (**`Assessments` >> `Vocabulary` >> `Start`**). Once accessed, the **VA Setup** page will be loaded partially, showing only the Students field box.| 
+|<ul><li>[X] </li> | **A-2.)** <br> <a name="SAS"></a> **Selecting A Student** <br> You need to provide a student before the rest of the VA Setup page will be loaded. To select, simply click the **Student's** field and choose a student from the dropdown list.
+|<ul><li>[X] </li> | **A-3.)** <br> <a name="SAS"></a> **Other VA Setup Page Items:** <br><br> **a.) Word Display Order** options: <dl><dd>`Easy to hard`, `Hard to easy` and `Random` <br> Complexity of the words is determined by the number of letters a word has. **`Easy to hard`** is ticked by default.</dd> **b.) VA** grid <dl><dd>it consist of the list of **Categories** and the **Available Grades** with existing **Word List** for each **Category**.  </dd> **c.) `Start Assessment`** button <br><br> **d.) Oral Mode** switch <br><br> **e.) Stewardless** switch <br><br> **f.)** A Switch, located at the bottom of the page, to set the current VA Grid category order as system-wide default, and <br><br> **g.)** A list of **Category-Grade Word List** status: <dl><dd> Completed Assessment - in bold black color <br> Queued Assessment - in green color <br> Incomplete Assessment (Click to add to Queue) - in blue color <br> Stopped Assessment (Click to continue) - in red color <br>  Add New Assessment to Queue (Click to add to Queue) - in gray color </dd> |
 | <ul><li>[X] </li>| **A-4.)** <br> <a name="SAWL"></a> **Selecting A Word List** <br> Put a tick against one of the available grades of the chosen category. Click the **'cue'** button that pops up right after. This will add the **Word List** in the queue located right next to the **`Start Assessment`** button. The assessments chosen, if it's more than one, will be applied in the same order in the queue. <a href="#Queue">**Queued**</a> **Word Lists** are colored green in the **Available Grades** column in the **VA** grid. **SIW** is included in the list of options in the **VA** grid. Please see ________ for details on **SIW**.| 
 |<ul><li>[X] </li> | **A-5.)** <br> <a name="VG"></a> **VA Grid <a href="#OM">Oral Mode</a>  Switch** <br> This may be turned on before running the assessment, just click the **`Yes`** button of the **Oral Mode** switch. It's turned off by default for non grade **K Word Lists**. For further explanation of this feature, please see also <a href="#A13">**A-13**</a>.|
 |<ul><li>[X] </li> | **A-6.)** <br> <a name="SVA"></a> **VA Grid <a href="#OM">Stewardless</a>  Switch** <br> To run <a href="#SteVA">**Stewardless VA**</a>, this switch must be turned on before running an assessment, just click the **`Yes`** button of the **Stewardless** switch. It will run only words with preset **VA** options in the **Word Manager**.
