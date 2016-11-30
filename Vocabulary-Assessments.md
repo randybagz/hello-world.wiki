@@ -140,8 +140,10 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 ------------- | ----- |
 |
 |<a name="Feature"></a> **Feature Updates**
-|Change The Message/Notice When Transitioning From Oral To Sight List When Running VA |[#1881](https://github.com/LearningStewards/ML/issues/1881)
-|Add Button From WS Screen to Immediately Start VA When Logged as Student |[#1874](https://github.com/LearningStewards/ML/issues/1874)
+|Add Full Screen Button in VA|[#1986](https://github.com/LearningStewards/ML/issues/1986)
+|Separate Table Used By VA From Survey|[#1951](https://github.com/LearningStewards/ML/issues/1951)
+|Change Autonomous Users VA Setup|[#1922](https://github.com/LearningStewards/ML/issues/1922)
+|Double the Size of the Check and Audio Buttons Inside the Option Box in Stewardless VA|[#1918](https://github.com/LearningStewards/ML/issues/1918)
 |Reopen VAs If Any of The Word Lists In It Has Its Contents Modified |[#1228](https://github.com/LearningStewards/ML/issues/1228)
 |Create Switch to Toggle Pcue Display of Words in VA |[#857](https://github.com/LearningStewards/ML/issues/857)
 |Discuss feasibility of editing completed VAs and changing word status -OR- rerunning words |[#413](https://github.com/LearningStewards/ML/issues/413)
@@ -153,7 +155,10 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 |Define rules for IA > SIA > VA |[#111](https://github.com/LearningStewards/ML/issues/111)
 |
 | <a name="Bugs"></a>  **Issues/Bugs**
-|Fix Error Notice In VA Grid When Logged As A Steward |[#1872](https://github.com/LearningStewards/ML/issues/1872)
+|Fix Stewardless VA audio issue on iOS |[#2025](https://github.com/LearningStewards/ML/issues/2025)
+|Remove Steward Mode in VA for Lite Students Including Autonomous User |[#1991](https://github.com/LearningStewards/ML/issues/1991)
+|Fix/Investigate Console Error When VA Transition Between Word Lists|[#1948](https://github.com/LearningStewards/ML/issues/1948)
+|Fix Bug On Stewardless VA's Options Audio Persistent Playing|[#1946](https://github.com/LearningStewards/ML/issues/1946)
 |Fix/Investigate Discrepancies in the VA-Index Values |[#1647](https://github.com/LearningStewards/ML/issues/1647)
 |Disallow Reopening Recently Completed VA When the Browser's Back Arrow Button Is Clicked |[#1470](https://github.com/LearningStewards/ML/issues/1470)
 |Fix Database Concurrency Issues on Locking in VA |[#1457](https://github.com/LearningStewards/ML/issues/1457)
@@ -166,6 +171,13 @@ IF/FF | <a name="SIW"></a> C. Student Interest Words | Picture Ref. | Related Is
 <a name="E"></a>  E. Applied Features and Resolved Issues/Bugs | Issue #
 ------------- | ----- |
 |
+|Disallow Steward Mode VA Access From ML Lite|[#2023](https://github.com/LearningStewards/ML/issues/2023)
+|Fix Error When Starting VA|[#1938](https://github.com/LearningStewards/ML/issues/1938)
+|Fix Unresponsive VA When Run In IOS|[#1915](https://github.com/LearningStewards/ML/issues/1915)
+|Remove Vocabulary Assessor from Autonomous User menu|[#1909](https://github.com/LearningStewards/ML/issues/1909)
+|Change The Message/Notice When Transitioning From Oral To Sight List When Running VA |[#1881](https://github.com/LearningStewards/ML/issues/1881)
+|Add Button From WS Screen to Immediately Start VA When Logged as Student |[#1874](https://github.com/LearningStewards/ML/issues/1874)
+|Fix Error Notice In VA Grid When Logged As A Steward |[#1872](https://github.com/LearningStewards/ML/issues/1872)
 |Fix Bug in VA Index |[#1857](https://github.com/LearningStewards/ML/issues/1857)
 |Fix Persistent Loading Icon When Running VA Using A Student Account In ML Lite |[#1853](https://github.com/LearningStewards/ML/issues/1853)
 |Temporarily Allow Super Admin to Set Lite VA Word List Types |[#1842](https://github.com/LearningStewards/ML/issues/1842)
