@@ -71,8 +71,10 @@
 
 IF/FF | <a name="list"></a> B. Stewardless VA | Picture Ref. | Related Issue #
 ---- | ------------ | ------------- | ----- |  -------------
-|
-|<ul><li>[X] </li> | **A-6.)** <br> <a name="SVA"></a> **VA Grid <a href="#OM">Stewardless</a>  Switch** <br> To run <a href="#SteVA">**Stewardless VA**</a>, this switch must be turned on before running an assessment, just click the **`Yes`** button of the **Stewardless** switch. It will run only words with preset **VA** options in the **Word Manager**. 
+| | 
+|<ul><li>[X] </li> | **B-1.)** <br> **VA Access** <br> **Stewardless VA** can be accessed from both **Regular ML** app and **ML Lite**. <br> <br> **From Regular ML Apps** <dl> <dd> Stewardless Mode
+| | 
+|<ul><li>[X] </li> | **A-6.)** <br> <a name="SVA"></a> **VA Grid <a href="#OM">Stewardless</a> Switch** <br> To run <a href="#SteVA">**Stewardless VA**</a>, this switch must be turned on before running an assessment, just click the **`Yes`** button of the **Stewardless** switch. It will run only words with preset **VA** options in the **Word Manager**.
 |<ul><li>[X] </li> | **A-18.)** <br> <a name="Stewardless"></a> **Stewardless VA** <br> The objective here is to select the correct word, among the provided options, that directly relates to the given picture. A picture of the word for assessment will be loaded together with four (**4**) **VA** options below it. The four (**4**) word options, where one of which is the correct word, are arranged randomly and placed in boxes, with an audio and **`√`** buttons each box. Once the picture is loaded, an audio recording for each word option will be played from left to right, highlighting each box which corresponds to the audio being played. The audio of the available options can be played anytime by simply clicking the audio button provided. Clicking any of the **`√`** button inside each box, signifying the student's answer, will trigger the loading of the next word for assessment, if there's still any, or the "Completed Assessment" page if the **VA** is done. If the correct word is selected, this will be tagged as an **Oral** word, if not, the word will be tagged as an **Unrecognized** word. For as long as the **VA** is not yet finished, words can be re-assessed or skipped by simply clicking the **"`→` skip"** or **"`←` redo"** button. The assessment can be stopped anytime by clicking the **`X`** button.
 
 <br> <br>
