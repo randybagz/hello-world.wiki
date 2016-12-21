@@ -84,15 +84,17 @@ IF/FF | <a name="list"></a> B. Stewardless VA | Picture Ref. | Related Issue #
 | | **B-4.)** <br> **Stewardless VA Options** <br>In both Oral & Sight Stewardless VA's, four (**4**) options to choose from will be provided. Words audio options for Sight VA's and word's text plus audio for Oral. These options are set in the **Word Manager** which will be discussed separately. <br><br>These options are arranged randomly and placed in boxes, with an audio and **`√`** buttons on each box. Once the word or picture for assessment is loaded, an audio recording for each option will be played while highlighting each box from left to right in synched with audio option playing. After that, audio options can be played anytime by simply clicking the audio buttons provided. Clicking any of the **`√`** button inside each option box, signifying the student's answer, will trigger the loading of the next word for assessment, if there's still any, or the "Completed Assessment" page if the **VA** is done. Only words with qualified VA options will be loaded for assessment.
 | | **B-5.)** <br> **Countdown Timer** <br> Each entry for assessment will be time constraint. A countdown timer will show up right before the `X` button at the upper right corner of the page once all audio options are done playing. Setting the time limit will be discussed seperately.
 | | **B-6.)** <br> **`Skip`/`Redo` Arrow Buttons** <br> During a **VA** session, for as long as the **VA** is not yet finished, words can be re-assessed or skipped by simply clicking the **"`→` skip"** or **"`←` redo"** button. Skipping an assessment is not allowed currently in Sight Stewardless VA.
-| | **B-7.)** <br> **The `X` Close Button** <br> At the entire VA process, the assessment can be stopped anytime by clicking the **`X`** button provided at the top right corner of the page. 
-| | 
-|<ul><li>[X] </li> | **Stewardless VA Access** <br> **Stewardless VA** can be accessed from both **Regular ML** app and **ML Lite**. 
-| | 
+| | **B-7.)** <br> **The `X` Close Button** <br> At the entire **VA** process, the assessment can be stopped anytime by clicking the **`X`** button provided at the top right corner of the page.
+| |
+|<ul><li>[X] </li> | **Stewardless VA Access** <br> **Stewardless VA** can be accessed from both **Regular ML** app and **ML Lite**.
+| |
 | | **Stewardless VA in Regular ML Apps** <br> This can be accessed in the VA grid. For more information on VA grid, please refer <a href="#Access">here</a> and the rest of the Steward VA Setup Page portion.
 |<ul><li>[X] </li> | **B-8.)** <br> <a name="SVA"></a> **VA Grid <a href="#OM">Stewardless</a> Switch** <br> This switch is simply a `Yes` and `No` buttons provided in the VA grid. Before running an assessment, just click the `Yes` option to turn on the switch and to enable **Stewardless VA**. Right after that, additional options will be provided: <br><br> <dl><dd> **a.)** _**Time to answer**_ box. <dl><dd>Numerical value input on this box, which is in seconds, will be used as the starting time for the VA's countdown timer. </dd></dd> <dd> **b.)** **Oral** and **Sight** options. <dl><dd>Selection made here will determine if the VA will be run in Oral or Sight Stewardless Mode. The Oral option is selected by default.</dd></dd>
-| | 
-| | **Stewardless VA in ML Lite** <br> Access differs among various ML Lite Users.
-| |  **B-8.)** For ML Lite Teachers: <dl><dd> **1.)** VA Menu is provided right in the Homepage. 
+| |
+| | **Stewardless VA in ML Lite** <br> Currently only Stewardless VAs are available for ML Lite users and VA access differs among various users.
+| |
+| |**Various ML Lite Users**
+| |  **B-9.)** <br> Teachers: <dl><dd> **1.)** VA Menu is provided right in the Homepage. 
 
 
 <br> <br>
