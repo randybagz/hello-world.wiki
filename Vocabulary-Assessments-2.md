@@ -94,7 +94,8 @@ IF/FF | <a name="list"></a> B. Stewardless VA | Picture Ref. | Related Issue #
 | | **Stewardless VA in ML Lite** <br> Currently only Stewardless VAs are available for ML Lite users and VA access differs among various users.
 | |
 | |**Various ML Lite Users**
-| |  **B-9.)** <br> Teachers: <dl><dd> **1.)** VA Menu is provided right in the Homepage. 
+| |**B-9.)** <br> ML Lite Group Admin: <dl><dd> Currently, no VA features are available for this user.</dd>
+| |**B-10.)** <br> ML Lite Teacher: <dl><dd> **1.)** VA Menu is provided right in the Homepage where you can access ML Lite VA grid or VA-Index. 
 
 
 <br> <br>
