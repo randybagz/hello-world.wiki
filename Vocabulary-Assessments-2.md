@@ -23,7 +23,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SW"> **Assessed Student Words**</a> <br>
 &nbsp;&nbsp;<a href="#MR"> **Miscellaneous Rules**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SK"> **Shortcut Keys**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#VAR"> **VA Report**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#VAR"> **VA Report**</a> <br><br>
 <a href="#Stewardless">**Stewardless VA**</a> <br>
 &nbsp;&nbsp;<a href="#lesstype"> **Stewardless VA types**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#SlessVA"> **Sight Stewardless VA** </a> <br>
@@ -39,13 +39,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="#inregapp"> **In Regular ML Apps**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#vgless"> **VA Grid Stewardless Switch**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="#inlite"> **In ML Lite**</a> <br>
-&nbsp;&nbsp;<a href="#liteusers"> **Various ML Lite Users**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="#gadmin"> **Group Admin**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="#teachr"> **Teacher**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="#astudent"> **Assigned Student**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="#astudent2"> **Autonomous Student**</a> <br>
-<a href="#list"> **Word Lists**</a> <br>
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#liteusers"> **Various ML Lite Users**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#gadmin"> **Group Admin**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#teachr"> **Teacher**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#astudent"> **Assigned Student**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#astudent2"> **Autonomous Student**</a> <br><br>
+<a href="#list"> **Word Lists**</a> <br><br>
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 <br><br>
