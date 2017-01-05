@@ -48,7 +48,7 @@
 IF/FF | <a name="A">  A. WS General Functions | Picture Ref. | Related Issue #
 ------------ | ------------- | ----- |  -------------
 | |
-| | These are the common functions applicable for all **WS** exercises. Features & functions specific for **WS** in <a href="#B">**Stewards**</a>, <a href="#C">**Student Assignments**</a> and <a href="#D">**ML Lite**</a> will be addressed in details separately.| 
+| | These are the common functions applicable for all **WS** exercises. <br><br> Features & functions specific for **WS** in <a href="#B">**Stewards**</a>, <a href="#C">**Student Assignments**</a> and <a href="#D">**ML Lite**</a> will be addressed in details separately.| 
 | |
 | | <a name="Load"></a> **Loading the Target Word in WS** |
 <ul><li>[x] </li> |**A-1**)<br> To start **WS**, key in the target word in the text box provided in the **WS** landing page then click the `Run` button or press the keyboards `Enter` key to start a **Regular WS**. <br><br> In **ML Lite**, the target word can be keyed in directly in the URL: https://mymagicladder.org/ml/pws/{provide_the_target_word_here}. This will be discussed further <a href="#D">**here**</a>. <br><br> Other ways of accessing the **WS** landing page will be discussed also separately on each available **WS** exercise.
