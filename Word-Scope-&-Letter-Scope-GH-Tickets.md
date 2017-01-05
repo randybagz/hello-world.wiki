@@ -4,8 +4,21 @@ A. Outstanding Updates/Issues/bugs | Issue #
 ----- |  -------------
 | 
 |**Feature Updates**
+| 
+|**Both**
+| 
+|**WS**
+| Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
+| Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
 | Support Hyphen And Space|[#2153](https://github.com/LearningStewards/ML/issues/2153)
 | Remove Auto-Trigger Full Screen On Pressing Run Button|[#2152](https://github.com/LearningStewards/ML/issues/2152)
+| Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
+| 
+|**LS**
+| Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
+| Add Letter Scope Word Source Filters|[#2168](https://github.com/LearningStewards/ML/issues/2168)
+| Add Sound to Letter Mode|[#2159](https://github.com/LearningStewards/ML/issues/2159)
+| Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
 | Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
 | Adjust X Button's Size To Be The Same As The Menu|[#2150](https://github.com/LearningStewards/ML/issues/2150)
 | Change Letter Scope Hot Key Behavior|[#2149](https://github.com/LearningStewards/ML/issues/2149)
@@ -62,6 +75,10 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
  ----- |  -------------
 | 
 |**Feature Updates**
+| 
+|**Both**
+| 
+|**WS**
 | Adjust WS Layout|[#2031](https://github.com/LearningStewards/ML/issues/2031)
 | Switch Layout That Shows Only The Text Box and Run Button When in Landscape And Soft Keyboard is Visible|[#2001](https://github.com/LearningStewards/ML/issues/2001)
 | Investigate Ability to Capture Soft-Keyboard Visibility Events|[#1989](https://github.com/LearningStewards/ML/issues/1989)
@@ -117,10 +134,10 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Add ESL Mode to Public Word Scope |[#1545](https://github.com/LearningStewards/ML/issues/1545)
 | Add Play Sound Button For WS Letter Boxes |[#1544](https://github.com/LearningStewards/ML/issues/1544)
 | Add Visual Appearance Sequencing to 'Play Word Sound' in Regular WS |[#1543](https://github.com/LearningStewards/ML/issues/1543)
-|Make Word Scope Settings a Super Admin Only Feature |[#1511](https://github.com/LearningStewards/ML/issues/1511)
+| Make Word Scope Settings a Super Admin Only Feature |[#1511](https://github.com/LearningStewards/ML/issues/1511)
 | Create Interface for Configuring Word Scope Settings |[#1482](https://github.com/LearningStewards/ML/issues/1482)
-|Allow Regular WS Target Word Pattern State Audio To Be Played |[#1477](https://github.com/LearningStewards/ML/issues/1477)
-|Add Another Button to Letter Mode That Displays and Says Each Sample Sequentially. |[#1468](https://github.com/LearningStewards/ML/issues/1468)
+| Allow Regular WS Target Word Pattern State Audio To Be Played |[#1477](https://github.com/LearningStewards/ML/issues/1477)
+| Add Another Button to Letter Mode That Displays and Says Each Sample Sequentially. |[#1468](https://github.com/LearningStewards/ML/issues/1468)
 | Add Pcue Sound Switch to WS Letter Mode |[#1467](https://github.com/LearningStewards/ML/issues/1467)
 | Make Word Scope Sample Picture Play the Sound When Clicked |[#1454](https://github.com/LearningStewards/ML/issues/1454)
 | Exempt Public-facing Pages From Organization Selection |[#1450](https://github.com/LearningStewards/ML/issues/1450)
