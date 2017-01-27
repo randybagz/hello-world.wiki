@@ -2,30 +2,35 @@
 
 ## Table of Contents:
 
-<a href="#A">**General Functions**</a> <br>
+<a href="#A">**General Functions**</a> <br><br>
 &nbsp;&nbsp; <a href="#"> **Word Scope**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#Load"> **Loading a Word**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#Segment"> **Word Segmentation**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Main"> **Main Word Scope**</a> <br>
-&nbsp;&nbsp; <a href="#"> **Leter Scope**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#cache"> **Letter Scope Sample Words Cache**</a> <br>
-&nbsp;&nbsp; <a href="#"> **Other General WS & LS Features**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Main"> **Main Word Scope Page**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#cycle"> **Focus and Pcue Cycle**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Blend"> **Legal Blend/Combine/Specially Grouped**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#stat"> **Statistics**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#cycle"> **Grouping Pcues**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#Test"> **The Test Button**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#X"> **The `X` Button**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#Skip"> **The `Skip`/`Previous` Buttons**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#EPF"> **Exclude Pcue Filters**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#TAB"> **The Audio Buttons**</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#TAB"> **The Audio Buttons**</a><br><br>
+&nbsp;&nbsp; <a href="#"> **Leter Scope**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **LS Access**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue String**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Focus**</a> <br><br>
+&nbsp;&nbsp; <a href="#"> **Other General Features**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#cache"> **LS Sample Words Cache**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#stat"> **Statistics**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#X"> **The `X` Button**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSSPref"> **Settings and Preferences**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSSet"> **WS Settings**</a> <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#LSPref"> **LS Preferences**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSLSM"> **WS and LS Menu**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSMenu"> **WS Menu**</a> <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#LSMenu"> **LS Menu**</a> <br> <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Blend"> **Legal Blend/Combine/Specially Grouped**</a> <br>
 
 <a href="#B">**Steward Word Scope Specific Functions**</a> <br> 
 &nbsp;&nbsp; <a href="#Manual"> **Regular WS**</a> <br>
@@ -72,7 +77,7 @@ IF/FF | <a name="A">  A. Word Scope (_WS_)General Functions | Picture Ref. | Rel
 | | <a name="cycle"></a> **Focus and Pcue Cycle**
 <ul><li>[x] </li> | **A-6**) To view available pcues of a letter, focus must be transferred first to the desired letter box. Initial left click of the mouse or tap (_for touchscreen devices_), on a letter box will, trigger it to blink together with its related letter/pcue in the upper display and in the sample words (more on Word Samples here). Blinking rate and duration can be adjusted in the **WS Settings** or in **ML Lite** `Preferences` page. <br><br> Succeeding click/tap on a letter box will load the next pcue available. Pressing the navigation arrows **`‹›`** provided per box or the keyboard's letter **`P`** (_only when a letter box is already on focus_) can also be used to cycle through a letter's pcue. Pressing the left (**`←`**) or right (**`→`**) arrow  key in the keyboard will move the focus from each boxes to the right or left as well. <br><br> To view/load the desired segment in the lower display, the user can either just click or tap on its related segment in the upper display, or, you can also use these keyboard shortcuts: <br> <br> <dl> <dd> **(a)** Press the **up** **`↑`** arrow key - to move the selection from the lower display boxes to the upper display </dd> <dd> **(b)** Then press the left (**`←`**) or right (**`→`**) arrow key - to move within the upper display segments </dd> <dd> **(c)** Lastly, press the down **`↓`** arrow key once the desired segment is selected - to load the said segment and transfer the focus back to the lower display. </dd> <br> <br> **WS** letter boxes will be automatically resized to fit long monosyllabic words or syllables.| 
 | |
-| | <a name="Blend"></a> **Grouped Pcues in WS**
+| | <a name="Blend"></a> **Grouping Pcues**
 | | **A-7**)<br> The lower display boxes can be dragged to adjacent letters to form a **Grouped** letters. <br> <br> The box boundary lines as well as the letter inside it will turn red when dragged to a wrong letter or if it's not at all part of a grouped letters. Otherwise, it will now form a single box. An **`X`** button will replace the navigation arrows **`< >`** below the box. The combined letters will be separated back to individual boxes if the **`X`** button is clicked.|
 | |
 | | <a name="Test"></a>  **The Test Button**
