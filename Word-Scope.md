@@ -21,7 +21,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Buttons**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Hot Keys**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Stats Icon**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Letter to Sound/Sound to Letter Icon**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Letter to Sound/Sound to Letter Icon**</a> <br><br>
 &nbsp;&nbsp; <a href="#"> **Other General Features**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#cache"> **LS Sample Words Cache**</a> <br>
