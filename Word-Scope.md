@@ -16,7 +16,12 @@
 &nbsp;&nbsp; <a href="#"> **Leter Scope**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **LS Access**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue String**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Focus**</a> <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Focus**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Display Activation**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Buttons**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Hot Keys**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Stats Icon**</a> <br>
+&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Letter to Sound/Sound to Letter Icon**</a> <br>
 &nbsp;&nbsp; <a href="#"> **Other General Features**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp; <a href="#cache"> **LS Sample Words Cache**</a> <br>
@@ -101,22 +106,33 @@ IF/FF | <a name="B">  B. Letter Scope (_LS_) General Functions | Picture Ref. | 
 | | These are the common functions of **LS**. <br><br> (_Features & functions specific to a type of **ML** app user will be addressed in details separately._)| 
 | |
 | | <a name="LSA"></a>  **LS Access**
-| | **B-1**)<br> To access, click the **`A` LS** button in the **WS** landing page. It is located in the upper left corner when in the **Full** app and in the lower left corner when in **ML Lite**.<br><br> **LS** menu is provided on **ML Lite Dashboard(_Homepage_)** which will also lead to the **LS** page.| 
+| | **B-1**)<br> To access, click the **`A` LS** button in the **WS** landing page. It is located in the upper left corner when in the **Full** app and in the lower left corner when in **ML Lite**.<br><br> **LS** menu is provided on **ML Lite Dashboard(_Homepage_)** which will also lead to the **LS** page.|
 | |
-| | <a name="String"></a>  **Pcue String**
-| | **B-2**)<br> In the **LS** page, the letters of the English alphabet, arranged from _**A**_ to _**Z**_, are lined in the bottom center where each letter is clickable. Once a letter is selected, all available pcues (_sound patterns_) existing in the word source for that letter, will be loaded in the middle of the screen. <br><br> The pcue string will be grouped in three section, at the most, depending on the available pcue of the selected letter. <br> <br> **a.) Light Pcues** <dl><dd> The first group from left and composed of individual letter pcues: <dl><dd> **1.)** Bold/Alpha (**LN**) </dd><dd> **2.)** Black/Common </dd><dd> **3.)** Gray/Silent (**SL**) and, </dd><dd> **4.)** SCHWA/Smaller </dd></dd> <br> <br> **b.) Alternative Pcues** <dl><dd> At the middle are also individual pcues: <dl><dd> **1.)** Similar/Stretched-Scrunched-Rotated (**ALT-SIMILAR**) and, </dd><dd> **2.)** Dissimilar/Elevated-Lowered (**ALT-DISCRETE**) </dd></dd> <br> <br> **c.) Grouped Letters** <dl><dd> At the right side are grouped letters: <dl><dd> **1.)** Combinations </dd><dd> **2.)** Blends and, </dd><dd> **3.)** Specially Grouped Letters </dd></dd> <br> <br> Selecting one of the pcue will load a maximum  of four (**4**) sample words and pictures for that pcue depending on the availability in its word source.|
+| | <a name=""></a>  **`Letter to Sound`/`Sound to Letter` Icon**
+| |  **B-2**)<br> There are two **LS** modes available: `Letter to Sound` and `Sound to Letter`. By default, the icon, which is located at the lower right corner of the page, is set to `Letter to Sound` and is greyed out and deactivated. 
+| |
+| | <a name="String"></a>  **`Letter to Sound` Mode**
+| | **B-3**)<br> In the **LS** page, the letters of the English alphabet, arranged from _**A**_ to _**Z**_, are lined in the bottom center where each letter is clickable. Once a letter is selected, all available sound patterns existing in the word source for that letter, will be loaded in the middle of the screen. <br><br> The pcue string will be grouped in three section, at the most, depending on the available pcue of the selected letter. <br> <br> **a.) Light Pcues** <dl><dd> The first group from left and composed of individual letter pcues: <dl><dd> **1.)** Bold/Alpha (**LN**) </dd><dd> **2.)** Black/Common </dd><dd> **3.)** Gray/Silent (**SL**) and, </dd><dd> **4.)** SCHWA/Smaller </dd></dd> <br> <br> **b.) Alternative Pcues** <dl><dd> At the middle are also individual pcues: <dl><dd> **1.)** Similar/Stretched-Scrunched-Rotated (**ALT-SIMILAR**) and, </dd><dd> **2.)** Dissimilar/Elevated-Lowered (**ALT-DISCRETE**) </dd></dd> <br> <br> **c.) Grouped Letters** <dl><dd> At the right side are grouped letters: <dl><dd> **1.)** Combinations </dd><dd> **2.)** Blends and, </dd><dd> **3.)** Specially Grouped Letters </dd></dd> <br> <br> Selecting one of the pcue will load a maximum  of four (**4**) sample words and pictures for that pcue depending on the availability in its word source.|
+| |
+| | <a name=""></a>  **`Sound to Letter` Mode**
+| |  **B-4**)<br> Once a pcue is selected and it has other pcue/s which have exactly the same sound, the `Letter to Sound` icon will be automatically activated. Clicking the activated icon will change the icon to `Sound to Letter` together with the pcue display. A string of pcues with similar sounds will then be displayed. Other than that, all other functions in `Letter to Sound` mode stays.<br><br> To go back to `Letter to Sound` mode, you can either click the icon again or any of the letters below. Doing either will restore back the latest setup of the `Letter to Sound` mode right before its mode was changed. If the stats is opened while LS is in `Sound to Letter`, it will be brought back to `Letter to Sound` mode if one of the cells in the stats grid is clicked. |
 | |
 | | <a name="focus"></a>  **Focus**
-| |  **B-3**)<br> You can focus a letter in the alphabet through a mouse' left click on the desired letter or simply touching it for touchscreen devices. To focus a pcue among those available in the pcue string, simply click/select the desired pcue.|
+| |  **B-5**)<br> You can focus a letter in the alphabet through a mouse' left click on the desired letter or simply touching it for touchscreen devices. To focus a pcue among those available in the pcue string, simply click/select the desired pcue.|
 | |
 | | <a name="ptda"></a>  **Pcue Type Display Activation**
-| |  **B-4**)<br> A pcue type or section in the pcue string display can be turned **off** (_or removed in the display_) and **on** (_or be visible_) as long as there's available for the selected letter. Pcue types can be enabled through the **pcue type buttons** or the use of **hot keys**.|
+| |  **B-6**)<br> A pcue type or section in the pcue string display can be turned **off** (_or removed in the display_) and **on** (_or be visible_) as long as there's available for the selected letter. Pcue types can be enabled through the **pcue type buttons** or the use of **hot keys**.|
 | |
 | | <a name="ptypeb"></a>  **Pcue Type Buttons**
-| |  **B-5**)<br> At the middle of the pcue string display and the alphabet at the bottom are the pcue types buttons. Each button's color corresponds to its related pcue type: <dl><dd> _Blue_ - for **Light** pcues </dd><dd> _Orange_ - for **Alternate** pcues and, </dd><dd> _Purple_ - for **Grouped** pcues.  </dd> <br><br> Clicking one of the button will enable/disable the display of its related pcue type. It will be greyed out if its off. There should remain at least one pcue type active. A button cannot be turned off if it's the only active pcue type left. This notice will show up if the only remaining active button is clicked: `At least one Pcue type must remain active. To remove the currently active Pcue type, first select one of the other Pcue types.` <br><br> In instances that a letter has no pcues available for a certain pcue type, its related pcue type button will be automatically greyed out and disabled. If a disabled button is click, this notice will pop up: `There are no available entries for the selected pcue type`. <br><br> For cases that the active pcue type is not available for the selected letter, this notice will be shown instead right after selecting the letter: `For the Active Pcue type (see Preferences) there re no Pcues for the selected letter.`|
+| |  **B-7**)<br> At the middle of the pcue string display and the alphabet at the bottom are the pcue types buttons. Each button's color corresponds to its related pcue type: <dl><dd> _Blue_ - for **Light** pcues </dd><dd> _Orange_ - for **Alternate** pcues and, </dd><dd> _Purple_ - for **Grouped** pcues.  </dd> <br><br> Clicking one of the button will enable/disable the display of its related pcue type. It will be greyed out if its off. There should remain at least one pcue type active. A button cannot be turned off if it's the only active pcue type left. This notice will show up if the only remaining active button is clicked: `At least one Pcue type must remain active. To remove the currently active Pcue type, first select one of the other Pcue types.` <br><br> In instances that a letter has no pcues available for a certain pcue type, its related pcue type button will be automatically greyed out and disabled. If a disabled button is click, this notice will pop up: `There are no available entries for the selected pcue type`. <br><br> For cases that the active pcue type is not available for the selected letter, this notice will be shown instead right after selecting the letter: `For the Active Pcue type (see Preferences) there re no Pcues for the selected letter.`|
 | |
 | | <a name="ptypeh"></a>  **Pcue Type Hot Keys**
-| |  **B-6**)<br> Keyboard Hot Keys, like the Pcue type buttons, activate/deactivate a pcue type display. These are the Hot Keys for each Pcue Type: <dl><dd> **`1`** - for **Light** pcues </dd><dd> **`2`** - for **Alternate** pcues and, </dd><dd> **`3`** - for **Grouped** pcues.  </dd> <br><br> These keys behave differently on each of the three successive press as follows: <dl><dd> **1st press** will turn it on and displays the section </dd><dd> **2nd press** will display the section only, and, </dd><dd> **3rd press** will turn it off and hides the section or show the appropriate notice if it's the only section currently active </dd> <br><br> 
+| |  **B-8**)<br> Keyboard Hot Keys, like the Pcue type buttons, activate/deactivate a pcue type display. These are the Hot Keys for each Pcue Type: <dl><dd> **`1`** - for **Light** pcues </dd><dd> **`2`** - for **Alternate** pcues and, </dd><dd> **`3`** - for **Grouped** pcues.  </dd> <br><br> These keys behave differently on each of the three successive press as follows: <dl><dd> **1st press** will turn it on and displays the section </dd><dd> **2nd press** will display the section only, and, </dd><dd> **3rd press** will turn it off and hides the section or show the appropriate notice if it's the only section currently active </dd>
+| |
+| | <a name=""></a>  **Stats Icon**
+| |  **B-9**)<br> The **Stats** icon is located at the top left corner of the **LS** page. It's active only when the `Instructor Mode` in **Preferences** is also active/selected. <br><br> The **Stats** grid will show up once the icon is click with the current stats data summary at the top center of the page in this format: `XX letters -- YY Pcues (_Letter-Sound Values_)` where **`XX`** is for the number of letters with available pcues and **`YY`** is for the total number of pcues for the stated number of letters. The stats grid also has two (**2**) tables and each table contains five column with different color each. A legend for each color is also available at the top just below the summary with the following informations: <br><br><dl><dd> **Black** column - Letter (_**a** to **m** on the first table & **n** to **z** on the second table_) </dd><dd> **Gray** column - Total Pcues </dd><dd> **Blue** column - Single Letter Simple Pcues (Light pcues) </dd><dd> **Orange** column - Single Letter Alternate Pcues, and, </dd><dd> **Purple** column - Combined/Blended Pcues </dd><br><br> All cells in the stats grid, including the letters, are clickable except for those with zero values in it. Once a cell is clicked, it's related pcue data will be loaded. 
+
+<br><br> 
 
 <br>
 <br>
@@ -155,7 +171,7 @@ IF/FF | <a name="B">  C. Other General WS & LS Features | Picture Ref. | Related
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="B"></a>  B. WS in Stewards Menu | Picture Ref. | Related Issue #
+IF/FF | <a name="B"></a>  D. WS in Stewards Menu | Picture Ref. | Related Issue #
 ------------ | ------------- | ----- |  -------------
 | | 
 | | **Steward WS Page**
@@ -178,7 +194,7 @@ IF/FF | <a name="B"></a>  B. WS in Stewards Menu | Picture Ref. | Related Issue 
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="C"></a>  C. WS Assignments in Student/Classroom App Page | Picture Ref. | Related Issue #
+IF/FF | <a name="C"></a>  E. WS Assignments in Student/Classroom App Page | Picture Ref. | Related Issue #
 ------------ | ------------- | ----- |  -------------
 | |
 | |  <a name="SCAP"></a> **Student/Class App Page**
@@ -207,7 +223,7 @@ IF/FF | <a name="C"></a>  C. WS Assignments in Student/Classroom App Page | Pict
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="D"></a>  D. ML Lite | Picture Ref. | Related Issue #
+IF/FF | <a name="D"></a>  F. ML Lite | Picture Ref. | Related Issue #
 ------------ | ------------- | ----- |  -------------
 | |
 | | <a name="access"></a>  **ML Lite Access** 
