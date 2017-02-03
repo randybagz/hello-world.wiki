@@ -223,31 +223,37 @@ Clicking the **`Preferences`** button located at the upper left corner of the **
 ----- |  -------------
 | 
 |<a name="Feature"></a> **Feature Updates**
-| Set Letter Mode Sound Button to On by Default in PWS |[#1936](https://github.com/LearningStewards/ML/issues/1936)
-| Indicate Incorrect Patterns in Letter Box |[#1895](https://github.com/LearningStewards/ML/issues/1895)
-| Show Hover Hints on All Items Under Preferences |[#1815](https://github.com/LearningStewards/ML/issues/1815)
+| Implement Inter-Operations Between LS and WS|[#2266](https://github.com/LearningStewards/ML/issues/2266)
+| Display Current User And Allow Logout|[#2265](https://github.com/LearningStewards/ML/issues/2265)
+| Remove Preferences from PWS Landing Page|[#2259](https://github.com/LearningStewards/ML/issues/2259)
+| Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
+| Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
+| Support Hyphen And Space|[#2153](https://github.com/LearningStewards/ML/issues/2153)
+| Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
+| Indicate Incorrect Patterns in Letter Box|[#1895](https://github.com/LearningStewards/ML/issues/1895)(backlog)
+| Show Hover Hints on All Items Under Preferences|[#1815](https://github.com/LearningStewards/ML/issues/1815)
 | Create UI Buttons for Refreshing the Various Cache for Word Scope |[#1383](https://github.com/LearningStewards/ML/issues/1383)
 | Restructure WS Assignments to Separate The Assignment From Results |[#1361](https://github.com/LearningStewards/ML/issues/1361)
-| Add Letter Mode to Student Word Scope |[#1051](https://github.com/LearningStewards/ML/issues/1051)
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
 | 
 | <a name="Bugs"></a>  **Issues/Bugs**
-| Fix Newly Combined Letters Don't Blink |[#1926](https://github.com/LearningStewards/ML/issues/1926)
-| Refactor Word Scope |[#1925](https://github.com/LearningStewards/ML/issues/1925)
-| Investigate Transition From Regular WS to Letter Mode |[#1917](https://github.com/LearningStewards/ML/issues/1917)
-| Fix/Investigate Words Loaded In WS Through The URL Will Initially Open The Text Input Page |[#1908](https://github.com/LearningStewards/ML/issues/1908)
-| Fix Persistent Playing Of Sample Words Audio |[#1893](https://github.com/LearningStewards/ML/issues/1893)
-| Fix/Investigate The Use Of Homograph Words As Sample Word |[#1884](https://github.com/LearningStewards/ML/issues/1884)
-| Fix Missing Word Scope Sample On Combined Letters |[#1848](https://github.com/LearningStewards/ML/issues/1848)
+| Fix Console Error When Running WS|[#2262](https://github.com/LearningStewards/ML/issues/2262)
+| Investigate/Fix Incorrect Pcue Display of Sample Words|[#2249](https://github.com/LearningStewards/ML/issues/2249)
+| Fix/Investigate WS Bugs in TRA Org|[#2240](https://github.com/LearningStewards/ML/issues/2240)
+| Show Class Option In The Preferences Word Scope Source Options|[#2205](https://github.com/LearningStewards/ML/issues/2205)
+| Fix/Investigate Test Button Being Replaced By An Unlock Button In Regular ML App|[#2179](https://github.com/LearningStewards/ML/issues/2179)
+| Fix WS Missing Sample Words Audio in RCA Tablet|[#2137](https://github.com/LearningStewards/ML/issues/2137)
+| Pinpoint Bottlenecks in PWS|[#2092](https://github.com/LearningStewards/ML/issues/2092)
+| Investigate Broken Sound in iOS|[#1974](https://github.com/LearningStewards/ML/issues/1974)
 | Audio Doesn't Play On The First Few Clicks In WS When Using IOS Devices And RCA Tablet |[#1798](https://github.com/LearningStewards/ML/issues/1798)
 | Fix Pcue Issues in Word Scope |[#1792](https://github.com/LearningStewards/ML/issues/1792)
 | Investigate/Fix Primary Language Setting Does Not Save in iOS Devices |[#1762](https://github.com/LearningStewards/ML/issues/1762)
-| Investigate Audio Playback Delay in WS |[#1754](https://github.com/LearningStewards/ML/issues/1754)
 | Investigate Why PWS Full Screen is Not Working in Iphone 6+ |[#1752](https://github.com/LearningStewards/ML/issues/1752)
 | Fix Bug on Loading of Words in Student WS |[#1066](https://github.com/LearningStewards/ML/issues/1066)
 | Disable Right Click From Student Word Scope Segmentation View |[#1047](https://github.com/LearningStewards/ML/issues/1047)
 | Allow Support for Hyphens in Word Scope |[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
 | Fix Bug on Word Scope Display with Multi Word Sample |[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
+
 
 <br> <br>
 <br> <br>
@@ -256,10 +262,14 @@ Clicking the **`Preferences`** button located at the upper left corner of the **
  ----- |  -------------
 | 
 |<a name="Feature"></a> **Feature Updates**
+| Remove Auto-Trigger Full Screen On Pressing Run Button |[#2152](https://github.com/LearningStewards/ML/issues/2152)
+| Set Letter Mode Sound Button to On by Default in PWS |[#1936](https://github.com/LearningStewards/ML/issues/1936)
+| Indicate Incorrect Patterns in Letter Box |[#1895](https://github.com/LearningStewards/ML/issues/1895)
 | Preload WS Data in Background Processes |[#1892](https://github.com/LearningStewards/ML/issues/1892)
 | Optmize Speed Of Loading /pws Page After Hitting The VA Page `X` Button |[#1876](https://github.com/LearningStewards/ML/issues/1876)
 | Add Button From WS Screen to Immediately Start VA When Logged as Student |[#1874](https://github.com/LearningStewards/ML/issues/1874)
 | Allow Teachers to Save VA Settings for a Student |[#1843](https://github.com/LearningStewards/ML/issues/1843)
+| Show Hover Hints on All Items Under Preferences |[#1815](https://github.com/LearningStewards/ML/issues/1815)
 | Auto-Condition WS to Student ASW When User is a Lite Student |[#1799](https://github.com/LearningStewards/ML/issues/1799)
 | Implement Additional Logic With Lite WS Samples |[#1795](https://github.com/LearningStewards/ML/issues/1795)
 | Add WS Source Preference |[#1789](https://github.com/LearningStewards/ML/issues/1789)
@@ -339,6 +349,7 @@ Clicking the **`Preferences`** button located at the upper left corner of the **
 | Make Sure Only Group Patterns With The Same Spelling Are Red Underlined |[#1074](https://github.com/LearningStewards/ML/issues/1074)
 | Adjust Letter Mode Layout in 1024x768 Resolution|[#1073](https://github.com/LearningStewards/ML/issues/1073)
 | Background next word in Steward WS|[#1067](https://github.com/LearningStewards/ML/issues/1067)
+| Add Letter Mode to Student Word Scope |[#1051](https://github.com/LearningStewards/ML/issues/1051)
 | Compress Word Images Upon Upload |[#1040](https://github.com/LearningStewards/ML/issues/1040)
 | Request From Background Next Word Data in Word Scope |[#1039](https://github.com/LearningStewards/ML/issues/1039)
 | Allow The Tab Keyboard Key to Change Letter Focus And Cycle Through All Letter Boxes in Word Scope |[#1038](https://github.com/LearningStewards/ML/issues/1038)
@@ -391,12 +402,20 @@ Clicking the **`Preferences`** button located at the upper left corner of the **
 | Create spec for Word Scope |[#139](https://github.com/LearningStewards/ML/issues/139)
 | 
 | <a name="Bugs"></a>  **Issues/Bugs** 
+| Fix Newly Combined Letters Don't Blink |[#1926](https://github.com/LearningStewards/ML/issues/1926)
+| Refactor Word Scope |[#1925](https://github.com/LearningStewards/ML/issues/1925)
+| Investigate Transition From Regular WS to Letter Mode |[#1917](https://github.com/LearningStewards/ML/issues/1917)
+| Fix/Investigate Words Loaded In WS Through The URL Will Initially Open The Text Input Page |[#1908](https://github.com/LearningStewards/ML/issues/1908)
 | Fix Missing Combined ENG Audio |[#1894](https://github.com/LearningStewards/ML/issues/1894)
+| Fix Persistent Playing Of Sample Words Audio |[#1893](https://github.com/LearningStewards/ML/issues/1893)
+| Fix/Investigate The Use Of Homograph Words As Sample Word |[#1884](https://github.com/LearningStewards/ML/issues/1884)
 | Fix Bug on Loading PWS |[#1863](https://github.com/LearningStewards/ML/issues/1863)
 | Fix Inconsistency Of WS Sample Words Color When Logged As A Steward |[#1873](https://github.com/LearningStewards/ML/issues/1873)
+| Fix Missing Word Scope Sample On Combined Letters |[#1848](https://github.com/LearningStewards/ML/issues/1848)
 | Fix Persistent Loading Icon When Accessing /pws/ URL |[#1814](https://github.com/LearningStewards/ML/issues/1814)
 | Fix Displaced Red Line of Grouped Letters In IOS Devices |[#1797](https://github.com/LearningStewards/ML/issues/1797)
 | Fix Letter Box Vertical Jump |[#1775](https://github.com/LearningStewards/ML/issues/1775)
+| Investigate Audio Playback Delay in WS |[#1754](https://github.com/LearningStewards/ML/issues/1754)
 | Investigate if Getting WS to Full Screen Can Occupy the Entire Device's Screen Real Estate |[#1741](https://github.com/LearningStewards/ML/issues/1741)
 | Fix Bug On PWS Regular WS Where Switching On/Off the Chevron Arrow Also Affects The Locked Button |[#1737](https://github.com/LearningStewards/ML/issues/1737)
 | Fix Wrong Sound of Grouped Silent O And Rotated R In Letter Mode When Played Individually |[#1736](https://github.com/LearningStewards/ML/issues/1736)
