@@ -29,7 +29,7 @@ Currently, the following users consist a **Lite Group**:
 
 <br><br>
 
-|<a name="GTA"> ****Group or Tech Admin****|
+|<a name="GTA"> Group or Tech Admin|
 |------------ |
 |**Group** or **Tech Admin** manages a **ML Lite Group**.|
 ||
@@ -55,7 +55,7 @@ Currently, the following users consist a **Lite Group**:
 |**Teachers** can also manage students and/or classes.|
 ||
 |**I. <a name="AANLGT"> Adding A New Lite Group Teacher**|
-|A **Lite Group Teacher** may be added by a **Super Admin** or a**Tech Admin**. Refer <a href="#AANLGT2">**here**<a> for the procedure to follow in adding a new **Teacher** user.|
+|A **Lite Group Teacher** may be added by a **Super Admin** or a**Tech Admin**. Refer <a href="#AANLGT2">**here**<a> for the procedure to follow in adding a new **Teacher** user.<br><br>|
 ||
 |**<a name="MLAAT"> Lite App Access**|
 |To open the **Lite ML** app, input this **URL**: _https://mymagicladder.org/ml/guest_ in the browser's address bar. The **ML Lite** app login page will then be loaded. Click the **`Login with Google`** button. If the user have logged in to **Google** prior to accessing the **Lite ML** app, the **Word Scope** landing page of the app will be loaded directly. Otherwise, the user will then be redirected to the **Google** login page where the user will be required log to the **Teacher**'s **Google** account. Just provide the **Google** email add and it's password and the **Word Scope** landing page will be loaded afterwards. <br><br>Currently, the following are the available **Lite** app features for a **Teacher**: **Student**, **Classes**, **VA**, **WS**, **LS** & **List Generator**.<br><br>|
@@ -69,7 +69,7 @@ Currently, the following users consist a **Lite Group**:
 |<a name="LGS"> Lite Group Students|
 |------------ |
 |**<a name="AANLGS"> Adding A New Group Student**|
-|A **Lite Group Student** may also be added either by a **Super Admin** or a**Tech Admin**. Refer <a href="#AANLGS2">**here**<a> for the procedure to follow in adding a new **Teacher** user.|
+|A **Lite Group Student** may also be added either by a **Super Admin** or a**Tech Admin**. Refer <a href="#AANLGS2">**here**<a> for the procedure to follow in adding a new **Teacher** user.<br><br>|
 ||
 |**<a name="MLAAS"> ML Lite App Access**|
 |To open the **Lite ML** app, input this **URL**: _https://mymagicladder.org/ml/guest_ in the browser's address bar. The **ML Lite** app login page will then be loaded. Click the **`Login with Google`** button. If the user have logged in to **Google** prior to accessing the **Lite ML** app, the **Word Scope** landing page of the app will be loaded directly. Otherwise, the user will then be redirected to the **Google** login page where the user will be required log to the **Student**'s **Google** account. Just provide the **Google** email add and it's password and the **Word Scope** landing page will be loaded afterwards. <br><br>Currently, the following are the available **Lite** app features for a **Student**: **VA**, **WS** & **LS**.<br><br>|
