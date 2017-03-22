@@ -63,8 +63,8 @@
 - [ ] **Future Feature** (_**FF**_) - designates rule is part of a non-implemented possible future feature. <br><br>
 
 ### General Functions
-IF/FF | <a name="A">  A. Word Scope (_WS_) General Functions | Related Issue #
------------- | ------------- | ----- 
+IF/FF | <a name="A">  A. Word Scope (_WS_) General Functions
+------------ | -------------
 | |
 | | These are the common functions applicable for all **WS** exercises. <br><br> (_Features & functions specific for <a href="#B">**Stewards**</a>, <a href="#C">**Student Assignments**</a> and <a href="#D">**ML Lite**</a> will be addressed in details separately._)<br><br>
 | |
@@ -102,8 +102,8 @@ IF/FF | <a name="A">  A. Word Scope (_WS_) General Functions | Related Issue #
 <br><br>
 <br><br>
 
-IF/FF | <a name="B">  B. Letter Scope (_LS_) General Functions | Related Issue #
------------- | ------------- | ----- 
+IF/FF | <a name="B">  B. Letter Scope (_LS_) General Functions
+------------ | -------------
 | |
 | | These are the common functions of **LS**. <br><br> (_Features & functions specific to a type of **ML** app user will be addressed in details separately._)<br><br>
 | |
@@ -137,8 +137,8 @@ IF/FF | <a name="B">  B. Letter Scope (_LS_) General Functions | Related Issue #
 <br><br> 
 <br><br>
 
-IF/FF | <a name="B">  C. Other General WS & LS Features | Related Issue #
------------- | ------------- | -----
+IF/FF | <a name="B">  C. Other General WS & LS Features
+------------ | ------------- 
 | |
 | | Features below are both applicable to **WS** & **LS** except only if it's otherwise specified.<br><br>
 | |
@@ -172,8 +172,8 @@ IF/FF | <a name="B">  C. Other General WS & LS Features | Related Issue #
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="B"></a>  D. WS in Stewards Menu | Related Issue #
------------- | ------------- | ----- 
+IF/FF | <a name="B"></a>  D. WS in Stewards Menu
+------------ | -------------  
 | | 
 | | **Steward WS Page**
 | | **D-1**)<br> The landing page of **Stewards WS** is launched from the **Steward**'s menu (**`Stewards`** >> **`Word Scope`**). The following **WS** exercises are available here: **Regular WS**, **Word List Mode**, **Assignment Mode** (_only available when in a class_) & **Letter Scope**.<br><br>
@@ -195,8 +195,8 @@ IF/FF | <a name="B"></a>  D. WS in Stewards Menu | Related Issue #
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="C"></a>  E. WS Assignments in Student/Classroom App Page | Related Issue #
------------- | ------------- | -----
+IF/FF | <a name="C"></a>  E. WS Assignments in Student/Classroom App Page
+------------ | -------------
 | |
 | |  <a name="SCAP"></a> **Student/Class App Page**
 | | **E-1**)<br> The **Student WS Assignment** is launched in the **Students Menu** (**`Students`** >> **`Student App`**). This is accessible when the entire app is in **Regular** or **Stewards** mode. <br> <br> The **Class WS Assignment** is launched in the **Classroom Menu** (**`Classroom`** >> **`Class App`**). This is accessible when the entire app is in **Classroom** mode.<br><br>
@@ -221,8 +221,8 @@ IF/FF | <a name="C"></a>  E. WS Assignments in Student/Classroom App Page | Rela
 <br> <br>
 <br> <br>
 
-IF/FF | <a name="D"></a>  F. ML Lite | Related Issue #
------------- | ------------- | ----- 
+IF/FF | <a name="D"></a>  F. ML Lite
+------------ | -------------
 | |
 | | <a name="access"></a>  **ML Lite Access** 
 | | **F-1**)<br> This public-facing mini app can be accessed directly through this link:<br> https://mymagicladder.org/ml/word_scope_app or <br> https://mymagicladder.org/ml/pws/ {_provide the target word here_}. <br><br> Or through the ML Lite guest URL:<br> https://mymagicladder.org/ml/guest<br>
