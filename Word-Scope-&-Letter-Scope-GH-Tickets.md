@@ -15,6 +15,18 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
 | 
 |**LS**
+| Fix Overlapping Pcue String Boxes And Stats Values in LS|[#2803](https://github.com/LearningStewards/ML/issues/2803)
+| Fix/Investigate Oversized Stats Grid|[#2802](https://github.com/LearningStewards/ML/issues/2802)
+| Fix Overlapping Issue of The LS Stats Grid & Alphabet|[#2772](https://github.com/LearningStewards/ML/issues/2772)
+| Apply Defaults in Preferences Per User Type|[#2767](https://github.com/LearningStewards/ML/issues/2767)
+| Fix Preferences Reset Default Issues|[#2765](https://github.com/LearningStewards/ML/issues/2765)
+| Change Logic for Getting Supplemental Samples|[#2756](https://github.com/LearningStewards/ML/issues/2756)
+| Create Separate Hint HotSpots for Preferences|[#2752](https://github.com/LearningStewards/ML/issues/2752)
+| Replace Unlock Password for Autonomous User Prefs|[#2751](https://github.com/LearningStewards/ML/issues/2751)
+| Add Generic Source Levels for Autonomous Learners|[#2750](https://github.com/LearningStewards/ML/issues/2750)
+| Constrain Letter Patterns to the Selected Example Word Source|[#2738](https://github.com/LearningStewards/ML/issues/2738)
+
+
 | Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
 | Add Letter Scope Word Source Filters|[#2168](https://github.com/LearningStewards/ML/issues/2168)
 | Add Sound to Letter Mode|[#2159](https://github.com/LearningStewards/ML/issues/2159)
