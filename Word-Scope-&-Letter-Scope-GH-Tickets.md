@@ -6,6 +6,25 @@ A. Outstanding Updates/Issues/bugs | Issue #
 |**Feature Updates**
 | 
 |**Both**
+| Add Google Analytics Code|[#2873](https://github.com/LearningStewards/ML/issues/2873)
+| Apply Changes for Teacher and Lite Admin Accounts|[#2863](https://github.com/LearningStewards/ML/issues/2863)
+| Apply Defaults in Preferences Per User Type|[#2767](https://github.com/LearningStewards/ML/issues/2767)
+| Fix Preferences Reset Default Issues|[#2765](https://github.com/LearningStewards/ML/issues/2765)
+| Change Logic for Getting Supplemental Samples|[#2756](https://github.com/LearningStewards/ML/issues/2756)
+| Create Separate Hint HotSpots for Preferences|[#2752](https://github.com/LearningStewards/ML/issues/2752)
+| Replace Unlock Password for Autonomous User Prefs|[#2751](https://github.com/LearningStewards/ML/issues/2751)
+| Add Generic Source Levels for Autonomous Learners|[#2750](https://github.com/LearningStewards/ML/issues/2750
+| Change Autonomous User Default Word Source to Generic|[#2719](https://github.com/LearningStewards/ML/issues/2719)
+| Set the blink duration of the demo user to 60 seconds|[#2709](https://github.com/LearningStewards/ML/issues/2709)
+| Create APIs for WS and LS|[#2699](https://github.com/LearningStewards/ML/issues/2699)
+| Fix/Investigate Response Issue On LS & WS Exit/Return Buttons When Using Safari In Mac|[#2672](https://github.com/LearningStewards/ML/issues/2672)
+| Prioritize Shorter Words Over Longer Words|[#2657](https://github.com/LearningStewards/ML/issues/2657)
+| Investigate Bizarre Behavior with New Example Words|[#2619](https://github.com/LearningStewards/ML/issues/2619)
+| Create Demo Mode|[#2618](https://github.com/LearningStewards/ML/issues/2618)
+| Fix Preferences' Example Word Source Default On New User|[#2611](https://github.com/LearningStewards/ML/issues/2611)
+| Fix/Investigate Slow First Load of Sample Words|[#2610](https://github.com/LearningStewards/ML/issues/2610)
+| Turn Off Hint for Grayed Hint Button Switch|[#2603](https://github.com/LearningStewards/ML/issues/2603)
+| Add Hint Switch Button to the Preferences|[#2602](https://github.com/LearningStewards/ML/issues/2602)
 | 
 |**WS**
 | Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
@@ -15,16 +34,15 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
 | 
 |**LS**
+| Fix Stats Table Size Issue|[#2845](https://github.com/LearningStewards/ML/issues/2845)
+| Remove WS Link Icon When There's No Sample Word Shown|[#2842](https://github.com/LearningStewards/ML/issues/2842)
 | Fix Overlapping Pcue String Boxes And Stats Values in LS|[#2803](https://github.com/LearningStewards/ML/issues/2803)
 | Fix/Investigate Oversized Stats Grid|[#2802](https://github.com/LearningStewards/ML/issues/2802)
 | Fix Overlapping Issue of The LS Stats Grid & Alphabet|[#2772](https://github.com/LearningStewards/ML/issues/2772)
-| Apply Defaults in Preferences Per User Type|[#2767](https://github.com/LearningStewards/ML/issues/2767)
-| Fix Preferences Reset Default Issues|[#2765](https://github.com/LearningStewards/ML/issues/2765)
-| Change Logic for Getting Supplemental Samples|[#2756](https://github.com/LearningStewards/ML/issues/2756)
-| Create Separate Hint HotSpots for Preferences|[#2752](https://github.com/LearningStewards/ML/issues/2752)
-| Replace Unlock Password for Autonomous User Prefs|[#2751](https://github.com/LearningStewards/ML/issues/2751)
-| Add Generic Source Levels for Autonomous Learners|[#2750](https://github.com/LearningStewards/ML/issues/2750)
 | Constrain Letter Patterns to the Selected Example Word Source|[#2738](https://github.com/LearningStewards/ML/issues/2738)
+| Fix/Investigate Disappearing WordScope Link When Transferring Back To Letter/Sound Mode In LS|[#2701](https://github.com/LearningStewards/ML/issues/2701)
+| Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
+
 
 
 | Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
