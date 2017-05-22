@@ -25,6 +25,11 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Fix/Investigate Slow First Load of Sample Words|[#2610](https://github.com/LearningStewards/ML/issues/2610)
 | Turn Off Hint for Grayed Hint Button Switch|[#2603](https://github.com/LearningStewards/ML/issues/2603)
 | Add Hint Switch Button to the Preferences|[#2602](https://github.com/LearningStewards/ML/issues/2602)
+| Fix Word Scope and Letter Scope Issues|[#2564](https://github.com/LearningStewards/ML/issues/2564)
+| Change Labels in Preferences|[#2532](https://github.com/LearningStewards/ML/issues/2532)
+| Add Switch to Enable/Disable Hover Help Hints|[#2525](https://github.com/LearningStewards/ML/issues/2525)
+| Change All References From Sample to Example|[#2523](https://github.com/LearningStewards/ML/issues/2523)
+| Missing Sound Pattern's Audio|[#2454](https://github.com/LearningStewards/ML/issues/2454)
 | 
 |**WS**
 | Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
@@ -42,7 +47,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Constrain Letter Patterns to the Selected Example Word Source|[#2738](https://github.com/LearningStewards/ML/issues/2738)
 | Fix/Investigate Disappearing WordScope Link When Transferring Back To Letter/Sound Mode In LS|[#2701](https://github.com/LearningStewards/ML/issues/2701)
 | Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
-
+| Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
+| Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
 
 
 | Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
