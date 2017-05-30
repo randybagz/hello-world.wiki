@@ -39,11 +39,11 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
 | Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
 | Fix Missing Letter Scope Sample Words Audio In RCA Tablet|[#2113](https://github.com/LearningStewards/ML/issues/2113)(blocker)
-
 | 
 |**Issues/Bugs**
 | 
 |**Both**
+| Disable Selection Of Grayed Out Word Source Options|[#2920](https://github.com/LearningStewards/ML/issues/2920)
 | Fix Preferences Reset Default Issues|[#2765](https://github.com/LearningStewards/ML/issues/2765)
 | Fix/Investigate Response Issue On LS & WS Exit/Return Buttons When Using Safari In Mac|[#2672](https://github.com/LearningStewards/ML/issues/2672)
 | Investigate Bizarre Behavior with New Example Words|[#2619](https://github.com/LearningStewards/ML/issues/2619)
@@ -66,27 +66,13 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 |**Feature Updates**
 | 
 |**Both**
-| 
-|**WS**
-| 
-|**WS**
-| Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
-| Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
 | Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
+| Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
+| 
+|**WS**
+| Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
 | Support Hyphen And Space|[#2153](https://github.com/LearningStewards/ML/issues/2153)
 | Remove Auto-Trigger Full Screen On Pressing Run Button|[#2152](https://github.com/LearningStewards/ML/issues/2152)
-| Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
-
-| Add Letter Scope Word Source Filters|[#2168](https://github.com/LearningStewards/ML/issues/2168)
-| Add Sound to Letter Mode|[#2159](https://github.com/LearningStewards/ML/issues/2159)
-| Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
-| Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
-| Adjust X Button's Size To Be The Same As The Menu|[#2150](https://github.com/LearningStewards/ML/issues/2150)
-| Change Letter Scope Hot Key Behavior|[#2149](https://github.com/LearningStewards/ML/issues/2149)
-| Change Bottom Right Chevron to Menu Item|[#2148](https://github.com/LearningStewards/ML/issues/2148)
-| Transfer Letter Sound Button to Menu|[#2143](https://github.com/LearningStewards/ML/issues/2143)
-| Add Hot Key Shortcuts to Letter Pattern Sections|[#2139](https://github.com/LearningStewards/ML/issues/2139)
-| Create Letter Scope Preferences|[#2131](https://github.com/LearningStewards/ML/issues/2131)
 | Create Teacher Feedback Menu Item|[#2115](https://github.com/LearningStewards/ML/issues/2115)
 | Create Back to WS Button When in Dashboard Coming From WS Menu -> Manage|[#2114](https://github.com/LearningStewards/ML/issues/2114)
 | WS Button in Dashboard Should Restore Previous Word State|[#2111](https://github.com/LearningStewards/ML/issues/2111)
@@ -103,9 +89,23 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Create UI Buttons for Refreshing the Various Cache for Word Scope |[#1383](https://github.com/LearningStewards/ML/issues/1383)
 | Restructure WS Assignments to Separate The Assignment From Results |[#1361](https://github.com/LearningStewards/ML/issues/1361)
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
-
-| Fix/Investigate Unclickable End Portion Of The Last Item In The LS Pcue String|[#2147](https://github.com/LearningStewards/ML/issues/2147)
-| Fix Color of Letter Pattern Sections|[#2140](https://github.com/LearningStewards/ML/issues/2140)
+| 
+|**LS**
+| Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
+| Add Letter Scope Word Source Filters|[#2168](https://github.com/LearningStewards/ML/issues/2168)
+| Add Sound to Letter Mode|[#2159](https://github.com/LearningStewards/ML/issues/2159)
+| Adjust X Button's Size To Be The Same As The Menu|[#2150](https://github.com/LearningStewards/ML/issues/2150)
+| Change Letter Scope Hot Key Behavior|[#2149](https://github.com/LearningStewards/ML/issues/2149)
+| Change Bottom Right Chevron to Menu Item|[#2148](https://github.com/LearningStewards/ML/issues/2148)
+| Transfer Letter Sound Button to Menu|[#2143](https://github.com/LearningStewards/ML/issues/2143)
+| Add Hot Key Shortcuts to Letter Pattern Sections|[#2139](https://github.com/LearningStewards/ML/issues/2139)
+| Create Letter Scope Preferences|[#2131](https://github.com/LearningStewards/ML/issues/2131)
+| 
+|**Issues/Bugs**
+| 
+|**Both**
+| 
+|**WS**
 | Fix Fatal Error When Accessing PWS Page|[#2138](https://github.com/LearningStewards/ML/issues/2138)
 | Fix WS Missing Sample Words Audio in RCA Tablet|[#2137](https://github.com/LearningStewards/ML/issues/2137)
 | Fix Persistent Loading Icon In WS Assignments Sample Words Area|[#2093](https://github.com/LearningStewards/ML/issues/2093)
@@ -116,6 +116,11 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Fix Missing Combined Letter's Audio|[#2044](https://github.com/LearningStewards/ML/issues/2044)
 | Fix/Investigate Console Error When Moving Between Segments|[#2042](https://github.com/LearningStewards/ML/issues/2042)
 | Fix Overlapping Sample Picture and `Full Screen` label in Letter Scope|[#2039](https://github.com/LearningStewards/ML/issues/2039)
+| Adjust WS Layout|[#2031](https://github.com/LearningStewards/ML/issues/2031)
+| Switch Layout That Shows Only The Text Box and Run Button When in Landscape And Soft Keyboard is Visible|[#2001](https://github.com/LearningStewards/ML/issues/2001)
+| Investigate Ability to Capture Soft-Keyboard Visibility Events|[#1989](https://github.com/LearningStewards/ML/issues/1989)
+| Change Animation for Segment Sound Out|[#1985](https://github.com/LearningStewards/ML/issues/1985)
+| Remove Sample Words That Are From Deleted Lists|[#1981](https://github.com/LearningStewards/ML/issues/1981)
 | Investigate Broken Sound in iOS|[#1974](https://github.com/LearningStewards/ML/issues/1974)
 | Fix/Investigate Words Loaded In WS Through The URL Will Initially Open The Text Input Page |[#1908](https://github.com/LearningStewards/ML/issues/1908)
 | Audio Doesn't Play On The First Few Clicks In WS When Using IOS Devices And RCA Tablet |[#1798](https://github.com/LearningStewards/ML/issues/1798)
@@ -126,16 +131,13 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Disable Right Click From Student Word Scope Segmentation View |[#1047](https://github.com/LearningStewards/ML/issues/1047)
 | Allow Support for Hyphens in Word Scope |[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
 | Fix Bug on Word Scope Display with Multi Word Sample |[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
-
-
-
-| Adjust WS Layout|[#2031](https://github.com/LearningStewards/ML/issues/2031)
-| Switch Layout That Shows Only The Text Box and Run Button When in Landscape And Soft Keyboard is Visible|[#2001](https://github.com/LearningStewards/ML/issues/2001)
-| Investigate Ability to Capture Soft-Keyboard Visibility Events|[#1989](https://github.com/LearningStewards/ML/issues/1989)
-| Change Animation for Segment Sound Out|[#1985](https://github.com/LearningStewards/ML/issues/1985)
-| Remove Sample Words That Are From Deleted Lists|[#1981](https://github.com/LearningStewards/ML/issues/1981)
+| 
+|**LS**
+| Fix/Investigate Unclickable End Portion Of The Last Item In The LS Pcue String|[#2147](https://github.com/LearningStewards/ML/issues/2147)
+| Fix Color of Letter Pattern Sections|[#2140](https://github.com/LearningStewards/ML/issues/2140)
 | Change the Name of WS Letter Mode to Letter Scope|[#1980](https://github.com/LearningStewards/ML/issues/1980)
 | Rebuild Letter Mode Cache Everyday|[#1976](https://github.com/LearningStewards/ML/issues/1976)
+
 | Try Playing Audio First Before Displaying Sample Image in WS|[#1970](https://github.com/LearningStewards/ML/issues/1970)
 | Change Handling of Rotated Rs|[#1968](https://github.com/LearningStewards/ML/issues/1968)
 | Clean-up WS Cache Values From Settings Table and From Code References|[#1959](https://github.com/LearningStewards/ML/issues/1959)
