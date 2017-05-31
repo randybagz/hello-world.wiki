@@ -15,7 +15,7 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Add Generic Source Levels for Autonomous Learners|[#2750](https://github.com/LearningStewards/ML/issues/2750)
 | Change Autonomous User Default Word Source to Generic|[#2719](https://github.com/LearningStewards/ML/issues/2719)
 | Set the blink duration of the demo user to 60 seconds|[#2709](https://github.com/LearningStewards/ML/issues/2709)
-| Create APIs for WS and LS|[#2699](https://github.com/LearningStewards/ML/issues/2699)
+| Create APIs for WS and LS|[#2699](https://github.com/LearningStewards/ML/issues/2699) (backlog)
 | Prioritize Shorter Words Over Longer Words|[#2657](https://github.com/LearningStewards/ML/issues/2657)
 | Create Demo Mode|[#2618](https://github.com/LearningStewards/ML/issues/2618)
 | Turn Off Hint for Grayed Hint Button Switch|[#2603](https://github.com/LearningStewards/ML/issues/2603)
@@ -25,6 +25,26 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Change All References From Sample to Example|[#2523](https://github.com/LearningStewards/ML/issues/2523)
 | 
 |**WS**
+| Restore Name And Logout Feature In Students Landing Page|[#2878](https://github.com/LearningStewards/ML/issues/2878)
+| Remove Check Mark in Locked Start Pcued Mode|[#2834](https://github.com/LearningStewards/ML/issues/2834)
+| Apply Automatic Focusing On Selected Single Pcue Syllable On A Compound Words|[#2761](https://github.com/LearningStewards/ML/issues/2761)
+| Change Logic for Getting Supplemental Samples|[#2756](https://github.com/LearningStewards/ML/issues/2756)
+| Create Separate Hint HotSpots for Preferences|[#2752](https://github.com/LearningStewards/ML/issues/2752)
+| Hide Paypal Donate Portion Showing Up In WS Text Box|[#2717](https://github.com/LearningStewards/ML/issues/2717)
+| Prioritize Shorter Words Over Longer Words|[#2657](https://github.com/LearningStewards/ML/issues/2657)
+| Auto-Select Single Letter Segments|[#2626](https://github.com/LearningStewards/ML/issues/2626)
+| Provide Helpful Notice When Empty Word List Gets Selected In Steward WS|[#2616](https://github.com/LearningStewards/ML/issues/2616)
+| Add Generic Example Word Sources to WordScope|[#2600](https://github.com/LearningStewards/ML/issues/2600)
+| Make WS Reset Menu Item Clear Word from Landing Page|[#2569](https://github.com/LearningStewards/ML/issues/2569)
+| Separate Letter Box Hints for Solo and Grouped|[#2539](https://github.com/LearningStewards/ML/issues/2539)
+| Remove Segment Selection For a One-Syllable Word|[#2514](https://github.com/LearningStewards/ML/issues/2514)
+| Add Teacher Tools Link|[#2457](https://github.com/LearningStewards/ML/issues/2457)
+| Indicate Incorrect Patterns in Letter Box|[#1895](https://github.com/LearningStewards/ML/issues/1895) (backlog)
+| Create UI Buttons for Refreshing the Various Cache for Word Scope|[#1383](https://github.com/LearningStewards/ML/issues/1383) (backlog)
+| Restructure WS Assignments to Separate The Assignment From Results|[#1361](https://github.com/LearningStewards/ML/issues/1361) (backlog)
+| Disable Right Click From Student Word Scope Segmentation View|[#1047](https://github.com/LearningStewards/ML/issues/1047) (blocker)
+| Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope|[#1021](https://github.com/LearningStewards/ML/issues/1021) (backlog)
+| Allow Support for Hyphens in Word Scope|[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
 | 
 |**LS**
 | Modify Scaling of Alphabet in Letter Scope|[#2907](https://github.com/LearningStewards/ML/issues/2907)
@@ -40,6 +60,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
 | Fix Missing Letter Scope Sample Words Audio In RCA Tablet|[#2113](https://github.com/LearningStewards/ML/issues/2113)(blocker)
 | 
+| 
+| 
 |**Issues/Bugs**
 | 
 |**Both**
@@ -53,6 +75,29 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Missing Sound Pattern's Audio|[#2454](https://github.com/LearningStewards/ML/issues/2454)
 | 
 |**WS**
+| Fix WS Display Issues|[#2911](https://github.com/LearningStewards/ML/issues/2911) (backlog)
+| Fix WS Exit Button Bug|[#2881](https://github.com/LearningStewards/ML/issues/2881)
+| Fix issues on Demo Mode|[#2784](https://github.com/LearningStewards/ML/issues/2784)
+| Fix Bug On Translate Functionality In WordScope|[#2769](https://github.com/LearningStewards/ML/issues/2769)
+| Fix Example Words Not Loading On Initial Selection|[#2749](https://github.com/LearningStewards/ML/issues/2749)
+| Fix Audio Issue When Selecting Grouped Letters In A Single Segment|[#2703](https://github.com/LearningStewards/ML/issues/2703)
+| Fix/Investigate Loading Icon Issue When Opening Demo Page For The First Time|[#2702](https://github.com/LearningStewards/ML/issues/2702)
+| Fix Keyboard Arrow Button Functions Not Following Operation Context|[#2670](https://github.com/LearningStewards/ML/issues/2670)
+| Fix No Words Found Error in Safari|[#2617](https://github.com/LearningStewards/ML/issues/2617)
+| Fix Console Error in Students WS Assignment|[#2607](https://github.com/LearningStewards/ML/issues/2607)
+| Fix Bug Where Editing a Hint Does Not Reflect|[#2516](https://github.com/LearningStewards/ML/issues/2516)
+| Fix Scrolling Issue In The Stewards WS Word List Dropdown List|[#2434](https://github.com/LearningStewards/ML/issues/2434)
+| Fix Problem On The Words Audio Playing in WS|[#2397](https://github.com/LearningStewards/ML/issues/2397)
+| Fix/Investigate Test Button Being Replaced By An Unlock Button In Regular ML App|[#2179](https://github.com/LearningStewards/ML/issues/2179) (backlog)
+| Fix WS Missing Sample Words Audio in RCA Tablet|[#2137](https://github.com/LearningStewards/ML/issues/2137) (blocker)
+| Investigate Broken Sound in iOS|[#1974](https://github.com/LearningStewards/ML/issues/1974) (blocker)
+| Audio Doesn't Play On The First Few Clicks In WS In ML Apps When Using IOS Devices And RCA Tablet|[#1798](https://github.com/LearningStewards/ML/issues/1798) (blocker)
+| Fix Pcue Issues in Word Scope|[#1792](https://github.com/LearningStewards/ML/issues/1792)
+| Investigate/Fix Primary Language Setting Does Not Save in iOS Devices|[#1762](https://github.com/LearningStewards/ML/issues/1762) (blocker)
+| Investigate Why PWS Full Screen is Not Working in Iphone 6+|[#1752](https://github.com/LearningStewards/ML/issues/1752) (blocker)
+| Fix/Investigate Issue on Audio of Some K-List Words With Duplicate Entry in Word Manager Not Playing When Audio Button is Clicked|[#1637](https://github.com/LearningStewards/ML/issues/1637)
+| Fix Bug on Loading of Words in Student WS|[#1066](https://github.com/LearningStewards/ML/issues/1066) (backlog)
+| Fix Bug on Word Scope Display with Multi Word Sample|[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
 | 
 |**LS**
 
@@ -104,6 +149,7 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 |**Issues/Bugs**
 | 
 |**Both**
+| Investigate Example Words Logic For Prioritizing Words|[#2620](https://github.com/LearningStewards/ML/issues/2620)
 | 
 |**WS**
 | Fix Fatal Error When Accessing PWS Page|[#2138](https://github.com/LearningStewards/ML/issues/2138)
