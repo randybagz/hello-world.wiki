@@ -111,10 +111,26 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 |**Feature Updates**
 | 
 |**Both**
+| Open Blink Duration Preferences to All Users|[#2414](https://github.com/LearningStewards/ML/issues/2414)
+| Abort Cache Update On Connection Error|[#2364](https://github.com/LearningStewards/ML/issues/2364)
+| Reverse Default State of LS-WS Interoperation Buttons|[#2293](https://github.com/LearningStewards/ML/issues/2293)
 | Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
 | Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
 | 
 |**WS**
+| Add Teacher Tools Link|[#2457](https://github.com/LearningStewards/ML/issues/2457)
+| Change Page Title in Landing Page|[#2456](https://github.com/LearningStewards/ML/issues/2456)
+| Replace Logout Dialog in Landing Page|[#2443](https://github.com/LearningStewards/ML/issues/2443)
+| Use Standard HTML Characters for Triangles in WS|[#2396](https://github.com/LearningStewards/ML/issues/2396)
+| Apply Changes to WS Landing Page And WS Close Button|[#2360](https://github.com/LearningStewards/ML/issues/2360)
+| Remove Letter Sound Button in Preferences|[#2350](https://github.com/LearningStewards/ML/issues/2350)
+| Add Close Button to WS|[#2349](https://github.com/LearningStewards/ML/issues/2349)
+| Reflect Orange Coloring to Letter Boxes|[#2340](https://github.com/LearningStewards/ML/issues/2340)
+| Change/Add Icons in Landing Page|[#2318](https://github.com/LearningStewards/ML/issues/2318)
+| Temporarily Remove LetterScope Link From WS Assignment|[#2278](https://github.com/LearningStewards/ML/issues/2278)
+| Implement Inter-Operations Between LS and WS|[#2266](https://github.com/LearningStewards/ML/issues/2266)
+| Display Current User And Allow Logout|[#2265](https://github.com/LearningStewards/ML/issues/2265)
+| Remove Preferences from PWS Landing Page|[#2259](https://github.com/LearningStewards/ML/issues/2259)
 | Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
 | Support Hyphen And Space|[#2153](https://github.com/LearningStewards/ML/issues/2153)
 | Remove Auto-Trigger Full Screen On Pressing Run Button|[#2152](https://github.com/LearningStewards/ML/issues/2152)
@@ -150,8 +166,20 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | 
 |**Both**
 | Investigate Example Words Logic For Prioritizing Words|[#2620](https://github.com/LearningStewards/ML/issues/2620)
+| Fix/Investigate LS Link Not Working On Bold Pcues|[#2362](https://github.com/LearningStewards/ML/issues/2362)
+| Investigate Layout Fix for Safari|[#2300](https://github.com/LearningStewards/ML/issues/2300)
 | 
 |**WS**
+| Fix WS Audio Error|[#2418](https://github.com/LearningStewards/ML/issues/2418)
+| Fix Non Application Of Rotated R In WS Assignments|[#2391](https://github.com/LearningStewards/ML/issues/2391)
+| Fix Wrong Test Button In Safari Using An Ipad|[#2369](https://github.com/LearningStewards/ML/issues/2369)
+| Fix/Investigate Pre-selection Of A Triangle Button In Segmentation|[#2363](https://github.com/LearningStewards/ML/issues/2363)
+| Investigate/Fix Differences In Grouped Letters Pattern Between WS & LS|[#2356](https://github.com/LearningStewards/ML/issues/2356)
+| Fix Console Error When Loading The Word Length In WS|[#2355](https://github.com/LearningStewards/ML/issues/2355)
+| Fix Sound Patterns Missing Audio|[#2337](https://github.com/LearningStewards/ML/issues/2337)
+| Fix Erroneous Sound Patterns In WS on Some Words|[#2323](https://github.com/LearningStewards/ML/issues/2262)
+| Fix Console Error When Running WS|[#2262](https://github.com/LearningStewards/ML/issues/2262)
+| Investigate/Fix Incorrect Pcue Display of Sample Words|[#2249](https://github.com/LearningStewards/ML/issues/2249)
 | Fix Fatal Error When Accessing PWS Page|[#2138](https://github.com/LearningStewards/ML/issues/2138)
 | Fix WS Missing Sample Words Audio in RCA Tablet|[#2137](https://github.com/LearningStewards/ML/issues/2137)
 | Fix Persistent Loading Icon In WS Assignments Sample Words Area|[#2093](https://github.com/LearningStewards/ML/issues/2093)
@@ -183,7 +211,9 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Fix Color of Letter Pattern Sections|[#2140](https://github.com/LearningStewards/ML/issues/2140)
 | Change the Name of WS Letter Mode to Letter Scope|[#1980](https://github.com/LearningStewards/ML/issues/1980)
 | Rebuild Letter Mode Cache Everyday|[#1976](https://github.com/LearningStewards/ML/issues/1976)
-
+||
+||
+||
 | Try Playing Audio First Before Displaying Sample Image in WS|[#1970](https://github.com/LearningStewards/ML/issues/1970)
 | Change Handling of Rotated Rs|[#1968](https://github.com/LearningStewards/ML/issues/1968)
 | Clean-up WS Cache Values From Settings Table and From Code References|[#1959](https://github.com/LearningStewards/ML/issues/1959)
