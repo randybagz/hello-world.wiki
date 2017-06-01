@@ -58,7 +58,7 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Fix/Investigate Disappearing WordScope Link When Transferring Back To Letter/Sound Mode In LS|[#2701](https://github.com/LearningStewards/ML/issues/2701)
 | Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
 | Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
-| Fix Missing Letter Scope Sample Words Audio In RCA Tablet|[#2113](https://github.com/LearningStewards/ML/issues/2113)(blocker)
+| Fix Missing Letter Scope Sample Words Audio In RCA Tablet|[#2113](https://github.com/LearningStewards/ML/issues/2113) (blocker)
 | 
 | 
 | 
@@ -89,7 +89,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Fix Scrolling Issue In The Stewards WS Word List Dropdown List|[#2434](https://github.com/LearningStewards/ML/issues/2434)
 | Fix Problem On The Words Audio Playing in WS|[#2397](https://github.com/LearningStewards/ML/issues/2397)
 | Fix/Investigate Test Button Being Replaced By An Unlock Button In Regular ML App|[#2179](https://github.com/LearningStewards/ML/issues/2179) (backlog)
-| Fix WS Missing Sample Words Audio in RCA Tablet|[#2137](https://github.com/LearningStewards/ML/issues/2137) (blocker)
+| Fix WS Missing Sample Words Audio in RCA Tablet|[#2137](https://github.com/LearningStewards/ML/issues/2137)
+ (blocker)
 | Investigate Broken Sound in iOS|[#1974](https://github.com/LearningStewards/ML/issues/1974) (blocker)
 | Audio Doesn't Play On The First Few Clicks In WS In ML Apps When Using IOS Devices And RCA Tablet|[#1798](https://github.com/LearningStewards/ML/issues/1798) (blocker)
 | Fix Pcue Issues in Word Scope|[#1792](https://github.com/LearningStewards/ML/issues/1792)
@@ -131,6 +132,7 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Implement Inter-Operations Between LS and WS|[#2266](https://github.com/LearningStewards/ML/issues/2266)
 | Display Current User And Allow Logout|[#2265](https://github.com/LearningStewards/ML/issues/2265)
 | Remove Preferences from PWS Landing Page|[#2259](https://github.com/LearningStewards/ML/issues/2259)
+| Show Class Option In The Preferences Word Scope Source Options|[#2205](https://github.com/LearningStewards/ML/issues/2205)
 | Optimize WS By Saving Translate Word Translation Saved Statically|[#2160](https://github.com/LearningStewards/ML/issues/2160)
 | Support Hyphen And Space|[#2153](https://github.com/LearningStewards/ML/issues/2153)
 | Remove Auto-Trigger Full Screen On Pressing Run Button|[#2152](https://github.com/LearningStewards/ML/issues/2152)
@@ -152,6 +154,19 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
 | 
 |**LS**
+| Map Keypad 1, 2 and 3 Character Codes to Also Respond As Hot Keys in LS|[#2446](https://github.com/LearningStewards/ML/issues/2446)
+| Display Samples Instantly as Each Pattern Is Traversed for a Letter|[#2390](https://github.com/LearningStewards/ML/issues/2390)
+| Rename PCUEs Category Names|[#2382](https://github.com/LearningStewards/ML/issues/2382)
+| Make Sample Word in LS Clickable|[#2351](https://github.com/LearningStewards/ML/issues/2351)
+| Dismiss Notice When Clicking Anywhere on the Screen|[#2248](https://github.com/LearningStewards/ML/issues/2248)
+| Enable Alphabet Even in Sound to Letter Mode|[#2239](https://github.com/LearningStewards/ML/issues/2239)
+| Implement Changes for LS|[#2231](https://github.com/LearningStewards/ML/issues/2231)
+| Add Letter Scope in Menu|[#2217](https://github.com/LearningStewards/ML/issues/2217)
+| Create Legend for Letter Scope Stats|[#2211](https://github.com/LearningStewards/ML/issues/2211)
+| Make Numbers in Stats Clickable|[#2210](https://github.com/LearningStewards/ML/issues/2210)
+| Create Pcue Type Buttons Reflective of Current Settings|[#2201](https://github.com/LearningStewards/ML/issues/2201)
+| Apply Letter Scope Aesthetic Changes|[#2198](https://github.com/LearningStewards/ML/issues/2198)
+| Add Stats Screen for Letter Scope|[#2185](https://github.com/LearningStewards/ML/issues/2185)
 | Display Helpful Message When There Are No Pcues For A Letter|[#2171](https://github.com/LearningStewards/ML/issues/2171)
 | Add Letter Scope Word Source Filters|[#2168](https://github.com/LearningStewards/ML/issues/2168)
 | Add Sound to Letter Mode|[#2159](https://github.com/LearningStewards/ML/issues/2159)
@@ -168,6 +183,7 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Investigate Example Words Logic For Prioritizing Words|[#2620](https://github.com/LearningStewards/ML/issues/2620)
 | Fix/Investigate LS Link Not Working On Bold Pcues|[#2362](https://github.com/LearningStewards/ML/issues/2362)
 | Investigate Layout Fix for Safari|[#2300](https://github.com/LearningStewards/ML/issues/2300)
+| Fix/Investigate WS Bugs in TRA Org|[#2240](https://github.com/LearningStewards/ML/issues/2240)
 | 
 |**WS**
 | Fix WS Audio Error|[#2418](https://github.com/LearningStewards/ML/issues/2418)
@@ -207,6 +223,16 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Fix Bug on Word Scope Display with Multi Word Sample |[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
 | 
 |**LS**
+| Move the LS Notices Lower To Avoid Overlapping With The Sample Words|[#2450](https://github.com/LearningStewards/ML/issues/2450)
+| Fix LetterScope Issues On Sound To Letter Mode & Pcue Buttons|[#2424](https://github.com/LearningStewards/ML/issues/2424)
+| Fix LS Sequential Pcue Sound Playing Problem|[#2389](https://github.com/LearningStewards/ML/issues/2389)
+| Fix WS cache problem|[#2376](https://github.com/LearningStewards/ML/issues/2376)
+| Fix LS Display Doesnt Fit It's Current Mode Icon|[#2290](https://github.com/LearningStewards/ML/issues/2290)
+| Fix Overlapping Pcues and Notice In LS|[#2258](https://github.com/LearningStewards/ML/issues/2258)
+| Fix Missing Number of Pcues In the LS Stats|[#2255](https://github.com/LearningStewards/ML/issues/2255)
+| Fix Pcues Alignment|[#2228](https://github.com/LearningStewards/ML/issues/2228)
+| Fix Fatal Error When Refreshing Class LS Cache When There's No ASW|[#2190](https://github.com/LearningStewards/ML/issues/2190)
+| Fix Persistent Partially Loaded Word Samples Showing When Transferring Back To Letter Mode|[#2172](https://github.com/LearningStewards/ML/issues/2172)
 | Fix/Investigate Unclickable End Portion Of The Last Item In The LS Pcue String|[#2147](https://github.com/LearningStewards/ML/issues/2147)
 | Fix Color of Letter Pattern Sections|[#2140](https://github.com/LearningStewards/ML/issues/2140)
 | Change the Name of WS Letter Mode to Letter Scope|[#1980](https://github.com/LearningStewards/ML/issues/1980)
