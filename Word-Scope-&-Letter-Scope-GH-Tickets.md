@@ -23,22 +23,21 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Change Labels in Preferences|[#2532](https://github.com/LearningStewards/ML/issues/2532)
 | Add Switch to Enable/Disable Hover Help Hints|[#2525](https://github.com/LearningStewards/ML/issues/2525)
 | Change All References From Sample to Example|[#2523](https://github.com/LearningStewards/ML/issues/2523)
+
+
 | 
 |**WS**
+| Replace window.close()|[#2996](https://github.com/LearningStewards/ML/issues/2996)
 | Restore Name And Logout Feature In Students Landing Page|[#2878](https://github.com/LearningStewards/ML/issues/2878)
 | Remove Check Mark in Locked Start Pcued Mode|[#2834](https://github.com/LearningStewards/ML/issues/2834)
 | Apply Automatic Focusing On Selected Single Pcue Syllable On A Compound Words|[#2761](https://github.com/LearningStewards/ML/issues/2761)
-| Change Logic for Getting Supplemental Samples|[#2756](https://github.com/LearningStewards/ML/issues/2756)
-| Create Separate Hint HotSpots for Preferences|[#2752](https://github.com/LearningStewards/ML/issues/2752)
 | Hide Paypal Donate Portion Showing Up In WS Text Box|[#2717](https://github.com/LearningStewards/ML/issues/2717)
-| Prioritize Shorter Words Over Longer Words|[#2657](https://github.com/LearningStewards/ML/issues/2657)
 | Auto-Select Single Letter Segments|[#2626](https://github.com/LearningStewards/ML/issues/2626)
 | Provide Helpful Notice When Empty Word List Gets Selected In Steward WS|[#2616](https://github.com/LearningStewards/ML/issues/2616)
 | Add Generic Example Word Sources to WordScope|[#2600](https://github.com/LearningStewards/ML/issues/2600)
 | Make WS Reset Menu Item Clear Word from Landing Page|[#2569](https://github.com/LearningStewards/ML/issues/2569)
 | Separate Letter Box Hints for Solo and Grouped|[#2539](https://github.com/LearningStewards/ML/issues/2539)
 | Remove Segment Selection For a One-Syllable Word|[#2514](https://github.com/LearningStewards/ML/issues/2514)
-| Add Teacher Tools Link|[#2457](https://github.com/LearningStewards/ML/issues/2457)
 | Indicate Incorrect Patterns in Letter Box|[#1895](https://github.com/LearningStewards/ML/issues/1895) (backlog)
 | Create UI Buttons for Refreshing the Various Cache for Word Scope|[#1383](https://github.com/LearningStewards/ML/issues/1383) (backlog)
 | Restructure WS Assignments to Separate The Assignment From Results|[#1361](https://github.com/LearningStewards/ML/issues/1361) (backlog)
@@ -47,24 +46,25 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Allow Support for Hyphens in Word Scope|[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
 | 
 |**LS**
+| Provide Path Back to Source When in Sound to Letter Mode|[#2938](https://github.com/LearningStewards/ML/issues/2938)
+| Apply More Changes to LetterScope Preferences|[#2921](https://github.com/LearningStewards/ML/issues/2921)
 | Modify Scaling of Alphabet in Letter Scope|[#2907](https://github.com/LearningStewards/ML/issues/2907)
 | Change Some Defaults of LetterScope Preferences|[#2906](https://github.com/LearningStewards/ML/issues/2906)
-| Fix Stats Table Size Issue|[#2845](https://github.com/LearningStewards/ML/issues/2845)
 | Remove WS Link Icon When There's No Sample Word Shown|[#2842](https://github.com/LearningStewards/ML/issues/2842)
-| Fix Overlapping Pcue String Boxes And Stats Values in LS|[#2803](https://github.com/LearningStewards/ML/issues/2803)
-| Fix/Investigate Oversized Stats Grid|[#2802](https://github.com/LearningStewards/ML/issues/2802)
-| Fix Overlapping Issue of The LS Stats Grid & Alphabet|[#2772](https://github.com/LearningStewards/ML/issues/2772)
 | Constrain Letter Patterns to the Selected Example Word Source|[#2738](https://github.com/LearningStewards/ML/issues/2738)
-| Fix/Investigate Disappearing WordScope Link When Transferring Back To Letter/Sound Mode In LS|[#2701](https://github.com/LearningStewards/ML/issues/2701)
 | Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
 | Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
-| Fix Missing Letter Scope Sample Words Audio In RCA Tablet|[#2113](https://github.com/LearningStewards/ML/issues/2113) (blocker)
+
+
 | 
 | 
 | 
 |**Issues/Bugs**
 | 
 |**Both**
+| Fix Bug In Class ASW|[#3001](https://github.com/LearningStewards/ML/issues/3001)
+| Fix Various LS & WS Bugs|[#2960](https://github.com/LearningStewards/ML/issues/2960)
+| Fix Demo Mode issues|[#2948](https://github.com/LearningStewards/ML/issues/2948)
 | Disable Selection Of Grayed Out Word Source Options|[#2920](https://github.com/LearningStewards/ML/issues/2920)
 | Fix Preferences Reset Default Issues|[#2765](https://github.com/LearningStewards/ML/issues/2765)
 | Fix/Investigate Response Issue On LS & WS Exit/Return Buttons When Using Safari In Mac|[#2672](https://github.com/LearningStewards/ML/issues/2672)
@@ -75,6 +75,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Missing Sound Pattern's Audio|[#2454](https://github.com/LearningStewards/ML/issues/2454)
 | 
 |**WS**
+| Remove The `Hover Help Links For Homepage` Item In WS Preferences|[#2991](https://github.com/LearningStewards/ML/issues/2991)
+| Fix Bug On WS Return Button|[#2969](https://github.com/LearningStewards/ML/issues/2969)
 | Fix WS Display Issues|[#2911](https://github.com/LearningStewards/ML/issues/2911) (backlog)
 | Fix WS Exit Button Bug|[#2881](https://github.com/LearningStewards/ML/issues/2881)
 | Fix issues on Demo Mode|[#2784](https://github.com/LearningStewards/ML/issues/2784)
@@ -101,6 +103,12 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Fix Bug on Word Scope Display with Multi Word Sample|[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
 | 
 |**LS**
+| Fix Stats Table Size Issue|[#2845](https://github.com/LearningStewards/ML/issues/2845)
+| Fix Overlapping Pcue String Boxes And Stats Values in LS|[#2803](https://github.com/LearningStewards/ML/issues/2803)
+| Fix/Investigate Oversized Stats Grid|[#2802](https://github.com/LearningStewards/ML/issues/2802)
+| Fix Overlapping Issue of The LS Stats Grid & Alphabet|[#2772](https://github.com/LearningStewards/ML/issues/2772)
+| Fix/Investigate Disappearing WordScope Link When Transferring Back To Letter/Sound Mode In LS|[#2701](https://github.com/LearningStewards/ML/issues/2701)
+| Fix Missing Letter Scope Sample Words Audio In RCA Tablet|[#2113](https://github.com/LearningStewards/ML/issues/2113) (blocker)
 
 
 <br> <br>
