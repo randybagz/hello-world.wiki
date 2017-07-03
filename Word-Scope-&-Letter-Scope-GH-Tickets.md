@@ -23,8 +23,7 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Change Labels in Preferences|[#2532](https://github.com/LearningStewards/ML/issues/2532)
 | Add Switch to Enable/Disable Hover Help Hints|[#2525](https://github.com/LearningStewards/ML/issues/2525)
 | Change All References From Sample to Example|[#2523](https://github.com/LearningStewards/ML/issues/2523)
-
-
+| 
 | 
 |**WS**
 | Replace window.close()|[#2996](https://github.com/LearningStewards/ML/issues/2996)
@@ -44,7 +43,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Disable Right Click From Student Word Scope Segmentation View|[#1047](https://github.com/LearningStewards/ML/issues/1047) (blocker)
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope|[#1021](https://github.com/LearningStewards/ML/issues/1021) (backlog)
 | Allow Support for Hyphens in Word Scope|[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
-| 
+|
+|  
 |**LS**
 | Provide Path Back to Source When in Sound to Letter Mode|[#2938](https://github.com/LearningStewards/ML/issues/2938)
 | Apply More Changes to LetterScope Preferences|[#2921](https://github.com/LearningStewards/ML/issues/2921)
@@ -54,8 +54,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Constrain Letter Patterns to the Selected Example Word Source|[#2738](https://github.com/LearningStewards/ML/issues/2738)
 | Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
 | Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
-
-
+| 
+| 
 | 
 | 
 | 
