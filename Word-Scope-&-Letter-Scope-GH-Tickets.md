@@ -43,8 +43,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Disable Right Click From Student Word Scope Segmentation View|[#1047](https://github.com/LearningStewards/ML/issues/1047) (blocker)
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope|[#1021](https://github.com/LearningStewards/ML/issues/1021) (backlog)
 | Allow Support for Hyphens in Word Scope|[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
-|
-|  
+|| 
+||   
 |**LS**
 | Provide Path Back to Source When in Sound to Letter Mode|[#2938](https://github.com/LearningStewards/ML/issues/2938)
 | Apply More Changes to LetterScope Preferences|[#2921](https://github.com/LearningStewards/ML/issues/2921)
