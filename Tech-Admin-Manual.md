@@ -16,7 +16,7 @@
 - <a href="#Special"> Special Functions/Features </a>
   - <a href="#HKey"> Special Access Key to Modify Hints </a>
   - <a href="#SMode"> Steward Mode In Autonomous User's VA Preferences </a>
-  - <a href="#RAG"> Removing A Group From The User's Log </a>
+  - <a href="#MAG"> Masking A Group From The User's Log </a>
 
 <br><br><br><br>
 
@@ -96,7 +96,6 @@ This will enable the user to edit hints just like a **Super Admin**. When done e
 |------------ |
 |Items in the **VA Preferences** can be hidden by selecting the `Steward Mode` check box. This will take effect on the succeeding VA access. To view the **Preferences** items simply input the password: **`steward`** in the box provided then pressed the `Unlock` button next to it. <br><br>|
 
-|<a name="RAG"> Removing A Group From The User's Log|
+|<a name="MAG"> Masking A Group From The User's Log|
 |------------ |
 |Users in a Group or Sub-Group may be removed from Users Log list. Currently, this can be done by a **Super Admin** only. To do so, please see the following instruction: <br><br> <dl><dd> **1. First**, get the Groups ID to be excluded from the log. If you don't have it yet, it can be found in the **URL** of the said Group. <br> ![image](https://user-images.githubusercontent.com/17246900/30542655-cd1143d2-9cb2-11e7-9452-f56adf8e6eac.png) </dd><dd> **2. Next**, open the **Configuration** page and click the **`Edit`** button of `user_logs_masked_groups`. <br> ![image](https://user-images.githubusercontent.com/17246900/30542860-7e9e2bba-9cb3-11e7-8350-a829837e6106.png)  </dd><dd> **3. Then**, in the **Edit Configuration Details** page, input the **Group ID**/s in the **Value** field. Should there be more than one (1) Group IDs, separate each by a comma. <br> ![image](https://user-images.githubusercontent.com/17246900/30543082-59a9022a-9cb4-11e7-8c8e-f276ceb1a801.png) </dd><dd> **4. Lastly**, hit the `Submit` button to save the changes.</dd> <br><br>|
-
