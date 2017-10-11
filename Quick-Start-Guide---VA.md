@@ -1,15 +1,22 @@
-# VA Quick Start Guide <br> (for ML Lite Autonomous Student)
+# VA Quick Start Guide <br> (_for ML Lite Autonomous Student_)
 
 <br><br>
-## Opening the ML Lite Page:
+## Open the ML App:
 
-* In your browser, key in this at the web address box: _https://mymagicladder.org/ml/guest_. After pressing the `Enter` key, you will be required to log in to your gmail account if ever you have not done it yet, or else, the **ML Lite** home page will be loaded at once. <br>
-![image](https://cloud.githubusercontent.com/assets/17246900/19758463/c06fa186-9c5a-11e6-94e2-45782297ebc7.png)
+* For the **ML** app login procedure, please refer [here](https://github.com/LearningStewards/ML/wiki/Tech-Admin-Manual#MLAA).
 
-<br>
+<br><br>
+## VA Access:
 
-* Once the **ML Lite** home page is loaded, click the **`Word Scope`** menu to go directly to the **WS** landing page and start **VA** right away. You may also first select the **`Preferences`** menu to set desired filters for the **VA**. <br>
-![image](https://cloud.githubusercontent.com/assets/17246900/19758541/231b4286-9c5b-11e6-8407-d279f1f46b42.png)
+* **VA** can be accessed through the ![image](https://user-images.githubusercontent.com/17246900/31422382-c8c5d94e-ae7f-11e7-94c8-74df40f74f1e.png) **VA** icon located in the app **Homepage** or at the upper right hand corner of the **WS** landing page, or, through the **VA** menu in the **Homepage** and **WS** & **LS** dropdown menu under **`Modules`**.  
+
+<br><br>
+_**Homepage VA Menu and Icon**_ <br>
+![image](https://user-images.githubusercontent.com/17246900/31422643-ce870d60-ae81-11e7-998b-08757283d09e.png)
+
+<br><br>
+_**WS & LS Dropdown Menu**_ <br>
+![image](https://user-images.githubusercontent.com/17246900/31422806-e0f3e4fe-ae82-11e7-89a9-27bc82033122.png)
 
 <br><br>
 
