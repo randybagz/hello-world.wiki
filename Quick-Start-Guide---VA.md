@@ -1,4 +1,5 @@
-# VA Quick Start Guide <br> (_for ML Lite Autonomous Student_)
+# VA Quick Start Guide
+<br> (_**for ML Lite Autonomous Student**_)
 
 <br><br>
 ## Open the ML App:
@@ -16,14 +17,18 @@ _**Homepage VA Menu and Icon**_ <br>
 
 <br><br>
 _**WS & LS Dropdown Menu**_ <br>
-![image](https://user-images.githubusercontent.com/17246900/31422806-e0f3e4fe-ae82-11e7-89a9-27bc82033122.png)
+![image](https://user-images.githubusercontent.com/17246900/31479429-bcec4386-af49-11e7-8630-4d6c0ee90063.png)
 
 <br><br>
 
 ## The Preferences Page:
+**Preferences** is accessible in the **VA** menu.
+![image](https://user-images.githubusercontent.com/17246900/31479639-1e6d1e4a-af4b-11e7-9dc4-787248224c31.png)
+
+<br><br>
 
 ### The following can be set for VA in the Preferences page:
-![image](https://cloud.githubusercontent.com/assets/17246900/19795690/6e2cb920-9d10-11e6-8b13-536082672945.png)
+![image](https://user-images.githubusercontent.com/17246900/31479734-b98e3602-af4b-11e7-8b8f-a9054080ceec.png)
 
 <br><br>
 
@@ -36,54 +41,44 @@ _**WS & LS Dropdown Menu**_ <br>
 
 * **`Easy Sight Words`** <br>
 
-> if selected, will include **Grade 1** and **2** level words and will be run next to **`Words with Pics`**, if also selected in the **Preferences**. These words will be run in **Sight** mode, meaning, a word will be shown together with four word’s audio-options where you will be required to select which of these options is the correct one that’s same with the given word.
+> this will include **Grade 1** and **2** level words and will be run next to **`Words with Pics`**, if its also selected in the **Preferences**. These words will be run in **Sight** mode, meaning, a word will be shown together with four word’s audio-options where you will be required to select which of these options is the correct one.
 
 <br>
 
 * **`Medium Sight Words`** <br>
 
-> if selected, will include **Grade 3** and **4** level words and will be run next to **`Easy Sight Words`**, if also selected in the **Preferences**. These words will be run in **Sight** mode.
+> this is for **Grade 3** and **4** level words and will be run next to **`Easy Sight Words`**, if this is also selected in the **Preferences**. These words will be run in **Sight** mode.
 
 <br>
 
 * **`Hard Sight Words`** <br>
 
-> if selected, will include **Grade 5** and **6** level words and will be run next to **Medium Sight Words**, if also selected in the **Preferences**.  These words will be run in **Sight** mode.
+> this is for **Grade 5** and **6** level words and will be run next to **Medium Sight Words**, if this is also selected in the **Preferences**.  These words will be run in **Sight** mode.
 
 <br>
 
 * **`# of Letters`** <br>
 
-> if selected, this will filter the words based on its number of letters. A dropdown list with values between **3** to **7** is provided to set the minimum number of letters on words that will be run in **VA**.
+> this will filter the words based on its number of letters. A dropdown list with values between **3** to **7** is provided to set the minimum number of letters on words that will be run in **VA**.
 
 <br>
 
 * **`Vocabulary Assessment Timer`** <br>
 
-> in the box provided, you need to input the length of time in seconds to be used for the countdown timer.
-
-<br><br>
-
-## Opening the VA:
-
-* Just click the **`Save`** button when all desired filters were already set. Saving will automatically load the **WS** landing page. <br>
-<br>
-
-* In the **WS** landing page, **`Preferences`** button is also provided should you wish to change something on your **VA** filters. To eventually start **VA**, simply click the **`Vocabulary Assessment`** button. <br>
-![image](https://cloud.githubusercontent.com/assets/17246900/19795947/0b57ed80-9d13-11e6-8981-1cf2a5dd0a5a.png)
+> in the box provided, you need to input the length of time in _**seconds**_ to be used for the countdown timer.
 
 <br><br>
 
 ## Running the VA:
 
 ### **Oral Mode:**
-![image](https://cloud.githubusercontent.com/assets/17246900/19796001/9bc88960-9d13-11e6-93ce-65184d570d1e.png)
+![image](https://user-images.githubusercontent.com/17246900/31482246-2084db28-af5a-11e7-8c03-51f1f18b4036.png)
 
 
-* As mentioned, selecting the **`Words with Pics`** in the **Preferences** page will run **VA** in **Oral Mode** first. The four (**4**) options placed below the picture has a word at the middle, an `audio` and `check` buttons in each option box. <br>
+* By default, **Oral** mode will be run in **VA** initially unless changes in the **Preferences** are made. And as mentioned earlier, only **Word Lists** under **`Words with Pics`** in the **Preferences** run **VA** in **Oral Mode**. The four (**4**) options placed below the picture has a word at the middle, an **`audio`** and **`check`** buttons in each option box. <br>
 <br>
 
-* Upon loading of the **VA**, audios of the word options will be played from left to right and a countdown timer will appear right after that.  You may replay any of the word options audio by simply clicking its related `audio` button. Then click the `check` button of the option box of your chosen answer.<br>
+* Upon loading of the **VA**, audios of the word options will be played from left to right and a countdown timer will appear right after that.  You may replay any of the word options audio by simply clicking its related `audio` button. Then click the **`check`** button of the option box of your chosen answer.<br>
 <br>
 
 * The next word will be loaded once you selected an option or the countdown timer has reached zero (**0**). You may also skip a word for assessment or go back to previous words by simply clicking the provided left (_previous_) and right (_skip_) `arrow` buttons.<br>
@@ -93,7 +88,7 @@ _**WS & LS Dropdown Menu**_ <br>
 <br>
 
 ### **Sight Mode:**
-![image](https://cloud.githubusercontent.com/assets/17246900/19796081/47d0315e-9d14-11e6-805e-4ccd9c678e86.png)
+![image](https://user-images.githubusercontent.com/17246900/31482419-d508f85e-af5a-11e7-82b5-12904f0903f7.png)
 
 * When all **Kinder** words were assessed or the **`Words with Pics`** was filtered out from the **Preferences** page, **Sight** mode **VA**’s will be loaded.  <br>
 <br>
@@ -101,11 +96,11 @@ _**WS & LS Dropdown Menu**_ <br>
 * The procedure is partly the same with that on the **Oral** mode. Four (**4**) options to choose from are still provided below the word for assessment. The options audio will also be played first from left to right before the countdown timer starts. And the **`X`** button is provided to cancel the **VA** as needed. <br>
 <br>
 
-* But unlike the **Oral** mode, instead of a picture, a word will be displayed. And each option box will only have an `audio` and `check` buttons inside it, thus its now missing the options word in the middle. <br>
+* But unlike the **Oral** mode, instead of a picture, a word will be displayed. And each option box will only have an **`audio`** and **`check`** buttons inside it, thus its now missing the options word in the middle. <br>
 <br>
 
-* Also, when you have selected the wrong answer among the options or, the countdown timer reached zero (**0**) without selecting any option, a new page will be loaded instead of moving to the next word for assessment. Here, a dialogue will be played stating the proper enunciation of the word. `YES` and `NO` buttons are provided to signify if you did know the word (_YES_) or this is a new word for you (_NO_). A five (**5**) second countdown timer will appear after the dialogue and once it reached zero the new word for assessment will be loaded, if there’s any.
-![image](https://cloud.githubusercontent.com/assets/17246900/19796229/60931de0-9d15-11e6-9da9-eddcfc240f50.png)
+* Also, when you have selected the wrong answer among the options or, the countdown timer reached zero (**0**) without selecting any option, a new page will be loaded instead of moving to the next word for assessment. Here, a dialogue will be played stating the proper enunciation of the word. **`YES`** and **`NO`** buttons are provided to signify if you did know the word (_YES_) or this is a new word for you (_NO_). A five (**5**) second countdown timer will appear after the dialogue and once it reached zero the new word for assessment will be loaded, if there’s any.
+![image](https://user-images.githubusercontent.com/17246900/31484172-d5b061c8-af61-11e7-81a2-afd7d5fbc676.png)
 
 <br><br>
 
