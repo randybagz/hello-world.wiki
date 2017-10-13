@@ -1,47 +1,49 @@
 [Home](Home)
 
 ## Table of Contents:
+- <a href="#VAAcc"> VA Access </a>
+- <a href="#VAMod"> VA Modes </a>
+  - <a href="#OMod"> Oral Mode </a>
+  - <a href="#SMod"> Sight Mode </a>
+- <a href="#">  </a>
+- <a href="#">  </a>
 
-<a href="#Stewardless">**Stewardless VA**</a> <br>
-&nbsp;&nbsp;<a href="#lesstype"> **Stewardless VA types**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SlessVA"> **Sight Stewardless VA** </a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#SlessVAlevel"> **Sight Stewardless VA Levels** </a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#lvl1"> **Level 1**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#lvl2"> **Level 2**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#OlessVA"> **Oral Stewardless VA**</a> <br>
-&nbsp;&nbsp;<a href="#options"> **Stewardless VA Options**</a> <br>
-&nbsp;&nbsp;<a href="#timer"> **Countdown Timer**</a> <br>
-&nbsp;&nbsp;<a href="#skipredo"> **Skip/Redo Arrow Buttons**</a> <br>
-&nbsp;&nbsp;<a href="#X"> **The X Close Button**</a> <br>
-&nbsp;&nbsp;<a href="#lessaccess"> **Stewardless VA Access**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inregapp"> **In Regular ML Apps**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#vgless"> **VA Grid Stewardless Switch**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inlite"> **In ML Lite**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#liteusers"> **Various ML Lite Users**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#gadmin"> **Group Admin**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#teachr"> **Teacher**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#astudent"> **Assigned Student**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#astudent2"> **Autonomous Student**</a> <br><br>
-<a href="#list"> **Word Lists**</a> <br><br>
-<a href="#F">**Screenshots**</a> <br> 
+
+<a href="#">**VA Access**</a> <br>
+
 <br><br>
 <br><br>
 
-|<a name="Stewardless"></a>  **Stewardless VA**|
+|<a name="Stewardless"></a>  **I. VA Access**|
 |------------ |
-|<br><br> <a name="lesstype"></a>**Stewardless VA types** <br> There are also two (**2**) available types of **Stewardless VA**: **Sight** & **Oral** Modes. |
+|<br><br> <a name=""></a> **VA** can be accessed through the following: <br><br> <dl><dd> **A. App Homepage's VA icon in the Breadcrumbs and under Modules menu** <br> ![image](https://user-images.githubusercontent.com/17246900/31486677-cff4d4cc-af6a-11e7-9e3e-474511e5f17c.png) </dd><br><br><dd> **B. WS & LS dropdown menu** <br> ![image](https://user-images.githubusercontent.com/17246900/31488736-4bcdbec8-af71-11e7-9631-60abe2ce8802.png) </dd><br><br><dd> **C. VA icon in the WS Landing page (_for Student users only_)** ![image](https://user-images.githubusercontent.com/17246900/31489154-5d3ea77a-af72-11e7-8efb-edbed0f511a0.png) </dd> <br><br>  |
+
+<br><br>
+
+|<a name=""></a>  **II. VA Index**|
+|------------ |
+|<br><br> **VA Index** is available only for **Admins** and **Teachers**. Here, the user will see the list of **Word Lists** run in **VA** by **Students**. <br><br> For **Teacher**'s, finished and outstanding **VA**'s of all his **Students** will be shown. <br> <dl><dd>  ![image](https://user-images.githubusercontent.com/17246900/31533953-499fffa6-b027-11e7-8bb5-8a5a61099186.png) </dd> <br><br> For **Admins**, the list of taken **VA**'s will be shown per **Teacher**. To select the required **Teacher** an **Admin** may do a search through the **`Search teacher by email`** box or through the **Teacher** dropdown list. <br> <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31534068-d0da2b18-b027-11e7-80ed-d513506cc689.png) </dd><br><br><br><br> The following may be done in the **VA Index**: <br><br><dl><dd> **A.** ![image](https://user-images.githubusercontent.com/17246900/31534732-c116634c-b02a-11e7-985e-485551718679.png) <br> This will load the **VA Grid**. <br> More on it here. <br><br></dd><dd> **B. The Actions column** <dl><dd> **1.** ![image](https://user-images.githubusercontent.com/17246900/31535851-36048982-b02f-11e7-889f-535f503343de.png) A report may be generated on the Student's Assessed Words. The **`Select Report Type`** dropdown list will give you options on what specific type of Assessed words will be generated. Please refer here for the details on Assessed Words types. <br><br></dd><dd> **1.** ![image](https://user-images.githubusercontent.com/17246900/31538057-e7e3c544-b036-11e7-9d92-3d045d8d351c.png)  |
+ 
+<br><br>
+
+|<a name="Stewardless"></a>  **III. VA Modes**|
+|------------ |
+|<br><br> <a name=""></a> **Oral** & **Sight** Modes. |
 | | 
-| <a name="SlessVA"></a>**B-1.)** <br> **Sight Stewardless VA** <br> Here, the student needs to select the correct word's audio, among the provided options. |
-| <a name="SlessVAlevel"></a> **B-2.)** <br> **Sight Stewardless VA Levels** <br>  Two assessment level is available for this type of **VA**.<br><br> <a name="lvl1"></a> _**Level 1**_ <dl> <dd> This is the initial Sight Stewawardless VA level where the word for assessment and its options is shown. If the correct audio is selected, this will be tagged as a **Sight** word and the next word for assessment will be loaded if there's still any.</dd> <br> <a name="lvl2"></a>_**Level 2**_ <dl> <dd>  This level will only be loaded if the wrong option is chosen or no selection was made before the timer ends. A `Yes` and `No` buttons will be provided together with the assessed word and then a dialog will be played stating the correct audio for the assessed word. The student will then be asked if he/she does recognized the the word's audio. Selecting an option in this level currently has a fixed **5** seconds time limit. Clicking the `Yes` button will tagged the assessed word as an **Oral** word. Selecting the `No` button or not being able to make a selection before the timer ends will tagged it as an **Unrecognized** word. </dd> |
+|<br><br> <a name=""></a> <br> **Oral Mode** <br><br><dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31528788-0b7a5704-b008-11e7-8de7-29fdd02e561d.png) <br><br> The objective here is to select the correct word, among the provided options, that directly relates to the given picture. A picture for assessment will be loaded together with four (**4**) word options below it. If the correct word is selected, this will be tagged as an **Oral** word. If the wrong option is selected or there was no selection made before the countdown timer ends, the word will be tagged as an **Unrecognized** word. </dd> |
 | | 
-|<a name="OlessVA"></a> **B-3.)** <br> **Oral Stewardless VA** <br> The objective here is to select the correct word, among the provided options, that directly relates to the given picture. A picture for assessment will be loaded together with four (**4**) word options below it. If the correct word is selected, this will be tagged as an **Oral** word. If the wrong option is selected or there was no selection made before the countdown timer ends, the word will be tagged as an **Unrecognized** word. |
-| | 
-|<a name="options"></a> **B-4.)** <br> **Stewardless VA Options** <br>In both Oral & Sight Stewardless VA's, four (**4**) options to choose from will be provided. Words audio options for Sight VA's and word's text plus audio for Oral. These options are set in the **Word Manager** which will be discussed separately. <br><br>These options are arranged randomly and placed in boxes, with an audio and **`√`** buttons on each box. Once the word or picture for assessment is loaded, an audio recording for each option will be played while highlighting each box from left to right in synched with audio option playing. After that, audio options can be played anytime by simply clicking the audio buttons provided. Clicking any of the **`√`** button inside each option box, signifying the student's answer, will trigger the loading of the next word for assessment, if there's still any, or the "Completed Assessment" page if the **VA** is done. Only words with qualified VA options will be loaded for assessment.|
+| <br><br> <a name=""></a> **Sight Mode** <br><br> <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31531807-ee7bde7a-b01b-11e7-9bc4-d593814f0463.png) <br><br> Here, the student needs to select the correct word's audio, among the provided options. <br><br> Two assessment level is available for this **VA** mode.<br><br> <a name="lvl1"></a> _**Level 1**_ <dl> <dd> The initial level is where the word for assessment and its four (**4**) options are shown. If the correct audio is selected, this will be tagged as a **Sight** word and the next word for assessment will be loaded if there's still any.</dd> <br> <a name="lvl2"></a>_**Level 2**_ <dl> <dd>  This level will only be loaded if the wrong option is chosen or no selection was made before the timer ends. A **`Yes`** and **`No`** buttons will be provided together with the assessed word and then a dialog will be played stating the correct audio for the assessed word. The student will then be asked if he/she does recognized the the word's audio. Selecting an option in this level currently has a fixed **5** seconds time limit. Clicking the **`Yes`** button will tagged the assessed word as an **Oral** word. Selecting the **`No`** button or not being able to make a selection before the timer ends will tagged it as an **Unrecognized** word. </dd> |
+
+<br><br>
+
+|<a name="Stewardless"></a>  **IV. VA Buttons and Icons**|
+|------------ |
+|<br><br> <a name=""></a> **VA buttons/icons**: <dl><dd> **A.** ![image](https://user-images.githubusercontent.com/17246900/31529063-6ce823b2-b009-11e7-8cf1-12082faf3836.png) <br> The **VA** menu has the following options available: <br><br> <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31529324-1451938a-b00b-11e7-9268-4d7c25544751.png) <br><br> **Help-Manual** - this is a pop up box contains instruction for new users about using the **Vocabulary Assessment** component. </dd> <br><br><dd> **Turn off Hints** - this will disable the hints in **VA**. </dd> <br><br><dd> **Close** - this closes the menu. </dd> <br><br><dd> **B.** ![image](https://user-images.githubusercontent.com/17246900/31530034-fc5c945a-b00f-11e7-9dca-7e71982ad7cc.png) <br> The **Help** button turns off and on the display of help pop up box. </dd> <br><br><dd> **C.** ![image](https://user-images.githubusercontent.com/17246900/31530303-1d3b2162-b012-11e7-86bb-d80cdfabfc1d.png) ![image](https://user-images.githubusercontent.com/17246900/31530316-39a1f6a0-b012-11e7-85bf-ddabdc69614a.png) <br> The **Left** and **Right** arrows loads back previous assessments or the succeeding ones if there's still any. **Right** arrow is currently available only for **Oral** mode **VA**s.  </dd> <br><br><dd> **D.** ![image](https://user-images.githubusercontent.com/17246900/31530485-6889a4ee-b013-11e7-90fb-4242b2738bc3.png) <br> **Audio** buttons are provided on each option box. This will play back the selected option's audio when selected. </dd> <br><br><dd> **E.** ![image](https://user-images.githubusercontent.com/17246900/31530560-01720502-b014-11e7-9714-1be2bbc64dd3.png) <br> Check button is provided on each option box. The user need to select the check button of the option box of his selected answer. If its the correct one the next assessment will be loaded, if there's still any. If it's not the right answer, this will still load the next assessment for Oral mode or to the 2nd level for Sight mode. </dd> <br><br><dd> **F.** ![image](https://user-images.githubusercontent.com/17246900/31531582-82e82944-b01a-11e7-8857-7c5ba2753a6e.png) <br> This will close the **VA**. It will either loads back the **VA** grid for **Teacher** and higher level users or the previous page before the **VA** was loaded for **Students**.  </dd></dd>|
+||![image](https://user-images.githubusercontent.com/17246900/31531582-82e82944-b01a-11e7-8857-7c5ba2753a6e.png) 
+|**Stewardless VA Options** <br>In both Oral & Sight Stewardless VA's, four (**4**) options to choose from will be provided. Words audio options for Sight VA's and word's text plus audio for Oral. These options are set in the **Word Manager** which will be discussed separately. <br><br>These options are arranged randomly and placed in boxes, with an audio and **`√`** buttons on each box. Once the word or picture for assessment is loaded, an audio recording for each option will be played while highlighting each box from left to right in synched with audio option playing. After that, audio options can be played anytime by simply clicking the audio buttons provided. Clicking any of the **`√`** button inside each option box, signifying the student's answer, will trigger the loading of the next word for assessment, if there's still any, or the "Completed Assessment" page if the **VA** is done. Only words with qualified VA options will be loaded for assessment.|
 |<a name="timer"></a> **B-5.)** <br> **Countdown Timer** <br> Each entry for assessment will be time constraint. A countdown timer will show up right before the `X` button at the upper right corner of the page once all audio options are done playing. Setting the time limit will be discussed seperately. |
 |<a name="skipredo"></a> **B-6.)** <br> **`Skip`/`Redo` Arrow Buttons** <br> During a **VA** session, for as long as the **VA** is not yet finished, words can be re-assessed or skipped by simply clicking the **"`→` skip"** or **"`←` redo"** button. Skipping an assessment is not allowed currently in Sight Stewardless VA. |
 |<a name="X"></a> **B-7.)** <br> **The `X` Close Button** <br> At the entire **VA** process, the assessment can be stopped anytime by clicking the **`X`** button provided at the top right corner of the page. |
-| |
-|<a name="lessaccess"></a> **Stewardless VA Access** <br> **Stewardless VA** can be accessed from both **Regular ML** app and **ML Lite**. |
 | |
 | <a name="inregapp"></a> **Stewardless VA in Regular ML Apps** <br> This can be accessed in the VA grid. For more information on VA grid, please refer <a href="#Access">here</a> and the rest of the Steward VA Setup Page portion. |
 |<a name="vgless"></a> **B-8.)** <br> **VA Grid Stewardless Switch** <br> This switch is simply a `Yes` and `No` buttons provided in the VA grid. Before running an assessment, just click the `Yes` option to turn on the switch and to enable **Stewardless VA**. Right after that, additional options will be provided: <br><br> <dl><dd> **a.)** _**Time to answer**_ box. <dl><dd>Numerical value input on this box, which is in seconds, will be used as the starting time for the VA's countdown timer. </dd></dd> <dd> **b.)** **Oral** and **Sight** options. <dl><dd>Selection made here will determine if the VA will be run in Oral or Sight Stewardless Mode. The Oral option is selected by default.</dd></dd> |
