@@ -1,99 +1,125 @@
 [Home](Home)
 
-## Table of Contents:
+## <a name="TC"> Table of Contents:
 
-<a href="#A">**General Functions**</a> <br><br>
-&nbsp;&nbsp; <a href="#"> **Word Scope**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Load"> **Loading a Word**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Segment"> **Word Segmentation**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Main"> **Main Word Scope Page**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#cycle"> **Focus and Pcue Cycle**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#cycle"> **Grouping Pcues**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Test"> **The Test Button**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#TAB"> **The Audio Buttons**</a><br><br>
-&nbsp;&nbsp; <a href="#"> **Leter Scope**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **LS Access**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue String**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Focus**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Display Activation**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Buttons**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Pcue Type Hot Keys**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#stati"> **Stats Icon**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#"> **Letter to Sound/Sound to Letter Icon**</a> <br><br>
-&nbsp;&nbsp; <a href="#"> **Other General Features**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Sample"> **Sample Words and Pictures**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#cache"> **LS Sample Words Cache**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#stat"> **Statistics**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#X"> **The `X` Button**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSSPref"> **Settings and Preferences**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSSet"> **WS Settings**</a> <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#LSPref"> **LS Preferences**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSLSM"> **WS and LS Menu**</a> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#WSMenu"> **WS Menu**</a> <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="#LSMenu"> **LS Menu**</a> <br> <br>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#Blend"> **Legal Blend/Combine/Specially Grouped**</a> <br>
-
-
-<a href="#D">**ML Lite**</a> <br>
-&nbsp;&nbsp; <a href="#access"> **ML Lite Access**</a> <br>
-&nbsp;&nbsp; <a href="#users"> **Lite Users**</a> <br> 
-&nbsp;&nbsp; <a href="#pref"> **Preferences**</a> <br> 
+- <a href="#A">**General Functions**</a> <br><br>
+  - <a href="#"> **Word Scope**</a> <br>
+  - <a href="#Load"> **Loading a Word**</a> <br>
+  - <a href="#Segment"> **Word Segmentation**</a> <br>
+  - <a href="#Main"> **Main Word Scope Page**</a> <br>
+  - <a href="#cycle"> **Focus and Pcue Cycle**</a> <br>
+  - <a href="#cycle"> **Grouping Pcues**</a> <br>
+  - <a href="#Test"> **The Test Button**</a> <br>
+  - <a href="#TAB"> **The Audio Buttons**</a><br><br>
+- <a href="#"> **Letter Scope**</a> <br>
+  - <a href="#"> **LS Access**</a> <br>
+  - <a href="#"> **Pcue String**</a> <br>
+  - <a href="#"> **Focus**</a> <br>
+  - <a href="#"> **Pcue Type Display Activation**</a> <br>
+    - <a href="#"> **Pcue Type Buttons**</a> <br>
+    - <a href="#"> **Pcue Type Hot Keys**</a> <br>
+  - <a href="#stati"> **Stats Icon**</a> <br>
+  - <a href="#"> **Letter to Sound/Sound to Letter Icon**</a> <br><br>
+- <a href="#"> **Other General Features**</a> <br>
+  - <a href="#Sample"> **Sample Words and Pictures**</a> <br>
+  - <a href="#cache"> **LS Sample Words Cache**</a> <br>
+  - <a href="#H"> **Keyboard `H` Key as a Hint**</a> <br>
+  - <a href="#stat"> **Statistics**</a> <br>
+  - <a href="#X"> **The `X` Button**</a> <br>
+  - <a href="#WSSPref"> **Settings and Preferences**</a> <br>
+    - <a href="#WSSet"> **WS Settings**</a> <br> 
+    - <a href="#LSPref"> **LS Preferences**</a> <br>
+  - <a href="#WSLSM"> **WS and LS Menu**</a> <br>
+    - <a href="#WSMenu"> **WS Menu**</a> <br> 
+    - <a href="#LSMenu"> **LS Menu**</a> <br> <br>
+  - <a href="#Blend"> **Legal Blend/Combine/Specially Grouped**</a> <br>
 
 
-<br> <br>
-## Functions and Features
-- [x] **Implemented Feature** (_**IF**_) - check designates rule is confirmed or implemented. <br>
-- [ ] **Future Feature** (_**FF**_) - designates rule is part of a non-implemented possible future feature. <br><br>
+- <a href="#D">**ML Lite**</a> <br>
+  - <a href="#access"> **ML Lite Access**</a> <br>
+  - <a href="#users"> **Lite Users**</a> <br> 
+  - <a href="#pref"> **Preferences**</a> <br> 
 
-### General Functions
-IF/FF | <a name="A">  A. Word Scope (_WS_) General Functions
------------- | -------------
-| |
-| | <a name="Load"></a> **Loading the Target Word in WS**
-| |**A-1**)<br> To start **WS**, key in the target word in the text box provided in the **WS** landing page then either: <dl><dd> - Click the **WS** icon, or,</dd><dd> - Press the keyboard's **`Enter`** key when using one.</dd>There are other ways to load a word in **WS**: <dl><dd> 1.) Using the **WS Link** in **LetterScope**  </dd><dd> 2.) From other web pages using the **PQ** apps, or </dd><dd> 3.) By keying it in directly in the **URL**: <br>https://mymagicladder.org/ml/pws/ {**_provide the target word here_**}. </dd> These will be discussed separately.<br>
-| |
-| | <a name="Segment"></a> **Word Segmentation**
-| |**A-2**)<br> If the target word has more than one (**1**) syllable, the **Word Segmentation** view will be loaded first. <br><br> To indicate the proper placement of each segment break: <br><br><dl><dd> Choose and click one of the small triangle **`▲`** buttons which is separating each letter of the target word. </dd><dd> Or, you can also use the left (**`←`**) or right (**`→`**) arrow key in the keyboard to move through the triangle **`▲`** buttons. </dd><dd>Selected triangle **`▲`** button will be highlighted by changing its color from black to orange. </dd><dd>  Once the choice is made and selected, just click it with the mouse or press the **`Enter`** key for devices that uses both or tap the screen for touch screen enabled devices. </dd><dd>  If a segment is erroneously pinpointed, a **`Try Again`** notification will pop up and the selected triangle **`▲`** button color will stays orange. </dd><dd>  For every properly identified segment break, a check **`√`** symbol will be displayed and the corresponding triangle button will disappear.</dd>|
-| |**A-3**)<br> Segmentation may also be skipped on purpose by selecting the **`Start Pcued`** filter in the **Preferences**.<br><br>|
-| |
-| | <a name="Main"></a> **Main Word Scope page**
-| | **A-4**)<br> Once all segments are properly identified, or, if segmentation is not required, the main **WS** page will be automatically loaded. <br><br>
-| | **A-5**)<br> Here, the target word will be displayed in two (**2**): <br><br> **Upper Display** <dl><dd> Shows the word as a whole, separated by a dot **"•"** in-between segments, as necessary. Changes made on each letter in the lower display will also be reflected here; </dd><br><br> **Lower Display** <dl><dd> It's where the user can cycle through and select a <a href="#PCUE">**pcue**</a> per letter. Here, the target word can only be viewed per segment and each letter is placed in boxes. </dd><br> <br> **WS** letter boxes will be automatically resized to fit long monosyllabic words or syllables.<br><br>
-| |
-| | <a name="cycle"></a> **Focus and Pcue Cycle**
-| | **A-6**)<br> As mentioned, cycling through available pcues of each letters of the target word is available in the **Lower** display letter boxes. <br><br>Here's how to cycle through each letter's pcues: <dl><dd> Focus must be transferred first to the desired letter box. Initial left click of the mouse or tap (_for touchscreen devices_) on a letter box will trigger it to blink together with its related letter/pcue in the upper display and in the sample words (_more on **Word Samples** <a href="#Sample"> **here**</a>_). Blinking rate and duration can be adjusted in the **WS Preferences** page. </dd><dd> Succeeding click/tap on a letter box will load the next pcue available. Pressing the navigation arrows **`‹›`** provided per box or the keyboard's letter **`P`** (_works only when a letter box is already on focus_) can also be used to cycle through the letter's available pcues. </dd><dd>Pressing the left (**`←`**) or right (**`→`**) arrow  key in the keyboard will move the focus from each boxes to the right or left as well.</dd>
-| | 
-| | **A-7**)<br> To view/load the desired segment in the lower display, the user can either just click or tap on its related segment in the upper display, or, you can also use these keyboard shortcuts: <br> <br> <dl> <dd> **(a)** Press the **up** **`↑`** arrow key - to move the selection from the lower display boxes to the upper display </dd> <dd> **(b)** Then press the left (**`←`**) or right (**`→`**) arrow key - to move within the upper display segments </dd> <dd> **(c)** Lastly, press the down **`↓`** arrow key once the desired segment is selected - to load the said segment and transfer the focus back to the lower display. </dd>
-| |
-| | <a name="Blend"></a> **Grouping Pcues**
-| | **A-8**)<br> The lower display boxes can be dragged to adjacent letters to form a **Grouped** pcues. <br> <br> The box boundary lines as well as the letter inside it will turn red when dragged to a wrong letter or if it's not at all part of a grouped letters. Otherwise, it will form a single box. An **`X`** button will replace the navigation arrows **`< >`** below the box. The combined letters will be separated back to individual boxes if the **`X`** button is clicked.<br><br>
+
+<br><br><br><br>
+<a href="#TC"> [BACK TO TOP] </a> 
+
+|<a name=""></a>  **WS and LS Access**|
+|------------ |
+|<br><br> **WS** and **LS** can be accessed through the following: <br><br> <dl><dd> **A. App Homepage's WS icon in the breadcrumbs and under Modules menu** <br> ![image](https://user-images.githubusercontent.com/17246900/31603774-c686a574-b293-11e7-87a2-d60bbb3443bc.png) </dd><br><br><dd> **B. WS & LS dropdown menu** <br><br> <dl><dd> _**WS** access from **LS** dropdown menu_ <br><dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31603888-2b9614d6-b294-11e7-8562-82551f1bbc8f.png) </dd></dd><br><br> <dl><dd> _**LS** access from **WS** dropdown menu_ <br><dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31604027-9e7cfb04-b294-11e7-97e0-c8d3a682d7de.png) </dd></dd></dd><br><br>|
+
+<br><br><br><br>
+<a href="#TC"> [BACK TO TOP] </a> 
+<br><br>
+
+### WS General Functions
+
+|<a name=""></a>  **I. Loading the Target Word in WS**|
+|------------ |
+|<br><br> To start **WS**, key in the target word in the text box provided in the **WS** landing page then either: <dl><dd> - Click the **WS** icon, or,</dd><dd> - Press the keyboard's **`Enter`** key when using one.</dd>  <br> <br> There are other ways to load a word in **WS**. These will be discussed separately.  <br><br> <dl><dd> 1.) Using the **WS Link** in **LetterScope**  </dd><dd> 2.) From other web pages using the **PQ** apps, or </dd><dd> 3.) By keying it in directly in the **URL**: <br>https://mymagicladder.org/ml/pws/ {**_provide the target word here_**}. </dd>|
+
+<br><br><br><br>
+<a href="#TC"> [BACK TO TOP] </a> 
+<br><br>
+
+|<a name=""></a>  **II. Word Segmentation**|
+|------------ |
+|<br><br> If the target word has more than one (**1**) syllable, the **Word Segmentation** view will be loaded first. <br><br> To indicate the proper placement of each segment break: <br><br><dl><dd> Choose and click one of the small triangle **`▲`** buttons which is separating each letter of the target word. </dd><dd> Or, you can also use the left (**`←`**) or right (**`→`**) arrow key in the keyboard to move through the triangle **`▲`** buttons. </dd><dd>Selected triangle **`▲`** button will be highlighted by changing its color from black to orange. </dd><dd>  Once the choice is made and selected, just click it with the mouse or press the **`Enter`** key for devices that uses both or tap the screen for touch screen enabled devices. </dd><dd>  If a segment is erroneously pinpointed, a **`Try Again`** notification will pop up and the selected triangle **`▲`** button color will stays orange. </dd><dd>  For every properly identified segment break, a check **`√`** symbol will be displayed and the corresponding triangle button will disappear.</dd>|
+|**A-3**)<br> Segmentation may also be skipped on purpose by selecting the **`Start Pcued`** filter in the **Preferences**.<br><br>|
+
+<br><br><br><br>
+<a href="#TC"> [BACK TO TOP] </a> 
+<br><br>
+
+|<a name=""></a>  **III. Main Word Scope page**|
+|------------ |
+|<br><br> Once all segments are properly identified, or, if segmentation is not required, the main **WS** page will be automatically loaded. <br><br> |
+| <br><br> Here, the target word will be displayed in two (**2**): <br><br> **Upper Display** <dl><dd> Shows the word as a whole, separated by a dot **"•"** in-between segments, as necessary. Changes made on each letter in the lower display will also be reflected here; </dd><br><br> **Lower Display** <dl><dd> It's where the user can cycle through and select a <a href="#PCUE">**pcue**</a> per letter. Here, the target word can only be viewed per segment and each letter is placed in boxes. </dd><br> <br> **WS** letter boxes will be automatically resized to fit long monosyllabic words or syllables.<br><br>|
+
+
+<br><br><br><br>
+<a href="#TC"> [BACK TO TOP] </a> 
+<br><br>
+
+|<a name=""></a>  **IV. Focus and Pcue Cycle**|
+|------------ |
+|<br><br> As mentioned, cycling through available pcues of each letters of the target word is available in the **Lower** display letter boxes. <br><br>Here's how to cycle through each letter's pcues: <dl><dd> Focus must be transferred first to the desired letter box. Initial left click of the mouse or tap (_for touchscreen devices_) on a letter box will trigger it to blink together with its related letter/pcue in the upper display and in the sample words (_more on **Word Samples** <a href="#Sample"> **here**</a>_). Blinking rate and duration can be adjusted in the **WS Preferences** page. </dd><dd> Succeeding click/tap on a letter box will load the next pcue available. Pressing the navigation arrows **`‹›`** provided per box or the keyboard's letter **`P`** (_works only when a letter box is already on focus_) can also be used to cycle through the letter's available pcues. </dd><dd>Pressing the left (**`←`**) or right (**`→`**) arrow  key in the keyboard will move the focus from each boxes to the right or left as well.</dd>|
+| <br><br> To view/load the desired segment in the lower display, the user can either just click or tap on its related segment in the upper display, or, you can also use these keyboard shortcuts: <br> <br> <dl> <dd> **(a)** Press the **up** **`↑`** arrow key - to move the selection from the lower display boxes to the upper display </dd> <dd> **(b)** Then press the left (**`←`**) or right (**`→`**) arrow key - to move within the upper display segments </dd> <dd> **(c)** Lastly, press the down **`↓`** arrow key once the desired segment is selected - to load the said segment and transfer the focus back to the lower display. </dd>|
+
+<br><br><br><br>
+<a href="#TC"> [BACK TO TOP] </a> 
+<br><br>
+
+|<a name=""></a>  **V. Grouping Pcues**|
+|------------ |
+|<br><br> The lower display boxes can be dragged to adjacent letters to form a **Grouped** pcues. <br> <br> The box boundary lines as well as the letter inside it will turn red when dragged to a wrong letter or if it's not at all part of a grouped letters. Otherwise, it will form a single box. An **`X`** button will replace the navigation arrows **`< >`** below the box. The combined letters will be separated back to individual boxes if the **`X`** button is clicked.<br><br>
 | |
 | | <a name="Test"></a>  **The Test Button**
-| | **A-9**)<br> The **`Test`** button in the lower right corner of the window, if clicked, will display a **`√`** check symbol if the current pcue state of each letter of the target word is correct. A **`Try Again`** notification will pop up when there is/are erroneously pcued letter/s. The said letter/s, in the upper and lower display, will then turn to orange. If all are correctly pcued, a check **`√`** symbol will be displayed. The **`Test`** button may be clicked using the mouse or by simply pressing the **`Enter`** key in the keyboard. <br> <br>
+| | **A-9**)<br> The **`Test`** button in the lower right corner of the window, if clicked, will display a **`√`** check symbol if the current pcue state of each letter of the target word is correct. A **`Try Again`** notification will pop up when there is/are erroneously pcued letter/s. The said letter/s, in the upper and lower display, will then turn to orange. If all are correctly pcued, a check **`√`** symbol will be displayed. The **`Test`** button may be clicked using the mouse or by simply pressing the **`Enter`** key in the keyboard. <br><br> The **`Test`** button will be replaced with a **Lock** icon if the **`Start Pcued`** option in the **Preferences** is selected. More about this here. <br><br>
 | |
 | | <a name="TAB"></a>  **The Audio Buttons**
-| | **A-12**)<br> Currently, there are two (**2**) audio play buttons used in **WS** placed at the right side of the page. <br><br> The one in line with the target word's upper display will trigger the playing of the pcue stitched audio of the target word. Once clicked, the target word's upper display will disappear and then letter by letter reappear in sync with the related letter's sound pattern being played. If the target word has an attached audio file in the **Word Manager**, this will be played at the end but only if all the sound patterns of the target word is correct. If there is/are erroneous sound patterns, it will be colored orange and a **`Try Again`** notice will show up after playing the pcue stitched audio of the target word. <br><br> The other button is placed in line with the lower display letter boxes. This button functions same as the other audio play button except for these: <dl><dd>**(a)** its limited to the currently loaded segment in the lower display, and; </dd><dd>**(b)** it wont play the target words audio when all the letter's pcues are correct.</dd>|
+| | **A-10**) <br> Currently, there are two (**2**) audio play buttons used in **WS** placed at the right side of the page. <br><br> The one in line with the target word's upper display will trigger the playing of the pcue stitched audio of the target word. Once clicked, the target word's upper display will disappear and then letter by letter reappear in sync with the related letter's sound pattern being played. If the target word has an attached audio file in the **Word Manager**, this will be played at the end but only if all the sound patterns of the target word is correct. If there is/are erroneous sound patterns, it will be colored orange and a **`Try Again`** notice will show up after playing the pcue stitched audio of the target word. <br><br> The other button is placed in line with the lower display letter boxes. This button functions same as the other audio play button except for these: <dl><dd>**(a)** its limited to the currently loaded segment in the lower display, and; </dd><dd>**(b)** it wont play the target words audio when all the letter's pcues are correct.</dd>|
 
 <br><br>
+<a href="#UM"> [BACK TO TOP] </a> 
 <br><br>
 
 IF/FF | <a name="B">  B. Letter Scope (_LS_) General Functions
 ------------ | -------------
 | |
-| | These are the common functions of **LS**. <br><br> (_Features & functions specific to a type of **ML** app user will be addressed in details separately._)<br><br>
+| | These are the common functions of **LS**. <br><br> (_Features & functions specific to a user type will be addressed in details separately._)<br><br>
 | |
 | | <a name="LSA"></a>  **LS Access**
-| | **B-1**)<br> To access, click the **LetterScope** icon in the **WS** landing page. It is located in the upper left corner when in the **Full** app and in the lower left corner when in **ML Lite**.<br><br> **LS** direct link is also provided in **ML Lite Dashboard(_Homepage_)**.<br><br>
+| | **B-1**)<br> <dl> **LetterScope** can be accessed in various ways: <dd> **1.)** Through clicking its icon in the **WS** landing page located in the lower left corner. </dd><dd> **2.)** Directly through this URL: https://mymagicladder.org/ml/pls </dd><dd> **3.)** An icon link is also available in the apps Homepage. </dd><dd> **4.)** A **LetterScope** sub-menu is also available under the **Modules Home** menu for **Admins** and **Teachers**. </dd><dd> **5.)** And lastly, a sub-menu is also made available under the **WS Modules** menu. <br><br>
 | |
 | | <a name=""></a> **`Letter to Sound`/`Sound to Letter` Modes**
-| |  **B-2**)<br> There are two **LS** modes available: **`Letter to Sound`** and **`Sound to Letter`**. By default, the icon, which is located at the lower right corner of the page, is set to **`Letter to Sound`** and is grayed out, meaning it's not yet active. <br><br>
+| | **B-2**)<br> There are two **LS** modes available: **`Letter to Sound`** and **`Sound to Letter`**. By default, the icon, which is located at the lower right corner of the page, is set to **`Letter to Sound`** and is grayed out, meaning it's not yet active. <br><br>
 | |
 | | <a name="String"></a>  **`Letter to Sound`**
 | | **B-3**)<br> In the **LS** page, the letters of the **English** alphabet, arranged from _**A**_ to _**Z**_, are lined and centered at the bottom where each letter is clickable. Once a letter is selected, all available sound patterns existing in the word source for that letter will be loaded in the middle of the screen. <br><br> The pcue string will be grouped in three section, at the most, depending on the available pcue of the selected letter. <br> <br> **a.) Consistents** <dl><dd> The first group from left and composed of individual letter pcues and enclosed by a blue box: <dl><dd> **1.)** Bold/Alpha (**LN**) </dd><dd> **2.)** Black/Common </dd><dd> **3.)** Gray/Silent (**SL**) and, </dd><dd> **4.)** SCHWA/Smaller </dd></dd> <br> <br> **b.) Exceptions** <dl><dd> individual pcues located at the middle and are enclosed by an orange box: <dl><dd> **1.)** Similar/Stretched-Scrunched-Rotated (**ALT-SIMILAR**) and, </dd><dd> **2.)** Dissimilar/Elevated-Lowered (**ALT-DISCRETE**) </dd></dd> <br> <br> **c.) Groups** <dl><dd> located at the right side and are enclosed by a purple box: <dl><dd> **1.)** Combinations </dd><dd> **2.)** Blends and, </dd><dd> **3.)** Specially Grouped Letters </dd></dd> <br> <br> Selecting one of the pcue will load a maximum  of four (**4**) sample words and pictures for that pcue depending on the availability in its word source.<br><br>
 | |
 | | <a name=""></a>  **`Sound to Letter`**
-| |  **B-4**)<br> Once a pcue is selected and it has other pcue/s which have exactly the same sound, the **`Letter to Sound`** icon will be automatically activated. Clicking the activated icon will change the icon to **`Sound to Letter`** together with the pcue display. A string of pcues with similar sounds will then be displayed and arranged in the same order as in **`Letter to Sound`**: **Consistents**, **Exceptions** and **Groups**. Other than that, all other functions in **`Letter to Sound`** mode stays.<br><br> If the icon is clicked while in this mode, it will go back to **Letter to Sound** mode and the related letter of the last pcue selected will be loaded. If it was a **Groups** pcue, pcue string of the first letter of the **Groups** will be loaded.<br><br> Clicking any letter in the alphabet at the bottom of the page will also change the mode back to **Letter to Sound**. And lastly, if the stats is opened while **LS** is in **`Sound to Letter`**, it will bring back the **`Letter to Sound`** mode also once one of the cells in the stats grid is selected. Pcue string of the related data of the clicked cell in the grid will be loaded.<br><br>
+| | **B-4**)<br> Once a pcue is selected and it has other pcue/s which have exactly the same sound, the **`Letter to Sound`** icon will be automatically activated. Clicking the activated icon will change the icon to **`Sound to Letter`** together with the pcue display. A string of pcues with similar sounds will then be displayed and arranged in the same order as in **`Letter to Sound`**: **Consistents**, **Exceptions** and **Groups**. Other than that, all other functions in **`Letter to Sound`** mode stays.<br><br> If the icon is clicked while in this mode, it will go back to **Letter to Sound** mode and the related letter of the last pcue selected will be loaded. If it was a **Groups** pcue, pcue string of the first letter of the **Groups** will be loaded.<br><br> Clicking any letter in the alphabet at the bottom of the page will also change the mode back to **Letter to Sound**. And lastly, if the stats is opened while **LS** is in **`Sound to Letter`**, it will bring back the **`Letter to Sound`** mode also once one of the cells in the stats grid is selected. Pcue string of the related data of the clicked cell in the grid will be loaded.<br><br>
 | |
 | | <a name="focus"></a>  **Focus**
 | |  **B-5**)<br> You can focus a letter in the alphabet through a mouse' left click on the desired letter or simply touching it for touchscreen devices. Once a letter is selected, the available pcues for that letter will be displayed. <br><br> To focus a pcue among the loaded pcue string, simply click/select the desired pcue.<br><br>
