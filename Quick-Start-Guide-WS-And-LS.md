@@ -8,27 +8,26 @@
 <a href="#UM"> [BACK TO TOP] </a> 
 ## Table of Contents:
 
-- <a href="#UM">**WS Quick Start Guide**</a>
-  - <a href="#MLAUs"> **ML Lite Autonomous User**</a>
-    - <a href="#OMAp"> **Open the ML App**</a>
-    - <a href="#WSc"> **WordScope**</a>
-      - <a href="#WAc"> **WS Access**</a>
-      - <a href="#TWPPa"> **The WS Preferences Page**</a>
-        - <a href="#SPc"> **Start Pcued**</a>
-        - <a href="#BDu"> **Blink Duration**</a>
-        - <a href="#EMPLBo"> **`ESL Mode` and the Primary Language Box**</a>
-        - <a href="#EWSo"> **Example Word Source**</a>
-      - <a href="#RW"> **Running WS**</a>
-        - <a href="#SPOf"> **Start Pcued: Off**</a>
-        - <a href="#SPOn"> **Start Pcued: On**</a>
-    - <a href="#LSc"> **LetterScope**</a>
-      - <a href="#LAc"> **LS Access**</a>
-      - <a href="#TLPPa"> **The LS Preferences Page**</a>
-        - <a href="#LBDu"> **Blink Duration**</a>
-        - <a href="#LEWSo"> **Example Word Source**</a>
-        - <a href="#SEPi"> **Show Example Picture**</a>
-        - <a href="#APTy"> **Active Pcue Types**</a>
-      - <a href="#RL"> **Running LS**</a>
+
+- <a href="#OMAp"> **Open the ML App**</a>
+- <a href="#WSc"> **WordScope**</a>
+  - <a href="#WAc"> **WS Access**</a>
+  - <a href="#TWPPa"> **The WS Preferences Page**</a>
+    - <a href="#SPc"> **Start Pcued**</a>
+    - <a href="#BDu"> **Blink Duration**</a>
+    - <a href="#EMPLBo"> **`ESL Mode` and the Primary Language Box**</a>
+    - <a href="#EWSo"> **Example Word Source**</a>
+  - <a href="#RW"> **Running WS**</a>
+    - <a href="#SPOf"> **Start Pcued: Off**</a>
+    - <a href="#SPOn"> **Start Pcued: On**</a>
+- <a href="#LSc"> **LetterScope**</a>
+  - <a href="#LAc"> **LS Access**</a>
+  - <a href="#TLPPa"> **The LS Preferences Page**</a>
+    - <a href="#LBDu"> **Blink Duration**</a>
+    - <a href="#LEWSo"> **Example Word Source**</a>
+    - <a href="#SEPi"> **Show Example Picture**</a>
+    - <a href="#APTy"> **Active Pcue Types**</a>
+  - <a href="#RL"> **Running LS**</a>
 
 <br><br><br><br><br><br>
 <a href="#UM"> [BACK TO TOP] </a> 
