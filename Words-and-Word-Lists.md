@@ -23,23 +23,23 @@
 <br><br>
 
 ## <a name="Scope"></a> Scope
-<dl> <dd>Covers all functions, feature updates and development issues related to the following **`Settings`** menu in the app: **Words**, **Word Categories**, **Pictures**, **Generic Word Lists** and **Word Lists**.</dd> 
+Covers all functions, feature updates and development issues related to the following **Settings** menu in the app: **Words**, **Word Categories**, **Pictures**, **Generic Word Lists** and **Word Lists**.
 
 <br> <br>
 ## <a name="Definition"></a> Definition of Terms
-<dl> <dd>**Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary.</dd>
-<dl> <dd><a name="WL"></a> **Word Lists** - a list of words under a specific grade and category for student exercises use. </dd>
-<dl> <dd><a name="WL"></a> **Generic Word Lists** - . </dd> 
-<dl> <dd><a name="SIW"></a> **Student Interest Words (SIW)** - a special class of **Word List** from completed **"Surveys"** or **Interest Assessments**. </dd>
+**Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
+<a name="WL"></a> **Word Lists** - a list of words under a specific grade and category for student exercises use. <br>
+<a name="WL"></a> **Generic Word Lists** - . <br>
+<a name="SIW"></a> **Student Interest Words (SIW)** - a special class of **Word List** from completed **"Surveys"** or **Interest Assessments**. <br>
 
 <br> <br> 
 ## <a name="Purpose"></a> Purpose
-<dl> <dd> This app component is designed to provide a repository of words as requirements for the apps different exercises.</dd>
+This app component is designed to provide a repository of words as requirements for the apps different exercises.
 
 <br> <br> 
 ## <a name="Users"></a> Users
-<dl> <dd> <a name="SA"></a> **Super Admin** manages **"Grades"** in the apps. </dd>
-<dl> <dd> <a name="Admin"></a> **Admin** managed all **Words** related menus in the app. </dd>
+<a name="SA"></a> **Super Admin** manages **"Grades"** in the apps.
+<a name="Admin"></a> **Admin** managed all **Words** related menus in the app.
 
 <br> <br>
 
@@ -48,7 +48,7 @@
 - [ ] **Future Feature** (_**FF**_) - designates rule is part of a non-implemented possible future feature. <br>
 
 IF/FF | <a name="WM"></a> A. Word Manager | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
+---- | ------------ | ------------- | ----- 
 || <a name="WMA"></a>**Word Manager Access**
 |<ul><li>[X] </li> | **A-1)** **Word Manager** is located in **Settings** menu (**`Settings` >> `Words`**).
 || <a name="WMP"></a>**Word Search**
@@ -63,7 +63,7 @@ IF/FF | <a name="WM"></a> A. Word Manager | Picture Ref. | Related Issue #
 <br> <br>
 
 IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
+---- | ------------ | ------------- | -----
 ||<a name="WLA"></a> **Word List Access**
 |<ul><li>[X] </li> | **B-1)** **Word List** is located in **Settings** menu (**`Settings` >> `Word Lists`**).
 |<ul><li>[X] </li> | **B-2)** In the **Word Lists** page, you will find rows of paired **Grade** and **Category**. Each pair contain a relevant list of words which can be viewed by clicking the **`List Words`** button under **Actions** column.
@@ -82,7 +82,7 @@ IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 <br> <br>
 
 IF/FF | <a name="GWL"></a> C. Generic Word Lists | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
+---- | ------------ | ------------- | ----- 
 || **Generic Word List Access**
 |<ul><li>[X] </li> | **C-1)** **Generic Word List** is located in the **Settings** menu (**`Settings` >> `Generic Word Lists`**).
 |<ul><li>[X] </li> | **C-2)** In the **Generic Word Lists** page, you will find rows of paired **Generic List Name** and **Grade**. Each pair contain a relevant list of words which can be viewed by clicking the **`List Words`** button under **Actions** column.
@@ -99,7 +99,7 @@ IF/FF | <a name="GWL"></a> C. Generic Word Lists | Picture Ref. | Related Issue 
 <br> <br>
 
 IF/FF | <a name="Pics"></a> D. Pictures | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
+---- | ------------ | ------------- | -----
 || **Pictures Access**
 |<ul><li>[X] </li> | **D-1)** **Pictures** is located in **Settings** menu (**`Settings` >> `Pictures`**). Currently, the **Pictures** main page will show a scrollable rows of usable pictures in the app.
 || **Adding a New Picture File**
@@ -110,7 +110,7 @@ IF/FF | <a name="Pics"></a> D. Pictures | Picture Ref. | Related Issue #
 <br> <br>
 
 IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- |  -------------
+---- | ------------ | ------------- | ----- 
 || **E-1)** Data in **Mini Word List** page is used for the public facing app pages.
 || **Mini Word List Access**
 |<ul><li>[X] </li> | **E-2)**  **Mini Word List** is located in **Settings** menu (**`Settings` >> `Mini Word List`**).
@@ -121,8 +121,8 @@ IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
 
 
 <a name="D"></a>  F. Outstanding Updates/Issues/bugs | Issue #
-------------- | ----- |
-|
+------------- | ----- 
+||
 |<a name="Feature"></a> **Feature Updates**
 |Implement New VA Options Dialog|[#1636](https://github.com/LearningStewards/ML/issues/1636)
 |Update Universal List Subscribers On Edit|[#1560](https://github.com/LearningStewards/ML/issues/1560)
@@ -135,9 +135,9 @@ IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
 |Allow Admins to Manage Word Lists|[#787](https://github.com/LearningStewards/ML/issues/787)
 |Specify method of using pcue codes to search for words in student's ASWs (_Backlog_)|[#718](https://github.com/LearningStewards/ML/issues/718)
 |Add to IA Word List Categories & New Sub Categories (_Backlog_)|[#208](https://github.com/LearningStewards/ML/issues/208)
-|
+||
 | <a name="Bugs"></a>  **Issues/Bugs**
-|
+||
 |Fix Bug On Adding A New Word With An Audio File|[#1548](https://github.com/LearningStewards/ML/issues/1548)
 
 <br> <br>
