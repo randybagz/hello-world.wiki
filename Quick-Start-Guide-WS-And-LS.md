@@ -3,7 +3,7 @@
 # <a name="UM"></a> **WS And LS Quick Start Guide** <br>
 ## <a name="MLAUtab"></a> ML Lite Autonomous User
 
-<br><br><br><br><br><br>
+<br><br><br><br><br>
 
 <a href="#UM"> [BACK TO TOP] </a> 
 ## Table of Contents:
@@ -64,22 +64,14 @@
 ## <a name="LAc"></a> LS Access
 <br><br><dl><dd> **WS** can be accessed through the ![image](https://user-images.githubusercontent.com/17246900/31889305-f9d2b12c-b831-11e7-835b-98a543650e3b.png) **LS** icon or through the **LS** menu both in the app **Homepage** or the **LS** dropdown menu under **`Modules`** or the **LS** icon in the **WS** landing page. <br><br><dl><dd> **A.** _**Homepage LS Menu and Icon**_ <br><dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31889430-617579fe-b832-11e7-95dd-8d69c46613df.png) </dd></dd><br><br><dd> **B.** _**WS Dropdown Menu**_ <br><dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31889578-e6b6c1d6-b832-11e7-8f21-8123535bf6f6.png) </dd></dd><br><br><dd> **C.** _**WS Landing Page**_ <br><dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31889509-b7efcffa-b832-11e7-9269-8f498f55267e.png) </dd></dd></dd></dd>
 
-<br>
+<br><br><br><br><br><br>
+<a href="#UM"> [BACK TO TOP] </a> 
+## <a name="TLPPa"></a> The LS Preferences Page
+<br><br><dl><dd> This can be accessed through the dropdown LS menu.<dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31926332-70a4c798-b8c0-11e7-8d68-7c14639d9293.png) </dd></dd>
+<br><br><dl><dd> _**The following can be set for LS in the Preferences page**_: <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31926359-9332e808-b8c0-11e7-8548-f032345ad129.png) <br><br></dd><dd> **A.** **<a name="BDu"></a> `Blink Duration`** <br><dl><dd> This is a slide bar which will set the blinking duration from **0** to **60** seconds. </dd></dd><br><br><dd><a name="EWSoL"></a> **B. Example Word Source** <dl><dd> There are two options available here: `Generic` and `Student`. <dl><dd>  <a name=""></a> **1. Example Word Source:Generic** <dl><dd> The following options will be made available when `Generic` is selected. </dd><br><dd> **a.)** **`Words with Pic`** <br><dl><dd>  **Kinder** level words with pictures will be the source of the **WS** sample words. This is selected by default and cannot be deselected.</dd></dd><br><dd> **b.)** **`Easy`** <br><dl><dd> This will include **Grade 1** and **2** level words as sample words. But the `Words with Pic` will be prioritize as sample words. </dd></dd><br><dd> **c.)** **`Medium`** <br><dl><dd> This will include **Grade 3** and **4** level words as sample words. But the `Words with Pic` will be prioritize as sample words. Selecting this option will also automatically select the `Easy` option if not yet selected. </dd></dd><br><dd> **d.)** **`Hard`** <br><dl><dd> This will include **Grade 5** and **6** level words as sample words. But the `Words with Pic` will be prioritize as sample words. Selecting this option will also automatically select other options if not yet selected. </dd></dd></dd><br><br><dd>  **2.** **<a name=""></a> Example Word Source:Student** <br><dl><dd> This will use the **Student**'s **ASW** as sample words. If the **ASW** wont cover the four sample words, lacking sample words will be filled by words from the **Word List**. This filler sample words from the **Word Lists** will be in orange while those from **ASW** will be in black. The four options in **Example Word Source:Generic** will still be available but here, only one option can be selected at a time, the **`Words with Pic`** option can be deselected here. </dd></dd></dd></dd><dd> **C.** **<a name=""></a> `Show Example Picture`** <br><dl><dd> If selected, sample pictures will be shown if available. If not, audio buttons will be placed instead of the sample words pictures. </dd></dd><br><br><dd> **D.** **<a name=""></a> `Active Pcue Types`** <br><dl><dd> There's a check box for each Pcue type: **`Consistents`**, **`Exceptions`** and **`Groups`**. Only selected Pcue type/s will be shown in **LetterScope**. </dd></dd>
 
-* The **Letter Mode** page will initially show an almost blank page except for the **`X`** button at the lower left corner, the **Alphabet** lining the middle bottom and the audio button at the lower right corner.
 
-<br>
-
-* Clicking a letter in the alphabet will load the available pcue string of that letter.
-
-<br>
-
-* Each loaded pcues when click will trigger the display of a maximum of four (**4**) sample words with picture  if available. Sample words audio may be played also by simply clicking the related picture or the words audio button for sample words without available picture.
-
-<br>
-
-* If the audio button is turned on, it will play once the sound of the clicked pcue.
-
-<br>
-
-* The blinking feature is also applied here. The selected pcue will blink as well as the related letter on each of the sample word.
+<br><br><br><br><br><br>
+<a href="#UM"> [BACK TO TOP] </a> 
+## <a name="RL"></a> Running LS
+<br><br><dl><dd> **1.** The **LetterScope** page will initially show an almost blank page. <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31926816-924c0ac0-b8c3-11e7-9e6e-37c7743bcb52.png) </dd><br><br> **2.** Clicking a letter in the alphabet spread at the bottom will load the available pcue string of that letter. <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31926911-2f210a30-b8c4-11e7-8f9b-4232277cddb3.png) </dd><br><br> **3.** Each loaded pcues when clicked will trigger the display of a maximum of four (**4**) sample words with picture  if available. Sample words audio may be played also by simply clicking the related picture or the words audio button for sample words without available picture. <dl><dd> ![image](https://user-images.githubusercontent.com/17246900/31926993-95e622e6-b8c4-11e7-8353-81975143199f.png) </dd>
