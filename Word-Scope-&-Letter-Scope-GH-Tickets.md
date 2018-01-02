@@ -1,10 +1,10 @@
 [Home](Home)
 
 A. Outstanding Updates/Issues/bugs | Issue #
------ |  -------------
-| 
-|**Feature Updates**
-| 
+----- |  -------------|
+| |
+|**Feature Updates**|
+| |
 |**Both**
 | Add Google Analytics Code|[#2873](https://github.com/LearningStewards/ML/issues/2873)
 | Apply Changes for Teacher and Lite Admin Accounts|[#2863](https://github.com/LearningStewards/ML/issues/2863)
@@ -23,8 +23,8 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Change Labels in Preferences|[#2532](https://github.com/LearningStewards/ML/issues/2532)
 | Add Switch to Enable/Disable Hover Help Hints|[#2525](https://github.com/LearningStewards/ML/issues/2525)
 | Change All References From Sample to Example|[#2523](https://github.com/LearningStewards/ML/issues/2523)
-| 
-| 
+| |
+| |
 |**WS**
 | Replace window.close()|[#2996](https://github.com/LearningStewards/ML/issues/2996)
 | Restore Name And Logout Feature In Students Landing Page|[#2878](https://github.com/LearningStewards/ML/issues/2878)
@@ -46,6 +46,7 @@ A. Outstanding Updates/Issues/bugs | Issue #
 || 
 ||   
 |**LS**
+| Create Local Storage for LetterScope|[#3230](https://github.com/LearningStewards/ML/issues/3230)
 | Provide Path Back to Source When in Sound to Letter Mode|[#2938](https://github.com/LearningStewards/ML/issues/2938)
 | Apply More Changes to LetterScope Preferences|[#2921](https://github.com/LearningStewards/ML/issues/2921)
 | Modify Scaling of Alphabet in Letter Scope|[#2907](https://github.com/LearningStewards/ML/issues/2907)
@@ -54,14 +55,15 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Constrain Letter Patterns to the Selected Example Word Source|[#2738](https://github.com/LearningStewards/ML/issues/2738)
 | Add Space Between `X` Button & Blinking Time Slider|[#2646](https://github.com/LearningStewards/ML/issues/2646)
 | Implement More Hot Spots for Help on Hover|[#2507](https://github.com/LearningStewards/ML/issues/2507)
-| 
-| 
-| 
-| 
-| 
+| | 
+| | 
+| | 
+| | 
+| | 
 |**Issues/Bugs**
-| 
+| | 
 |**Both**
+| Fix/Investigate Blend Pcues Underline Issue|[#3249](https://github.com/LearningStewards/ML/issues/3249)
 | Fix Bug In Class ASW|[#3001](https://github.com/LearningStewards/ML/issues/3001)
 | Fix Various LS & WS Bugs|[#2960](https://github.com/LearningStewards/ML/issues/2960)
 | Fix Demo Mode issues|[#2948](https://github.com/LearningStewards/ML/issues/2948)
@@ -73,7 +75,7 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Fix/Investigate Slow First Load of Sample Words|[#2610](https://github.com/LearningStewards/ML/issues/2610)
 | Fix Word Scope and Letter Scope Issues|[#2564](https://github.com/LearningStewards/ML/issues/2564)
 | Missing Sound Pattern's Audio|[#2454](https://github.com/LearningStewards/ML/issues/2454)
-| 
+| | 
 |**WS**
 | Remove The `Hover Help Links For Homepage` Item In WS Preferences|[#2991](https://github.com/LearningStewards/ML/issues/2991)
 | Fix Bug On WS Return Button|[#2969](https://github.com/LearningStewards/ML/issues/2969)
@@ -101,8 +103,9 @@ A. Outstanding Updates/Issues/bugs | Issue #
 | Fix/Investigate Issue on Audio of Some K-List Words With Duplicate Entry in Word Manager Not Playing When Audio Button is Clicked|[#1637](https://github.com/LearningStewards/ML/issues/1637)
 | Fix Bug on Loading of Words in Student WS|[#1066](https://github.com/LearningStewards/ML/issues/1066) (backlog)
 | Fix Bug on Word Scope Display with Multi Word Sample|[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
-| 
+| | 
 |**LS**
+| Remove Lines Above Grouped Pcues In LS|[#3233](https://github.com/LearningStewards/ML/issues/3233) (blocker)
 | Fix Stats Table Size Issue|[#2845](https://github.com/LearningStewards/ML/issues/2845)
 | Fix Overlapping Pcue String Boxes And Stats Values in LS|[#2803](https://github.com/LearningStewards/ML/issues/2803)
 | Fix/Investigate Oversized Stats Grid|[#2802](https://github.com/LearningStewards/ML/issues/2802)
@@ -116,16 +119,24 @@ A. Outstanding Updates/Issues/bugs | Issue #
 
 B. Applied Features and Resolved Issues/Bugs | Issue #
  ----- |  -------------
-| 
+| | 
 |**Feature Updates**
-| 
+| | 
 |**Both**
+| Use Polly to Sound Out Words Not in ML Database|[#3192](https://github.com/LearningStewards/ML/issues/3192)
+| Change Minimum Blink Duration to Zero|[#3050](https://github.com/LearningStewards/ML/issues/3050)
+| Add Google Analytics Code|[#2873](https://github.com/LearningStewards/ML/issues/2873)
+| Apply Changes for Teacher and Lite Admin Accounts|[#2863](https://github.com/LearningStewards/ML/issues/2863)
+| Apply Defaults in Preferences Per User Type|[#2767](https://github.com/LearningStewards/ML/issues/2767)
+| Change Logic for Getting Supplemental Samples|[#2756](https://github.com/LearningStewards/ML/issues/2756)
+| Create Separate Hint HotSpots for Preferences|[#2752](https://github.com/LearningStewards/ML/issues/2752)
+| Replace Unlock Password for Autonomous User Prefs|[#2751](https://github.com/LearningStewards/ML/issues/2751)
 | Open Blink Duration Preferences to All Users|[#2414](https://github.com/LearningStewards/ML/issues/2414)
 | Abort Cache Update On Connection Error|[#2364](https://github.com/LearningStewards/ML/issues/2364)
 | Reverse Default State of LS-WS Interoperation Buttons|[#2293](https://github.com/LearningStewards/ML/issues/2293)
 | Manage Menu Item to Display As An Overlay of Links|[#2156](https://github.com/LearningStewards/ML/issues/2156)
 | Add Reset Defaults Button|[#2151](https://github.com/LearningStewards/ML/issues/2151)
-| 
+| | 
 |**WS**
 | Add Teacher Tools Link|[#2457](https://github.com/LearningStewards/ML/issues/2457)
 | Change Page Title in Landing Page|[#2456](https://github.com/LearningStewards/ML/issues/2456)
@@ -160,8 +171,16 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Create UI Buttons for Refreshing the Various Cache for Word Scope |[#1383](https://github.com/LearningStewards/ML/issues/1383)
 | Restructure WS Assignments to Separate The Assignment From Results |[#1361](https://github.com/LearningStewards/ML/issues/1361)
 | Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope |[#1021](https://github.com/LearningStewards/ML/issues/1021)
-| 
+| | 
 |**LS**
+| Provide Path Back to Source When in Sound to Letter Mode|[#2938](https://github.com/LearningStewards/ML/issues/2938)
+| Apply More Changes to LetterScope Preferences|[#2921](https://github.com/LearningStewards/ML/issues/2921)
+| Modify Scaling of Alphabet in Letter Scope|[#2907](https://github.com/LearningStewards/ML/issues/2907)
+| Change Some Defaults of LetterScope Preferences|[#2906](https://github.com/LearningStewards/ML/issues/2906)
+| Remove WS Link Icon When There's No Sample Word Shown|[#2842](https://github.com/LearningStewards/ML/issues/2842)
+| Fix Overlapping Pcue String Boxes And Stats Values in LS|[#2803](https://github.com/LearningStewards/ML/issues/2803)
+| Fix/Investigate Oversized Stats Grid|[#2802](https://github.com/LearningStewards/ML/issues/2802)
+| Fix Overlapping Issue of The LS Stats Grid & Alphabet|[#2772](https://github.com/LearningStewards/ML/issues/2772)
 | Map Keypad 1, 2 and 3 Character Codes to Also Respond As Hot Keys in LS|[#2446](https://github.com/LearningStewards/ML/issues/2446)
 | Display Samples Instantly as Each Pattern Is Traversed for a Letter|[#2390](https://github.com/LearningStewards/ML/issues/2390)
 | Rename PCUEs Category Names|[#2382](https://github.com/LearningStewards/ML/issues/2382)
@@ -184,15 +203,23 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Transfer Letter Sound Button to Menu|[#2143](https://github.com/LearningStewards/ML/issues/2143)
 | Add Hot Key Shortcuts to Letter Pattern Sections|[#2139](https://github.com/LearningStewards/ML/issues/2139)
 | Create Letter Scope Preferences|[#2131](https://github.com/LearningStewards/ML/issues/2131)
-| 
+| | 
 |**Issues/Bugs**
-| 
+| | 
 |**Both**
+| Investigate/Fix/Optimize Use of Howler Library|[#3185](https://github.com/LearningStewards/ML/issues/3185)
+| Fix/Investigate Blinking Issue Of Common Pcues In Sample Words|[#3144](https://github.com/LearningStewards/ML/issues/3144)
+| Fix/Investigate Irregularities in Example Words/Pictures Playing|[#3054](https://github.com/LearningStewards/ML/issues/3054)
+| Fix Bug In Class ASW|[#3001](https://github.com/LearningStewards/ML/issues/3001)
+| Fix Various LS & WS Bugs|[#2960](https://github.com/LearningStewards/ML/issues/2960)
+| Fix Demo Mode issues|[#2948](https://github.com/LearningStewards/ML/issues/2948)
+| Fix Bug Where Grayed Out Word Source Options can be Selected|[#2920](https://github.com/LearningStewards/ML/issues/2920)
+| Fix Preferences Reset Default Issues|[#2765](https://github.com/LearningStewards/ML/issues/2765)
 | Investigate Example Words Logic For Prioritizing Words|[#2620](https://github.com/LearningStewards/ML/issues/2620)
 | Fix/Investigate LS Link Not Working On Bold Pcues|[#2362](https://github.com/LearningStewards/ML/issues/2362)
 | Investigate Layout Fix for Safari|[#2300](https://github.com/LearningStewards/ML/issues/2300)
 | Fix/Investigate WS Bugs in TRA Org|[#2240](https://github.com/LearningStewards/ML/issues/2240)
-| 
+| | 
 |**WS**
 | Fix WS Audio Error|[#2418](https://github.com/LearningStewards/ML/issues/2418)
 | Fix Non Application Of Rotated R In WS Assignments|[#2391](https://github.com/LearningStewards/ML/issues/2391)
@@ -229,8 +256,10 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Disable Right Click From Student Word Scope Segmentation View |[#1047](https://github.com/LearningStewards/ML/issues/1047)
 | Allow Support for Hyphens in Word Scope |[#920](https://github.com/LearningStewards/ML/issues/920) (backlog)
 | Fix Bug on Word Scope Display with Multi Word Sample |[#919](https://github.com/LearningStewards/ML/issues/919) (backlog)
-| 
+| | 
 |**LS**
+| Fix/Investigate Unchanging Stats Grid Values|[#3035](https://github.com/LearningStewards/ML/issues/3035)
+| Fix Stats Table Size Issue|[#2845](https://github.com/LearningStewards/ML/issues/2845)
 | Move the LS Notices Lower To Avoid Overlapping With The Sample Words|[#2450](https://github.com/LearningStewards/ML/issues/2450)
 | Fix LetterScope Issues On Sound To Letter Mode & Pcue Buttons|[#2424](https://github.com/LearningStewards/ML/issues/2424)
 | Fix LS Sequential Pcue Sound Playing Problem|[#2389](https://github.com/LearningStewards/ML/issues/2389)
@@ -386,7 +415,7 @@ B. Applied Features and Resolved Issues/Bugs | Issue #
 | Create use case for Word Scope |[#165](https://github.com/LearningStewards/ML/issues/165)
 | Define rules for Word Scope |[#164](https://github.com/LearningStewards/ML/issues/164) _In Blocker_
 | Create spec for Word Scope |[#139](https://github.com/LearningStewards/ML/issues/139)
-| 
+| | 
 | **Issues/Bugs** 
 | Investigate h-sw (Non-existent) Word Audio Sample Request|[#2016](https://github.com/LearningStewards/ML/issues/2016)
 | Remove Exclusion Filters in Lite WS|[#2015](https://github.com/LearningStewards/ML/issues/2015)
