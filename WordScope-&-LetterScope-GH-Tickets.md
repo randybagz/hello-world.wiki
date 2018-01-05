@@ -3,20 +3,13 @@
 
 <a href="#TC"> [BACK TO TOP] </a> 
 
-**A. Outstanding Feature Updates**
+# A. Outstanding Feature Updates
 
 |Issue # |**Both WS & LS**
 ----- |  -------------|
-|[#2873](https://github.com/LearningStewards/ML/issues/2873)| Add Google Analytics Code
-|[#2863](https://github.com/LearningStewards/ML/issues/2863)| Apply Changes for Teacher and Lite Admin Accounts
-|[#2767](https://github.com/LearningStewards/ML/issues/2767)| Apply Defaults in Preferences Per User Type
-|[#2756](https://github.com/LearningStewards/ML/issues/2756)| Change Logic for Getting Supplemental Samples
-|[#2752](https://github.com/LearningStewards/ML/issues/2752)| Create Separate Hint HotSpots for Preferences
-|[#2751](https://github.com/LearningStewards/ML/issues/2751)| Replace Unlock Password for Autonomous User Prefs
-|[#2750](https://github.com/LearningStewards/ML/issues/2750)| Add Generic Source Levels for Autonomous Learners
-|[#2719](https://github.com/LearningStewards/ML/issues/2719)| Change Autonomous User Default Word Source to Generic
-|[#2709](https://github.com/LearningStewards/ML/issues/2709)| Set the blink duration of the demo user to 60 seconds
-|[#2699](https://github.com/LearningStewards/ML/issues/2699) (backlog)| Create APIs for WS and LS
+|[#2699](https://github.com/LearningStewards/ML/issues/2699) _(backlog)_| Create APIs for WS and LS
+
+
 |[#2657](https://github.com/LearningStewards/ML/issues/2657)| Prioritize Shorter Words Over Longer Words
 |[#2618](https://github.com/LearningStewards/ML/issues/2618)| Create Demo Mode
 |[#2603](https://github.com/LearningStewards/ML/issues/2603)| Turn Off Hint for Grayed Hint Button Switch
@@ -67,17 +60,15 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
-**B. Outstanding Issues/Bugs**
+# B. Outstanding Issues/Bugs
 
 |Issue # |**Both WS & LS**
 ----- |  -------------|
 |[#3249](https://github.com/LearningStewards/ML/issues/3249)| Fix/Investigate Blend Pcues Underline Issue
-|[#3001](https://github.com/LearningStewards/ML/issues/3001)| Fix Bug In Class ASW
-|[#2960](https://github.com/LearningStewards/ML/issues/2960)| Fix Various LS & WS Bugs
-|[#2948](https://github.com/LearningStewards/ML/issues/2948)| Fix Demo Mode issues
-|[#2920](https://github.com/LearningStewards/ML/issues/2920)| Disable Selection Of Grayed Out Word Source Options
-|[#2765](https://github.com/LearningStewards/ML/issues/2765)| Fix Preferences Reset Default Issues
+|[#3175](https://github.com/LearningStewards/ML/issues/3175)| Fix/Investigate Sound Issue In LS & WS Example Words
 |[#2672](https://github.com/LearningStewards/ML/issues/2672)| Fix/Investigate Response Issue On LS & WS Exit/Return Buttons When Using Safari In Mac
+
+
 |[#2619](https://github.com/LearningStewards/ML/issues/2619)| Investigate Bizarre Behavior with New Example Words
 |[#2611](https://github.com/LearningStewards/ML/issues/2611)| Fix Preferences' Example Word Source Default On New User
 |[#2610](https://github.com/LearningStewards/ML/issues/2610)| Fix/Investigate Slow First Load of Sample Words
@@ -89,8 +80,8 @@
 
 |Issue # |**WS**
 ----- |  -------------|
-|[#2991](https://github.com/LearningStewards/ML/issues/2991)| Remove The `Hover Help Links For Homepage` Item In WS Preferences
-|[#2969](https://github.com/LearningStewards/ML/issues/2969)| Fix Bug On WS Return Button
+|[#3265](https://github.com/LearningStewards/ML/issues/3265)| Fix/Investigate Rogue Sample Word
+|[#3231](https://github.com/LearningStewards/ML/issues/3231)| Fix First Sample Word Repetition
 |[#2911](https://github.com/LearningStewards/ML/issues/2911) (backlog)| Fix WS Display Issues
 |[#2881](https://github.com/LearningStewards/ML/issues/2881)| Fix WS Exit Button Bug
 |[#2784](https://github.com/LearningStewards/ML/issues/2784)| Fix issues on Demo Mode
@@ -121,6 +112,7 @@
 
 |Issue # |**LS**
 ----- |  -------------|
+|[#3249](https://github.com/LearningStewards/ML/issues/3249)| Fix/Investigate Blend Pcues Underline Issue
 |[#3233](https://github.com/LearningStewards/ML/issues/3233) (blocker)| Remove Lines Above Grouped Pcues In LS
 |[#2845](https://github.com/LearningStewards/ML/issues/2845)| Fix Stats Table Size Issue
 |[#2803](https://github.com/LearningStewards/ML/issues/2803)| Fix Overlapping Pcue String Boxes And Stats Values in LS
@@ -133,7 +125,7 @@
 <br> <br><br> <br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
-**C. Closed Feature Updates**
+# C. Closed Feature Updates
 
 |Issue # |**Both WS & LS**
 ----- |  -------------|
@@ -230,7 +222,7 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
-**D. Closed Issues/Bugs**
+# D. Closed Issues/Bugs
 
 |Issue # |**Both WS & LS**
 ----- |  -------------|
@@ -252,6 +244,8 @@
 
 |Issue # |**WS**
 ----- |  -------------|
+|[#2991](https://github.com/LearningStewards/ML/issues/2991)| Remove The `Hover Help Links For Homepage` Item In WS Preferences
+|[#2969](https://github.com/LearningStewards/ML/issues/2969)| Fix Bug On WS Return Button
 |[#2418](https://github.com/LearningStewards/ML/issues/2418)| Fix WS Audio Error
 |[#2391](https://github.com/LearningStewards/ML/issues/2391)| Fix Non Application Of Rotated R In WS Assignments
 |[#2369](https://github.com/LearningStewards/ML/issues/2369)| Fix Wrong Test Button In Safari Using An Ipad
@@ -316,7 +310,7 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-**E. Old Tickets**
+# E. Old Tickets
 
 |Issue # |**Feature Updates**
 ----- |  -------------|
