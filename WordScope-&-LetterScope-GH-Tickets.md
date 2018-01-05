@@ -218,12 +218,17 @@
 
 |Issue # |**WS**
 ----- |  -------------|
+|[#3168](https://github.com/LearningStewards/ML/issues/3168)| Fix Bug Where Spaces Are Counted in Statistics Info
+|[#3153](https://github.com/LearningStewards/ML/issues/3153)| Fix/Investigate Pcuing Error In Sample Words 
+|[#3078](https://github.com/LearningStewards/ML/issues/3078)| Fix/Investigate `There Are No Words Found` Notice In WS 
+|[#3047](https://github.com/LearningStewards/ML/issues/3047)| Fix Bug Where Rotated R Does Not Appear 
 |[#2991](https://github.com/LearningStewards/ML/issues/2991)| Remove The `Hover Help Links For Homepage` Item In WS Preferences
 |[#2969](https://github.com/LearningStewards/ML/issues/2969)| Fix Bug On WS Return Button
 |[#2881](https://github.com/LearningStewards/ML/issues/2881)| Fix WS Exit Button Bug
 |[#2784](https://github.com/LearningStewards/ML/issues/2784)| Fix issues on Demo Mode
 |[#2769](https://github.com/LearningStewards/ML/issues/2769)| Fix Bug On Translate Functionality In WordScope
 |[#2749](https://github.com/LearningStewards/ML/issues/2749)| Fix Example Words Not Loading On Initial Selection
+|[#2708](https://github.com/LearningStewards/ML/issues/2708)| Apply New Rules to Example Words for Words With Pic Setting Only
 |[#2703](https://github.com/LearningStewards/ML/issues/2703)| Fix Audio Issue When Selecting Grouped Letters In A Single Segment
 |[#2702](https://github.com/LearningStewards/ML/issues/2702)| Fix/Investigate Loading Icon Issue When Opening Demo Page For The First Time
 |[#2670](https://github.com/LearningStewards/ML/issues/2670)| Fix Keyboard Arrow Button Functions Not Following Operation Context
