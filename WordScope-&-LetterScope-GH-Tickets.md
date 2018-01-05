@@ -10,7 +10,7 @@
 |[#2699](https://github.com/LearningStewards/ML/issues/2699) _(backlog)_| Create APIs for WS and LS
 
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**WS**
@@ -21,7 +21,7 @@
 |[#920](https://github.com/LearningStewards/ML/issues/920) _(backlog)_| Allow Support for Hyphens in Word Scope
 
 
-<br><br><br><br>   
+<br><br>   
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**LS**
@@ -43,7 +43,7 @@
 |[#2672](https://github.com/LearningStewards/ML/issues/2672)| Fix/Investigate Response Issue On LS & WS Exit/Return Buttons When Using Safari In Mac
 
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**WS**
@@ -57,7 +57,7 @@
 |[#919](https://github.com/LearningStewards/ML/issues/919) _(backlog)_| Fix Bug on Word Scope Display with Multi Word Sample
 
  
-<br><br><br><br>  
+<br><br>  
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**LS**
@@ -67,7 +67,7 @@
 
 
 
-<br> <br><br> <br>
+<br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
 # C. Closed Feature Updates
@@ -98,7 +98,7 @@
 |[#2156](https://github.com/LearningStewards/ML/issues/2156)| Manage Menu Item to Display As An Overlay of Links
 |[#2151](https://github.com/LearningStewards/ML/issues/2151)| Add Reset Defaults Button
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**WS**
@@ -148,7 +148,7 @@
 |[#1021](https://github.com/LearningStewards/ML/issues/1021)| Create a Setting to Configure Pcue Pattern Order of Letters in Steward Word Scope 
 
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**LS**
@@ -213,7 +213,7 @@
 |[#2240](https://github.com/LearningStewards/ML/issues/2240)| Fix/Investigate WS Bugs in TRA Org
 
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**WS**
@@ -272,7 +272,7 @@
 |[#919](https://github.com/LearningStewards/ML/issues/919)| Fix Bug on Word Scope Display with Multi Word Sample 
 
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**LS**
@@ -450,7 +450,7 @@
 
 
 
-<br><br><br><br>
+<br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
 |Issue # |**Issues/Bugs**
