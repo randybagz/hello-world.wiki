@@ -1,11 +1,38 @@
 [Home](Home)
-<a name="TC">
+
+# <a name="TC"> Table of Contents:
+
+- <a href="#A">**A. Outstanding Feature Updates**</a> <br>
+  - <a href="#ABWL"> **Both WS & LS**</a> <br>
+  - <a href="#AWS"> **WS**</a> <br>
+  - <a href="#ALS"> **LS**</a> <br>
+
+- <a href="#B">**B. Outstanding Issues/Bugs**</a> <br>
+  - <a href="#BBWL"> **Both WS & LS**</a> <br>
+  - <a href="#BWS"> **WS**</a> <br>
+  - <a href="#BLS"> **LS**</a> <br>
+
+- <a href="#C">**C. Closed Feature Updates**</a> <br>
+  - <a href="#CBWL"> **Both WS & LS**</a> <br>
+  - <a href="#CWS"> **WS**</a> <br>
+  - <a href="#CLS"> **LS**</a> <br>
+
+- <a href="#D">**D. Closed Issues/Bugs**</a> <br>
+  - <a href="#DBWL"> **Both WS & LS**</a> <br>
+  - <a href="#DWS"> **WS**</a> <br>
+  - <a href="#DLS"> **LS**</a> <br>
+
+- <a href="#E">**E. Old Tickets**</a> <br>
+  - <a href="#EFU"> **Feature Updates**</a> <br>
+  - <a href="#EIB"> **Issues/Bugs**</a> <br>
+
+
 
 <a href="#TC"> [BACK TO TOP] </a> 
 
-# A. Outstanding Feature Updates
+# <a name="A"></a>A. Outstanding Feature Updates
 
-|Issue # |**Both WS & LS**
+|Issue # |<a name="ABWL"></a>**Both WS & LS**
 ----- |  -------------|
 |[#2699](https://github.com/LearningStewards/ML/issues/2699) _(backlog)_| Create APIs for WS and LS
 
@@ -13,7 +40,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**WS**
+|Issue # |<a name="AWS"></a>**WS**
 ----- |  -------------|
 |[#1361](https://github.com/LearningStewards/ML/issues/1361) _(backlog)_| Restructure WS Assignments to Separate The Assignment From Results
 |[#1047](https://github.com/LearningStewards/ML/issues/1047) _(blocker)_| Disable Right Click From Student Word Scope Segmentation View
@@ -24,7 +51,7 @@
 <br><br>   
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**LS**
+|Issue # |<a name="ALS"></a>**LS**
 ----- |  -------------|
 |[#3230](https://github.com/LearningStewards/ML/issues/3230)| Create Local Storage for LetterScope
 
@@ -34,9 +61,9 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
-# B. Outstanding Issues/Bugs
+# <a name="B"></a>B. Outstanding Issues/Bugs
 
-|Issue # |**Both WS & LS**
+|Issue # |<a name="BWL"></a>**Both WS & LS**
 ----- |  -------------|
 |[#3249](https://github.com/LearningStewards/ML/issues/3249)| Fix/Investigate Blend Pcues Underline Issue
 |[#3175](https://github.com/LearningStewards/ML/issues/3175)| Fix/Investigate Sound Issue In LS & WS Example Words
@@ -46,7 +73,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**WS**
+|Issue # |<a name="BWS"></a>**WS**
 ----- |  -------------|
 |[#3265](https://github.com/LearningStewards/ML/issues/3265)| Fix/Investigate Rogue Sample Word
 |[#3231](https://github.com/LearningStewards/ML/issues/3231)| Fix First Sample Word Repetition
@@ -60,7 +87,7 @@
 <br><br>  
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**LS**
+|Issue # |<a name="BLS"></a>**LS**
 ----- |  -------------|
 |[#3233](https://github.com/LearningStewards/ML/issues/3233) _(blocker)_| Remove Lines Above Grouped Pcues In LS
 
@@ -70,9 +97,9 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
-# C. Closed Feature Updates
+# <a name="C"></a>C. Closed Feature Updates
 
-|Issue # |**Both WS & LS**
+|Issue # |<a name="CWL"></a>**Both WS & LS**
 ----- |  -------------|
 |[#3192](https://github.com/LearningStewards/ML/issues/3192)| Use Polly to Sound Out Words Not in ML Database
 |[#3050](https://github.com/LearningStewards/ML/issues/3050)| Change Minimum Blink Duration to Zero
@@ -101,7 +128,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**WS**
+|Issue # |<a name="CWS"></a>**WS**
 ----- |  -------------|
 |[#2996](https://github.com/LearningStewards/ML/issues/2996)| Replace window.close()
 |[#2878](https://github.com/LearningStewards/ML/issues/2878)| Restore Name And Logout Feature In Students Landing Page
@@ -151,7 +178,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**LS**
+|Issue # |<a name="CLS"></a>**LS**
 ----- |  -------------|
 |[#2938](https://github.com/LearningStewards/ML/issues/2938)| Provide Path Back to Source When in Sound to Letter Mode
 |[#2921](https://github.com/LearningStewards/ML/issues/2921)| Apply More Changes to LetterScope Preferences
@@ -190,9 +217,9 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
-# D. Closed Issues/Bugs
+# <a name="D"></a>D. Closed Issues/Bugs
 
-|Issue # |**Both WS & LS**
+|Issue # |<a name="DBWL"></a>**Both WS & LS**
 ----- |  -------------|
 |[#3185](https://github.com/LearningStewards/ML/issues/3185)| Investigate/Fix/Optimize Use of Howler Library
 |[#3144](https://github.com/LearningStewards/ML/issues/3144)| Fix/Investigate Blinking Issue Of Common Pcues In Sample Words
@@ -216,7 +243,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**WS**
+|Issue # |<a name="DWS"></a>**WS**
 ----- |  -------------|
 |[#3168](https://github.com/LearningStewards/ML/issues/3168)| Fix Bug Where Spaces Are Counted in Statistics Info
 |[#3153](https://github.com/LearningStewards/ML/issues/3153)| Fix/Investigate Pcuing Error In Sample Words 
@@ -280,7 +307,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**LS**
+|Issue # |<a name="DLS"></a>**LS**
 ----- |  -------------|
 |[#3035](https://github.com/LearningStewards/ML/issues/3035)| Fix/Investigate Unchanging Stats Grid Values
 |[#2845](https://github.com/LearningStewards/ML/issues/2845)| Fix Stats Table Size Issue
@@ -310,9 +337,9 @@
 <br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-# E. Old Tickets
+# <a name="E"></a>E. Old Tickets
 
-|Issue # |**Feature Updates**
+|Issue # |<a name="EFU"></a>**Feature Updates**
 ----- |  -------------|
 |[#1970](https://github.com/LearningStewards/ML/issues/1970)| Try Playing Audio First Before Displaying Sample Image in WS
 |[#1968](https://github.com/LearningStewards/ML/issues/1968)| Change Handling of Rotated Rs
@@ -458,7 +485,7 @@
 <br><br>
 <a href="#TC"> [BACK TO TOP] </a>
 
-|Issue # |**Issues/Bugs**
+|Issue # |<a name="EIB"></a>**Issues/Bugs**
 ----- |  -------------|
 |[#2016](https://github.com/LearningStewards/ML/issues/2016)| Investigate h-sw (Non-existent) Word Audio Sample Request
 |[#2015](https://github.com/LearningStewards/ML/issues/2015)| Remove Exclusion Filters in Lite WS
