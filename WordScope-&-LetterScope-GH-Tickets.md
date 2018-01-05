@@ -27,7 +27,7 @@
   - <a href="#EIB"> **Issues/Bugs**</a> <br>
 
 
-
+<br><br><br><br>
 <a href="#TC"> [BACK TO TOP] </a> 
 
 # <a name="A"></a>A. Outstanding Feature Updates
@@ -63,7 +63,7 @@
 
 # <a name="B"></a>B. Outstanding Issues/Bugs
 
-|Issue # |<a name="BWL"></a>**Both WS & LS**
+|Issue # |<a name="BBWL"></a>**Both WS & LS**
 ----- |  -------------|
 |[#3249](https://github.com/LearningStewards/ML/issues/3249)| Fix/Investigate Blend Pcues Underline Issue
 |[#3175](https://github.com/LearningStewards/ML/issues/3175)| Fix/Investigate Sound Issue In LS & WS Example Words
@@ -99,7 +99,7 @@
 
 # <a name="C"></a>C. Closed Feature Updates
 
-|Issue # |<a name="CWL"></a>**Both WS & LS**
+|Issue # |<a name="CBWL"></a>**Both WS & LS**
 ----- |  -------------|
 |[#3192](https://github.com/LearningStewards/ML/issues/3192)| Use Polly to Sound Out Words Not in ML Database
 |[#3050](https://github.com/LearningStewards/ML/issues/3050)| Change Minimum Blink Duration to Zero
