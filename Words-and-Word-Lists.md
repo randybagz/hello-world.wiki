@@ -1,6 +1,6 @@
 [Home](Home)
 
-## Table of Contents:
+## <a name="TC">Table of Contents:
 
 <a href="#Scope">**Scope**</a> <br>
 <a href="#Definition">**Definition of Terms**</a> <br>
@@ -22,37 +22,44 @@
 <a href="#F">**Screenshots**</a> <br> 
 <br><br>
 
+<a href="#TC"> [BACK TO TOP] </a>
 ## <a name="Scope"></a> Scope
 Covers all functions, feature updates and development issues related to the following **Settings** menu in the app: **Words**, **Word Categories**, **Pictures**, **Generic Word Lists** and **Word Lists**.
-
 <br> <br>
+
+<a href="#TC"> [BACK TO TOP] </a>
 ## <a name="Definition"></a> Definition of Terms
 **Vocabulary Assessments (VA)** - a component of the **"My Magic Ladder"** app which serves as a tool to test students vocabulary. <br>
 <a name="WL"></a> **Word Lists** - a list of words under a specific grade and category for student exercises use. <br>
 <a name="WL"></a> **Generic Word Lists** - . <br>
 <a name="SIW"></a> **Student Interest Words (SIW)** - a special class of **Word List** from completed **"Surveys"** or **Interest Assessments**. <br>
-
 <br> <br> 
+
+<a href="#TC"> [BACK TO TOP] </a>
 ## <a name="Purpose"></a> Purpose
 This app component is designed to provide a repository of words as requirements for the apps different exercises.
-
 <br> <br> 
+
+<a href="#TC"> [BACK TO TOP] </a>
 ## <a name="Users"></a> Users
 <a name="SA"></a> **Super Admin** manages **"Grades"** in the apps.
 <a name="Admin"></a> **Admin** managed all **Words** related menus in the app.
-
 <br> <br>
 
+<a href="#TC"> [BACK TO TOP] </a>
 ## Features and Functions
 - [x] **Implemented Feature** (_**IF**_) - check designates rule is confirmed or implemented. <br>
 - [ ] **Future Feature** (_**FF**_) - designates rule is part of a non-implemented possible future feature. <br>
 
-IF/FF | <a name="WM"></a> A. Word Manager | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- 
+IF/FF | <a name="WM"></a> Word Manager | GH Ticket #
+---- | ------------ | ----- 
 || <a name="WMA"></a>**Word Manager Access**
-|<ul><li>[X] </li> | **A-1)** **Word Manager** is located in the **Settings** menu (**`Settings` >> `Words`**).
+|<ul><li>[X] </li> | **Word Manager** is located in the **Settings** menu (**`Settings` >> `Words`**).
 || <a name="WMP"></a>**Word Search**
-|<ul><li>[X] </li> | **A-2) Word Search Function set:** <dl> <dd> **`Search`** button - click this after parameters were supplied in the search filters to process the word search. Latest search filters input used will persist, meaning, the same parameters set will be automatically loaded on the succeeding page access. </dd> <dl> <dd> **Search Text Field** - this may be used to further filter the word search or, for a simple, unfiltered word search, leaving all other filters clear of any selection. On a simple word search, simply manually entering a word, like the word "_**apple**_", will generate all entries from the **Word Manager** with the word "_**apple**_" after hitting the **`Search`** button. </dd> <dl> <dd> **Search Filters:** <ul><li>[ ] **`With Pictures`** - this will limit the search result to words with attached picture. </li> <li>[ ] **`GCWL`** or **Grade-Category Word Lists** - will limit the result to words that are listed under a **Word List**. If **`GCWL`** & **`Advanced`** filters are selected together, drop down lists for _**`Grade`** & **`Category`**_ will be added to **`Advanced`** sub-filters. </li> </li> <li>[ ] **`Exact Match`** - this will limit the search result to a word or phrase that are exactly the same as the **Search Text Field** input.</li> </li> <li>[ ] **`Advanced`** - the following sub-filters will be made available upon selection: <ul><li> **`Grade`** - a dropdown list of all **Grades**. This is available only when the **`GCWL`** filter is also selected.</li> <li> **`Category`** - a dropdown list of all word **Categories**. This is available only when the **`GCWL`** filter is also selected.</li> <li> **`POS`** - a dropdown list of the **Part of Speech**.</li> <li> **`Syllable #`** - a text field for number of syllables input. Modifiers are also available: **`=`**, **`>`** & **`<`**.  </li> <li> **`Letter #`** - a text field for number of letters input. Modifiers are also available: **`=`**, **`>`** & **`<`**. </li> <li> **`PCUE`** - a dropdown list of available **Pcue**. A **`Target`** text field is also provided to limit the pcue search on words with the specific letter or group of letters. </li> </ul> </ul> </dd> <dl> <dd> **`+New`** button - please refer <a href="#ANW">**here**</a> for the details on how to add a new **Word** using this button. </dd> <dl> <dd> **`Export to CSV`** button - for exporting search results. Output will be in CSV format. Refer <a href="#CSV">**here**</a> for the list of data that will be included in the exported file. </dd> <dl> <dd> **`Create into Generic List`** button - all currently listed words in the **Word Manager Table** will be made into a **Generic List** once this button is clicked. **Generic Word List Name** & **Grade** must be filled out first in the dialogue box that pops up. Just press either the **`Save`** or **`Cancel`** button, whichever is necessary, afterwards. Make sure that the **Name-Grade** combination is unique compared to the existing **Generic List** for it to be added. </dd> <dl> <dd> **`Reset`** button - will bring the page to its default state showing all active words that are connected to a **Word List**.</dd> <dl> <dd> A **Summary Statement**, composed of only one (**1**) sentence, declaring the number of words found on a search is also available. This can be found next to the **`Create into Generic List`** button.</dd>
+||  <dl> <dd> **A. `Search`** button <dl> <dd> After parameters were supplied in the search filters, click this button to finalize the word search. Latest search filters input used will persist, meaning, the same parameters set will be automatically loaded on the succeeding page access. </dd></dd> <dd> **B. Search Text Field** <dl> <dd> This may be used to further filter the word search or, for a simple word search, leaving all other filters clear of any selection. <br> <br> On a simple word search, simply entering a word or phrase manually, like the word "_**apple**_", will generate all entries from the **Word Manager** with the word "_**apple**_" after hitting the **`Search`** button. </dd></dd>
+||  <dl><dd> **C. Search Filters:** <dl><dd> **1.  `With Pictures`** - this will limit the search result to words with attached picture. </dd><dd> **2. `GCWL`** or **Grade-Category Word Lists** - will limit the result to words that are listed under a **Word List**. If **`GCWL`** & **`Advanced`** filters are selected together, drop down lists for _**`Grade`** & **`Category`**_ will be added to **`Advanced`** sub-filters. </dd><dd> **3. `Exact Match`** - this will limit the search result to a word or phrase that are exactly the same as the **Search Text Field** input.</dd><dd> **4. `Advanced`** - the following sub-filters will be made available upon selection: <dl><dd> **a. `Grade`** - a dropdown list of all **Grades**. This is available only when the **`GCWL`** filter is also selected.</dd><dd> **b. `Category`** - a dropdown list of all word **Categories**. This is available only when the **`GCWL`** filter is also selected.</dd><dd> **c. `POS`** - a dropdown list of the **Part of Speech**.</dd><dd> **d. `Syllable #`** - a text field for number of syllables input. Modifiers are also available: **`=`**, **`>`** & **`<`**.  </dd><dd> **e. `Letter #`** - a text field for number of letters input. Modifiers are also available: **`=`**, **`>`** & **`<`**. </dd><dd> **f. `PCUE`** - a dropdown list of available **Pcue**. A **`Target`** text field is also provided to limit the pcue search on words with the specific letter or group of letters.  </dd></dd></dd><dd> **D. `Reset`** button - will bring the page to its default state showing all active words that are connected to a **Word List**.</dd>
+|| <a name=""></a>**Other Word Manager Buttons**
+||  <dl> <dd> **A. `+New`** button - please refer <a href="#ANW">**here**</a> for the details on how to add a new **Word** using this button. </dd><dd> **B. `Export to CSV`** button - for exporting search results. Output will be in CSV format. Refer <a href="#CSV">**here**</a> for the list of data that will be included in the exported file. </dd><dd> **C. `Create into Generic List`** button - all currently listed words in the **Word Manager Table** will be made into a **Generic List** once this button is clicked. **Generic Word List Name** & **Grade** must be filled out first in the dialogue box that pops up. Just press either the **`Save`** or **`Cancel`** button, whichever is necessary, afterwards. Make sure that the **Name-Grade** combination is unique compared to the existing **Generic List** for it to be added. </dd><dd> **D. A Summary Statement**, composed of only one (**1**) sentence, declaring the number of words found on a search is also available. This can be found next to the **`Create into Generic List`** button.</dd>
 || <a name="WMT"></a>**Word Manager Table**
 ||  **A-3)** **Word Manager Table Columns** <br> By default, words that are shown here are those that are listed under a **Grade-Category Word List**. <br> <br> The table has the following columns:<br> <br><dl><dd> **Word** - available words or those found as a result of a search made arranged alphabetically.</dd><dl><dd> **Part of Speech** - for the list of available **POS** please refer <a href="#POS">**here**</a>.</dd> <dl><dd> **Syllables** - number of syllables of the related word</dd><dl><dd> **Hint** - a clue/hint for the student about the related word.</dd><dl><dd> **Picture** - of the related word</dd><dl><dd> **Picture Hint**</dd><dl><dd> **Audio** - audio file of the related word</dd><dl><dd> **VA Options** - this is for **Stewardless VA** requirement. Upto three (**3**) words must be supplied here to be part of the word choices in the **Stewardless VA**. Only words with picture and audio attached can be added as a **VA** option.</dd><dl><dd> **In List** - showing the **Word List**/**s** the related word is currently listed, if there's any.<dl><dd><ul><li>  **`+Add`** button is also available to add the related word to a **Word List**. If clicked, a dropdown list of all existing **Word Lists** will pop up.<ul><li>  **`Save`** or **`Cancel`** buttons - Just make the required selection and hit one of these buttons to close the pop up window. </li><li>  **`Transfer`** or **`Remove`** buttons - If a word is already listed under a **Word List**, it can be transferred to other **Word List** or be removed. </li></li><li> A word can be added to more than one (**1**) **Word List**. </li></ul></dd></dd><dl><dd> **Excluded From WS Samples** <dl><dd><ul><li> A **`Yes`** tag means the related word is currently excluded to be used as sample word in **Word Scope**.</li><li> A **`No`** tag simply means it can be used as sample word in **Word Scope**.</li></ul></dd></dd><dl><dd> **Modified** - Date and time of the latest modification made on the related word. </dd><dl><dd> **By** - Name of the user who modified the related word. </dd> <dl><dd> **Actions** - with the following action buttons: <dl><dd><ul><li> **`Edit`** - this will open the **Edit Word Page** where current details of the related word is loaded. Editable fields or data is similar to those provided in the <a href="#1st">**New Word Page**</a>.</li> <li> **`Clone`** - this is a handy way to add new words by cloning data of an existing word and providing just minor editing. Once clicked, the **New Word Page** will be loaded with the fields already filled out using the cloned words data. </li> <li>  **`Remove`** - this will remove the related word from the **Word Manager**.</li></ul></dd> </dd><dl><dd> **Page Number** button/s - The list of words is presented in various pages, if necessary, which can be browsed through by clicking the page number buttons at the bottom of the table.</dd>
 || <a name="ANW"></a>**Adding A New Word**
@@ -61,9 +68,10 @@ IF/FF | <a name="WM"></a> A. Word Manager | Picture Ref. | Related Issue #
 
 <br> <br>
 <br> <br>
+<a href="#TC"> [BACK TO TOP] </a>
 
-IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
----- | ------------ | ------------- | -----
+IF/FF | <a name="list"></a> B. Word Lists | GH Ticket #
+---- | ------------ | ----- 
 ||<a name="WLA"></a> **Word List Access**
 |<ul><li>[X] </li> | **B-1)** **Word List** is located in **Settings** menu (**`Settings` >> `Word Lists`**).
 |<ul><li>[X] </li> | **B-2)** In the **Word Lists** page, you will find rows of paired **Grade** and **Category**. Each pair contain a relevant list of words which can be viewed by clicking the **`List Words`** button under **Actions** column.
@@ -80,9 +88,10 @@ IF/FF | <a name="list"></a> B. Word Lists | Picture Ref. | Related Issue #
 
 <br> <br>
 <br> <br>
+<a href="#TC"> [BACK TO TOP] </a>
 
-IF/FF | <a name="GWL"></a> C. Generic Word Lists | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- 
+IF/FF | <a name="GWL"></a> C. Generic Word Lists | GH Ticket #
+---- | ------------ | ----- 
 || **Generic Word List Access**
 |<ul><li>[X] </li> | **C-1)** **Generic Word List** is located in the **Settings** menu (**`Settings` >> `Generic Word Lists`**).
 |<ul><li>[X] </li> | **C-2)** In the **Generic Word Lists** page, you will find rows of paired **Generic List Name** and **Grade**. Each pair contain a relevant list of words which can be viewed by clicking the **`List Words`** button under **Actions** column.
@@ -97,9 +106,10 @@ IF/FF | <a name="GWL"></a> C. Generic Word Lists | Picture Ref. | Related Issue 
 
 <br> <br>
 <br> <br>
+<a href="#TC"> [BACK TO TOP] </a>
 
-IF/FF | <a name="Pics"></a> D. Pictures | Picture Ref. | Related Issue #
----- | ------------ | ------------- | -----
+IF/FF | <a name="Pics"></a> D. Pictures | GH Ticket #
+---- | ------------ | ----- 
 || **Pictures Access**
 |<ul><li>[X] </li> | **D-1)** **Pictures** is located in **Settings** menu (**`Settings` >> `Pictures`**). Currently, the **Pictures** main page will show a scrollable rows of usable pictures in the app.
 || **Adding a New Picture File**
@@ -108,9 +118,10 @@ IF/FF | <a name="Pics"></a> D. Pictures | Picture Ref. | Related Issue #
 
 <br> <br>
 <br> <br>
+<a href="#TC"> [BACK TO TOP] </a>
 
-IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
----- | ------------ | ------------- | ----- 
+IF/FF | <a name="mini"></a> E. Mini Word List | GH Ticket #
+---- | ------------ | ----- 
 || **E-1)** Data in **Mini Word List** page is used for the public facing app pages.
 || **Mini Word List Access**
 |<ul><li>[X] </li> | **E-2)**  **Mini Word List** is located in **Settings** menu (**`Settings` >> `Mini Word List`**).
@@ -118,9 +129,9 @@ IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
 
 <br> <br>
 <br> <br>
+<a href="#TC"> [BACK TO TOP] </a>
 
-
-<a name="D"></a>  F. Outstanding Updates/Issues/bugs | Issue #
+<a name="D"></a>  F. Outstanding Updates/Issues/bugs | GH Ticket #
 ------------- | ----- 
 ||
 |<a name="Feature"></a> **Feature Updates**
@@ -142,8 +153,9 @@ IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
 
 <br> <br>
 <br> <br>
+<a href="#TC"> [BACK TO TOP] </a>
 
-<a name="E"></a>  H. Applied Features and Resolved Issues/Bugs | Issue #
+<a name="E"></a>  H. Applied Features and Resolved Issues/Bugs | GH Ticket #
 ------------- | ----- |
 |Fix Deleted Word Still Showing in Word Manager Search|[#1529](https://github.com/LearningStewards/ML/issues/1529)
 |Fix Bug Where Deleted Words Used as VA Options Are Still Visible|[#1495](https://github.com/LearningStewards/ML/issues/1495)
@@ -209,6 +221,7 @@ IF/FF | <a name="mini"></a> E. Mini Word List | Picture Ref. | Related Issue #
 |
 <br><br>
 <br><br>
+<a href="#TC"> [BACK TO TOP] </a>
 
 <a name="F"></a> F. Screenshots |
 ---- | 
