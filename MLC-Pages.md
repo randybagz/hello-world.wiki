@@ -2,41 +2,16 @@
 
 ## <a name="TC">Table of Contents:
 
-<a href="#Scope">**Scope**</a> <br>
-<a href="#Definition">**Definition of Terms**</a> <br>
-<a href="#Purpose">**Purpose**</a> <br>
-<a href="#Users">**Users**</a> <br>
 <a href="#">**Actual MLC Pages**</a> <br>
 &nbsp;&nbsp; <a href="#">**Main Library Index**</a> <br>
 &nbsp;&nbsp; <a href="#">**Help & Settings**</a> <br>
 <a href="#">**WordPress Authoring Tools**</a> <br>
 &nbsp;&nbsp; <a href="#">**Plug-Ins**</a> <br>
-<a href="#">****</a> <br>
-&nbsp;&nbsp; <a href="#">****</a> <br>
-
-&nbsp;&nbsp; <a href="#">****</a> <br>
+<a href="#"> </a> <br>
+&nbsp;&nbsp; <a href="#"> </a> <br>
+&nbsp;&nbsp; <a href="#"> </a> <br>
 
 <br><br>
-
-<a href="#TC"> [BACK TO TOP] </a>
-## <a name="Scope"></a> Scope
-
-<br> <br>
-
-<a href="#TC"> [BACK TO TOP] </a>
-## <a name="Definition"></a> Definition of Terms
-
-<br> <br> 
-
-<a href="#TC"> [BACK TO TOP] </a>
-## <a name="Purpose"></a> Purpose
-
-<br> <br> 
-
-<a href="#TC"> [BACK TO TOP] </a>
-## <a name="Users"></a> Users
-
-<br> <br>
 
 <a href="#TC"> [BACK TO TOP] </a>
 ## Features and Functions
